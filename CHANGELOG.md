@@ -1,6 +1,6 @@
 # MittenQuest
 
-## Unreleased
+## 1.7.0
 
 **Changes**
 - MittenQuest turns itself off at level 60. Ding 60 and the guide window, arrow, map pins,
