@@ -173,7 +173,7 @@ local function LinesFor(quests)
 end
 
 function RouteCheck:OnEvent(event)
-    if not FG.db or not FG.db.profile.routeNote then
+    if not FG.db or ns.dormant or not FG.db.profile.routeNote then
         HideBanner(QuestFrame); HideBanner(GossipFrame)
         return
     end

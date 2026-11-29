@@ -153,7 +153,9 @@ function Auto:Init()
         f:RegisterEvent(e)
     end
     f:SetScript("OnEvent", function(_, event, ...)
-        if Paused() then return end
+        if ns.dormant or Paused() then
+            return
+        end
         local ok, err = pcall(self[event], self, event, ...)
         if not ok then
             FG:Print(("|cffff5555AutoQuest@%s failed:|r %s (quest=%s guide=%s)"):format(

@@ -624,7 +624,9 @@ function Pins:Refresh()
     for _, p in ipairs(self.miniDots) do p:Hide() end
 
     local cfg = FG.db.profile.pins
-    if not cfg.enabled then return end
+    if ns.dormant or not cfg.enabled then
+        return
+    end
 
     local route = self:RouteQuests()
     local playerMap = C_Map.GetBestMapForUnit("player")

@@ -61,7 +61,7 @@ end
 function Layers:RefreshFlightPoints()
     HBDPins:RemoveAllWorldMapIcons(self)
     for _, pin in ipairs(self.fpPool) do pin:Hide() end
-    if not FG.db.profile.pins.flightPoints then
+    if ns.dormant or not FG.db.profile.pins.flightPoints then
         return
     end
     local show = HBD_PINS_WORLDMAP_SHOW_CONTINENT or 2   -- zone and continent maps
@@ -117,7 +117,7 @@ function Layers:UpdateZoneLabel()
     if not label then
         return
     end
-    if not FG.db.profile.pins.zoneLevels then
+    if ns.dormant or not FG.db.profile.pins.zoneLevels then
         label:Hide()
         return
     end

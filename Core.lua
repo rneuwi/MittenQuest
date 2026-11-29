@@ -40,6 +40,14 @@ function ns.PlayerLevel()
     return level
 end
 
+-- The guide covers 1-60. At max level the whole addon goes quiet (window, arrow, pins,
+-- waypoints, quest automation) since there's nothing left to route.
+ns.MAX_LEVEL = 60
+
+function ns.AtMaxLevel()
+    return ns.PlayerLevel() >= ns.MAX_LEVEL
+end
+
 ---------------------------------------------------------------------------
 -- Saved variables
 ---------------------------------------------------------------------------
@@ -165,6 +173,11 @@ end
 
 function FG:OnEnable()
     self:CheckOldCopies()
+    -- Max level: start nothing. The slash command and compartment button just say why.
+    if ns.AtMaxLevel() then
+        ns.dormant = true
+        return
+    end
     -- Quest flow
     self:RegisterEvent("PLAYER_ENTERING_WORLD")
     self:RegisterEvent("QUEST_ACCEPTED")
@@ -202,6 +215,24 @@ function FG:OnEnable()
     self:SafeInit("pace", function() ns.Pace:Enable() end)  -- also refreshes the window on XP gain
     self:SafeInit("route check", function() ns.RouteCheck:Init() end)
     self:SafeInit("auto quest", function() ns.AutoQuest:Init() end)
+end
+
+-- Hit max level mid-session: tear down everything that's showing and stop listening.
+-- Saved settings (window shown, arrow enabled, pins) are left alone so an alt still gets them.
+function FG:GoDormant()
+    if ns.dormant then
+        return
+    end
+    ns.dormant = true
+    self:UnregisterAllEvents()
+    self:CancelAllTimers()
+    self:SafeInit("shutdown: waypoints", function() ns.Navigation:Clear() end)
+    self:SafeInit("shutdown: window", function() if ns.Frame.f then ns.Frame.f:Hide() end end)
+    self:SafeInit("shutdown: arrow", function() if ns.Arrow.f then ns.Arrow.f:Hide() end end)
+    self:SafeInit("shutdown: map pins", function() ns.QuestPins:Refresh() end)
+    self:SafeInit("shutdown: map extras", function() ns.MapLayers:Refresh() end)
+    self:Print(("Level %d, congrats! The leveling guide is done, so MittenQuest has turned itself off.")
+        :format(ns.PlayerLevel()))
 end
 
 function FG:SafeInit(name, fn)
@@ -693,7 +724,14 @@ end
 function FG:OnQuestListChanged(event)
     if event == "PLAYER_LEVEL_UP" then
         -- UnitLevel updates a moment after the event fires.
-        self:ScheduleTimer(function() self:CheckGuideFit(); self:Advance() end, 0.5)
+        self:ScheduleTimer(function()
+            if ns.AtMaxLevel() then
+                self:GoDormant()
+                return
+            end
+            self:CheckGuideFit()
+            self:Advance()
+        end, 0.5)
     end
     self:RequestAdvance()
     ns.QuestPins:RequestRefresh()
@@ -780,6 +818,10 @@ function FG:NotOfferedCommand(arg)
 end
 
 function FG:HandleSlash(input)
+    if ns.dormant then
+        self:Print(("MittenQuest is off at level %d; the leveling guide ends there."):format(ns.MAX_LEVEL))
+        return
+    end
     local cmd = self:GetArgs(input or "", 1)
     cmd = cmd and cmd:lower() or ""
     local F = ns.Frame
@@ -896,13 +938,20 @@ end
 
 -- Addon compartment (the addon list button by the minimap): click to show/hide.
 function MittenQuest_OnCompartmentClick()
+    if ns.dormant then
+        return FG:HandleSlash("")
+    end
     ns.Frame:SetShown(not ns.Frame:IsShown())
 end
 
 function MittenQuest_OnCompartmentEnter(_, button)
     GameTooltip:SetOwner(button, "ANCHOR_LEFT")
     GameTooltip:AddLine("MittenQuest")
-    GameTooltip:AddLine("Click to show or hide the guide.", 1, 1, 1)
+    if ns.dormant then
+        GameTooltip:AddLine(("Off at level %d."):format(ns.MAX_LEVEL), 1, 1, 1)
+    else
+        GameTooltip:AddLine("Click to show or hide the guide.", 1, 1, 1)
+    end
     GameTooltip:Show()
 end
 
