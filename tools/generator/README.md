@@ -120,13 +120,16 @@ whose droppers have no spawn data drops inside the quest's own dungeon, when its
 ### Dungeons first
 
 Dungeon quests, and the chain steps that lead to them (`DUNGEON_FEEDERS`: the Defias
-Brotherhood chain into The Deadmines), are a priority:
+Brotherhood chain into The Deadmines, up to `FEEDER_DEPTH` steps back; Riverglades' chain
+into Krol'dok Stronghold is 12 deep), are a priority:
 - they skip the worth-the-time check, and dungeon quests skip the "turn-in zone has other
   quests" check (the run takes you there anyway);
 - their pickups count `DUNGEON_WEIGHT` times when choosing the next zone;
 - **errands**: on each level-up and before leaving a zone, the route checks for dungeon
   quests to pick up (valued as the whole dungeon's bundle, since e.g. Ragefire Chasm's are
-  spread over three capitals) and for dungeon-chain hand-ins elsewhere, and goes there when
+  spread over three capitals, plus the dungeon quests those open in turn: Alcaz Prison's
+  No Orc Left Behind leads to three more, and without them the Dustwallow trip for the
+  chain's start was never worth making) and for dungeon-chain hand-ins elsewhere, and goes there when
   that's worth more than `ERRAND_MIN` of a level after travel. A town with quests for several
   dungeons adds up every bundle it serves (Thunder Bluff: Ragefire Chasm and Wailing Caverns);
   valued one dungeon at a time, neither paid for the trip;

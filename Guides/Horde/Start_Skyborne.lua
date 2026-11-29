@@ -5,14 +5,14 @@ MittenQuest:RegisterGuide([==[Horde 1-13 Zephras Isle, Durotar (Skyborne)]==], [
 #faction Horde
 #race Skyborne
 #fallback
-#next Horde 12-17 The Barrens, Silverpine Forest, Undercity
+#next Horde 12-16 The Barrens, Undercity, Silverpine Forest
 
 [A 92460 Coming of Age | at=42.8,23.4,2521; place=Zephras Isle; xl=1.0]
 [T 92460 Coming of Age | at=42.0,23.5,2521; place=Zephras Isle; xl=1.0]
 [A 92461 Harmony in Balance | at=42.0,23.5,2521; pre=92460; place=Zephras Isle; xl=1.2]
 [A 92462 Infestation Investigation | at=43.4,24.8,2521; pre=92460; place=Zephras Isle; xl=1.2]
 [C 92461 Harmony in Balance | at=44.9,25.5,2521; mob=Juvenile Vuldren; xl=1.2]
-[C 92462 Infestation Investigation | at=45.5,26.9,2521; mob=Pesky Cirrusfly; ml=1; xl=1.2]
+[C 92462 Infestation Investigation | at=45.6,27.0,2521; mob=Pesky Cirrusfly; ml=1; xl=1.2]
 [T 92462 Infestation Investigation | at=43.4,24.8,2521; place=Zephras Isle; xl=1.2]
 [A 92474 Falling With Style | at=43.7,24.1,2521; place=Zephras Isle; race=Skyborne; xl=2.1]
 [T 92461 Harmony in Balance | at=42.0,23.5,2521; place=Zephras Isle; xl=2.1]
@@ -40,7 +40,7 @@ Windshaper Boro is right here: pick up your new Shaman spells.
 [T 92484 Embracing the Elements | at=42.8,23.6,2521; place=Zephras Isle; class=SHAMAN; xl=2.5]
 [T 92464 Elemental Unrest | at=47.2,22.0,2521; place=Zephras Isle; xl=2.5]
 [A 92465 Agitators | at=47.2,22.0,2521; place=Zephras Isle; xl=2.6]
-[C 92465 Agitators | at=47.3,19.9,2521; mob=Al'Aketh Convert / Roiling Winds; ml=3; xl=2.6]
+[C 92465 Agitators | at=47.3,20.0,2521; mob=Al'Aketh Convert / Roiling Winds; ml=3; xl=2.6]
 [T 92465 Agitators | at=47.2,22.0,2521; place=Zephras Isle; xl=2.6]
 [A 92469 Return to Rorian | at=47.2,22.0,2521; pre=92465; place=Zephras Isle; xl=3.1]
 [R Shaman - Zephras Isle | at=42.79,23.58,2521; class=SHAMAN; xl=3.1]
@@ -69,10 +69,10 @@ Xyton Silverwind is right here: pick up your new Druid spells.
 [T 92471 Aetheen of the Gales | at=42.8,23.7,2521; place=Zephras Isle; xl=4.1]
 [A 92470 Foul Matriarch | at=42.8,23.7,2521; pre=92471; place=Zephras Isle; xl=4.1]
 [A 92473 Aggressive Encroachment | at=42.4,25.2,2521; pre=92471; place=Zephras Isle; xl=4.1]
-[C 92473 Aggressive Encroachment | at=39.9,27.8,2521; mob=Scrawny Ursera; ml=4; item=251918:6; xl=4.1]
-[T 92473 Aggressive Encroachment | at=42.4,25.2,2521; place=Zephras Isle; xl=4.1]
-[C 92470 Foul Matriarch | at=37.3,25.7,2521; mob=Ursera Scavenger / Urs'anah; ml=5; xl=4.5]
+[C 92473 Aggressive Encroachment | at=39.4,27.7,2521; mob=Scrawny Ursera; ml=4; item=251918:6; xl=4.1]
+[C 92470 Foul Matriarch | at=37.3,25.7,2521; mob=Ursera Scavenger / Urs'anah; ml=5; xl=4.1]
 Urs'anah has only one spawn point. If others are waiting for it, group up to share it, or skip this step and come back.
+[T 92473 Aggressive Encroachment | at=42.4,25.2,2521; place=Zephras Isle; xl=4.1]
 [T 92470 Foul Matriarch | at=42.8,23.7,2521; place=Zephras Isle; xl=4.5]
 [R Shaman - Zephras Isle | at=42.79,23.58,2521; class=SHAMAN; xl=5.1]
 Windshaper Boro is right here: pick up your new Shaman spells.
@@ -107,14 +107,14 @@ Alvarion Windfield has only one spawn point. If others are waiting for it, group
 [A 92682 Make Yourself Useful | at=46.7,82.0,2521; pre=92679; place=Zephras Isle; xl=8.5]
 Also pick up the Ripe Stormapple lying next to the quest giver: the quest needs it.
 [A 92683 Flutterfly Dust | at=46.7,82.0,2521; pre=92679; place=Zephras Isle; xl=8.5]
-[C 92682 Make Yourself Useful | at=47.9,81.0,2521; mob=Hungry Bandit; ml=9; item=253591:10; xl=8.5]
+[A 92684 Ornery Ornery Galestriders | at=46.7,82.0,2521; pre=92679; place=Zephras Isle; xl=8.5]
+[C 92682 Make Yourself Useful | at=47.7,81.0,2521; mob=Hungry Bandit; ml=9; item=253591:10; xl=8.5]
 [T 92682 Make Yourself Useful | at=46.7,82.0,2521; place=Zephras Isle; xl=8.5]
 [A 92698 What Is My Purpose? | at=48.9,78.2,2521; pre=92679; place=Zephras Isle; xl=8.8]
 [C 92683 Flutterfly Dust | at=50.5,79.6,2521; item=253595:5; xl=8.8]
 [T 92683 Flutterfly Dust | at=46.7,82.0,2521; place=Zephras Isle; xl=8.8]
 [T 92698 What Is My Purpose? | at=46.7,82.0,2521; place=Zephras Isle; xl=8.9]
-[A 92684 Ornery Ornery Galestriders | at=46.7,82.0,2521; pre=92679; place=Zephras Isle; danger=10; xl=9.0]
-[C 92684 Ornery Ornery Galestriders | at=57.7,70.3,2521; mob=Ornery Galestrider; ml=9; item=253597:7; danger=10; xl=9.0]
+[C 92684 Ornery Ornery Galestriders | at=57.3,69.7,2521; mob=Ornery Galestrider; ml=9; item=253597:7; xl=9.0]
 [R Hunter - Zephras Isle | at=59.56,72.63,2521; class=HUNTER; xl=9.0]
 Quel'ana Quickgale is right here: pick up your new Hunter spells.
 [R Rogue - Zephras Isle | at=59.9,72.48,2521; class=ROGUE; xl=9.0]
@@ -165,7 +165,7 @@ You have talent points from level 10 on: spend them (changing them later needs a
 [A 94006 The Great Ursera Spirit | at=64.0,75.1,2521; place=Zephras Isle; class=DRUID; race=Skyborne; xl=10.7]
 [T 94006 The Great Ursera Spirit | at=69.8,61.7,2521; place=Zephras Isle; class=DRUID; race=Skyborne; xl=10.7]
 [A 94638 Strength and Mercy | at=69.8,61.7,2521; pre=94006; place=Zephras Isle; class=DRUID; race=Skyborne; xl=10.7]
-[C 94638 Strength and Mercy | at=54.0,64.6,2521; mob=Ur'endra; class=DRUID; race=Skyborne; xl=10.7]
+[C 94638 Strength and Mercy | at=54,64.6,2521; mob=Ur'endra; class=DRUID; race=Skyborne; xl=10.7]
 [T 94638 Strength and Mercy | at=69.8,61.7,2521; place=Zephras Isle; class=DRUID; race=Skyborne; xl=10.7]
 [R Mage - Zephras Isle | at=45.1,45.87,2521; class=MAGE; xl=10.7]
 Shenaan Spellwind is right here: pick up your new Mage spells.
@@ -202,8 +202,8 @@ Coriella Calmbreeze has only one spawn point. If others are waiting for it, grou
 [A 93319 Pilfered Windstones | at=44.5,45.0,2521; pre=92514; place=Zephras Isle; xl=11.0]
 [A 92515 The Problem With Prideclaws | at=44.7,44.5,2521; pre=92514; place=Zephras Isle; xl=11.0]
 [A 92553 Restocking the Larders | at=43.9,43.8,2521; pre=92514; place=Zephras Isle; xl=11.0]
-[C 92553 Restocking the Larders | at=43.1,40.6,2521; mob=Galestrider / Foreststrider; item=6889:3,5469:8; drop=36; xl=11.0]
-[C 92515 The Problem With Prideclaws | at=43.1,39.8,2521; mob=Prideclaw; ml=6; item=252670:10; xl=11.0]
+[C 92553 Restocking the Larders | at=43,40.4,2521; mob=Galestrider / Foreststrider; item=6889:3,5469:8; drop=36; xl=11.0]
+[C 92515 The Problem With Prideclaws | at=42.8,40.0,2521; mob=Prideclaw; ml=6; item=252670:10; xl=11.0]
 [T 92553 Restocking the Larders | at=43.9,43.8,2521; place=Zephras Isle; xl=11.0]
 [T 92515 The Problem With Prideclaws | at=44.7,44.5,2521; place=Zephras Isle; xl=11.1]
 [C 92517 The Criminal Element | at=48.8,37.3,2521; mob=Highlands Bandit / "Badwind" Bennic; ml=7; xl=11.2]
@@ -249,7 +249,7 @@ Shenaan Spellwind is right here: pick up your new Mage spells.
 [T 93160 The Forest's Bounty | at=54.0,38.9,2521; place=Zephras Isle; xl=12.2]
 [C 93172 Free the Hollows | at=58.0,32.2,2521; mob=Wind Hollow; ml=11; xl=12.3]
 [T 93172 Free the Hollows | at=54.0,38.9,2521; place=Zephras Isle; xl=12.3]
-[C 93165 Mercy Falls on Deaf Ears | at=63.2,64.2,2521; mob=Al'Aketh Pillager; ml=9; xl=12.5]
+[C 93165 Mercy Falls on Deaf Ears | at=63.2,64.3,2521; mob=Al'Aketh Preacher; ml=9; xl=12.5]
 [C 92551 Stolen Supplies | at=65.7,66.9,2521; mob=Al'Aketh Healer; ml=10; race=Skyborne; xl=12.5]
 [T 92551 Stolen Supplies | at=45.2,45.2,2521; place=Zephras Isle; race=Skyborne; xl=12.5]
 [R Shaman - Zephras Isle | at=43.45,44.87,2521; class=SHAMAN; xl=12.6]

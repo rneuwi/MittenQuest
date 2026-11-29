@@ -4,7 +4,7 @@ MittenQuest:RegisterGuide([==[Horde 1-13 Mulgore (Tauren)]==], [==[
 #levels 1-13
 #faction Horde
 #race Tauren
-#next Horde 12-17 The Barrens, Silverpine Forest, Undercity
+#next Horde 12-16 The Barrens, Undercity, Silverpine Forest
 
 [S Mulgore | at=45.93,64.16,1412; xl=1.0]
 Talk to Innkeeper Kauth and make this inn your home.
@@ -150,105 +150,113 @@ You have talent points from level 10 on: spend them (changing them later needs a
 [T 6088 Taming the Beast | at=46.9,59.6,1412; place=Mulgore; class=HUNTER; race=Tauren; xl=10.2]
 [A 6089 Training the Beast | at=46.9,59.6,1412; pre=6088; place=Mulgore; class=HUNTER; race=Tauren; xl=10.2]
 [T 6089 Training the Beast | at=57.3,89.8,1456; place=Thunder Bluff; class=HUNTER; race=Tauren; xl=10.2]
-[C 759 Wildmane Totem | at=61.0,64.1,1412; mob=Prairie Wolf Alpha; ml=10; race=Tauren; xl=10.2]
-[T 759 Wildmane Totem | at=47.5,63.6,1412; place=Mulgore; race=Tauren; xl=10.2]
-[A 760 Wildmane Cleansing | at=47.5,63.6,1412; pre=759; place=Mulgore; race=Tauren; xl=10.4]
-[C 764 The Venture Co. | at=59.5,46.5,1412; mob=Venture Co. Worker / Venture Co. Supervisor; ml=10; xl=10.4]
-[T 773 Rite of Wisdom | at=58.3,30.7,1412; place=Mulgore; xl=10.4]
-[A 775 Journey into Thunder Bluff | at=58.3,30.7,1412; pre=773; place=Mulgore; xl=10.6]
-[C 861 The Hunter's Way | at=47.0,25.9,1412; mob=Flatland Prowler; ml=9; item=5203:4; drop=22; xl=10.6]
-[C 760 Wildmane Cleansing | at=42.7,25.0,1412; race=Tauren; xl=10.6]
-[R Druid - Mulgore | at=33.42,22.13,1412; class=DRUID; xl=10.6]
-Hana Lighthoof is right here: pick up your new Druid spells.
-You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[A 5922 Moonglade | at=76.5,27.2,1456; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.6]
-[T 5922 Moonglade | at=56.2,30.6,1450; place=Moonglade; class=DRUID; race=Tauren; xl=10.6]
-[A 5926 Heeding the Call | at=45.8,64.7,1456; ex=5927,5928; opt; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.6]
-[T 5926 Heeding the Call | at=76.5,27.2,1456; opt; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.6]
-[A 5930 Great Bear Spirit | at=56.2,30.6,1450; pre=5922; place=Moonglade; class=DRUID; race=Tauren; xl=10.6]
-[C 5930 Great Bear Spirit | at=39.1,27.5,1450; mob=Great Bear Spirit; class=DRUID; race=Tauren; xl=10.6]
-Great Bear Spirit has only one spawn point. If others are waiting for it, group up to share it.
-[T 5930 Great Bear Spirit | at=56.2,30.6,1450; place=Moonglade; class=DRUID; race=Tauren; xl=10.6]
-[A 5932 Back to Thunder Bluff | at=56.2,30.6,1450; pre=5930; place=Moonglade; class=DRUID; race=Tauren; xl=10.6]
-[T 5932 Back to Thunder Bluff | at=76.5,27.2,1456; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.6]
-[A 6002 Body and Heart | at=76.5,27.2,1456; pre=5932; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.6]
-[C 6002 Body and Heart | at=76.5,27.2,1456; mob=Lunaclaw Spirit; class=DRUID; race=Tauren; xl=10.6]
-Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
-[T 6002 Body and Heart | at=76.5,27.2,1456; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.6]
-[R Shaman - Mulgore | at=33.6,22.4,1412; class=SHAMAN; xl=10.6]
-Palah Thunderhoof is right here: pick up your new Shaman spells.
-You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[A 1523 Call of Fire | at=25.2,20.5,1456; ex=1522,2983,2984; opt; place=Thunder Bluff; class=SHAMAN; xl=10.6]
-[T 1523 Call of Fire | at=56.0,19.9,1413; opt; place=The Barrens; class=SHAMAN; xl=10.6]
-[A 1524 Call of Fire | at=56.0,19.9,1413; ex=97243; place=The Barrens; class=SHAMAN; xl=10.6]
-[T 1524 Call of Fire | at=38.5,59.0,1411; place=Durotar; class=SHAMAN; xl=10.6]
-[A 1518 Call of Earth | at=44.0,76.2,1411; pre=1520; ex=1521,92468,94375; place=Durotar; class=SHAMAN; xl=10.6]
-[T 1518 Call of Earth | at=42.4,69.2,1411; place=Durotar; class=SHAMAN; xl=10.6]
-[A 1525 Call of Fire | at=38.5,59.0,1411; pre=1524; place=Durotar; class=SHAMAN; xl=10.6]
-[C 1525 Call of Fire | at=57.3,24.6,1413; mob=Razormane Geomancer / Burning Blade Cultist; item=5026:1,6652:1; drop=1; class=SHAMAN; xl=10.6]
-[T 1525 Call of Fire | at=38.5,59.0,1411; place=Durotar; class=SHAMAN; xl=10.6]
-[A 1526 Call of Fire | at=38.5,59.0,1411; pre=1525; place=Durotar; class=SHAMAN; xl=10.6]
-[C 1526 Call of Fire | at=38.7,58.3,1411; mob=Minor Manifestation of Fire; class=SHAMAN; xl=10.6]
-Minor Manifestation of Fire has only 2 spawn points. If others are waiting for it, group up to share it.
-[T 1526 Call of Fire | at=39.0,58.2,1411; place=Durotar; class=SHAMAN; xl=10.6]
-[A 1527 Call of Fire | at=39.0,58.2,1411; pre=1526; place=Durotar; class=SHAMAN; xl=10.6]
-[T 1527 Call of Fire | at=56.0,19.9,1413; place=The Barrens; class=SHAMAN; xl=10.6]
-[T 760 Wildmane Cleansing | at=47.5,63.6,1412; place=Mulgore; race=Tauren; xl=10.6]
-[A 98435 Thunderhorn's Report | at=47.5,63.6,1412; pre=760; place=Mulgore; race=Tauren; xl=10.9]
-[T 764 The Venture Co. | at=54.8,64.3,1412; place=Mulgore; xl=10.9]
-[R Rogue - Orgrimmar | at=42.69,51.48,1454; class=ROGUE; xl=11.0]
+[R Rogue - Orgrimmar | at=42.69,51.48,1454; class=ROGUE; xl=10.2]
 Time to train: head to Gest in Orgrimmar for your new Rogue spells. The arrow takes you back to the route afterwards.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[R Priest - Orgrimmar | at=36.01,87.73,1454; class=PRIEST; xl=11.0]
+[R Priest - Orgrimmar | at=36.01,87.73,1454; class=PRIEST; xl=10.2]
 Time to train: head to X'yera in Orgrimmar for your new Priest spells. The arrow takes you back to the route afterwards.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[R Paladin - Thunder Bluff | at=25.36,14.64,1456; class=PALADIN; xl=11.0]
+[R Paladin - Thunder Bluff | at=25.36,14.64,1456; class=PALADIN; xl=10.2]
 Time to train: head to Alodan the Hopeful in Thunder Bluff for your new Paladin spells. The arrow takes you back to the route afterwards.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[R Warrior - Thunder Bluff | at=57.24,87.37,1456; class=WARRIOR; xl=11.0]
+[R Warrior - Thunder Bluff | at=57.24,87.37,1456; class=WARRIOR; xl=10.2]
 Time to train: head to Torm Ragetotem in Thunder Bluff for your new Warrior spells. The arrow takes you back to the route afterwards.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[A 1505 Veteran Uzzek | at=57.2,87.4,1456; ex=1819; opt; place=Thunder Bluff; class=WARRIOR; xl=11.0]
-[T 1505 Veteran Uzzek | at=61.4,21.1,1413; opt; place=The Barrens; class=WARRIOR; xl=11.0]
-[A 1498 Path of Defense | at=61.4,21.1,1413; ex=1819; place=The Barrens; class=WARRIOR; xl=11.0]
-[C 1498 Path of Defense | at=39.1,29.3,1411; mob=Thunder Lizard; item=6486:5; drop=16; class=WARRIOR; xl=11.0]
-[T 1498 Path of Defense | at=61.4,21.1,1413; place=The Barrens; class=WARRIOR; xl=11.0]
-[A 1502 Thun'grim Firegaze | at=61.4,21.1,1413; pre=1498; place=The Barrens; class=WARRIOR; xl=11.0]
-[T 1502 Thun'grim Firegaze | at=57.2,30.3,1413; place=The Barrens; class=WARRIOR; xl=11.0]
-[A 1503 Forged Steel | at=57.2,30.3,1413; pre=1502; place=The Barrens; class=WARRIOR; xl=11.0]
-[C 1503 Forged Steel | at=55.0,26.6,1413; class=WARRIOR; xl=11.0]
-[T 1503 Forged Steel | at=57.2,30.3,1413; place=The Barrens; class=WARRIOR; xl=11.0]
-[R Warlock - Orgrimmar | at=47.98,45.93,1454; class=WARLOCK; xl=11.0]
+[A 1505 Veteran Uzzek | at=57.2,87.4,1456; ex=1819; opt; place=Thunder Bluff; class=WARRIOR; xl=10.2]
+[T 1505 Veteran Uzzek | at=61.4,21.1,1413; opt; place=The Barrens; class=WARRIOR; xl=10.2]
+[A 1498 Path of Defense | at=61.4,21.1,1413; ex=1819; place=The Barrens; class=WARRIOR; xl=10.2]
+[C 1498 Path of Defense | at=39.1,29.3,1411; mob=Thunder Lizard; item=6486:5; drop=16; class=WARRIOR; xl=10.2]
+[T 1498 Path of Defense | at=61.4,21.1,1413; place=The Barrens; class=WARRIOR; xl=10.2]
+[A 1502 Thun'grim Firegaze | at=61.4,21.1,1413; pre=1498; place=The Barrens; class=WARRIOR; xl=10.2]
+[T 1502 Thun'grim Firegaze | at=57.2,30.3,1413; place=The Barrens; class=WARRIOR; xl=10.2]
+[A 1503 Forged Steel | at=57.2,30.3,1413; pre=1502; place=The Barrens; class=WARRIOR; xl=10.2]
+[C 1503 Forged Steel | at=55.0,26.6,1413; class=WARRIOR; xl=10.2]
+[T 1503 Forged Steel | at=57.2,30.3,1413; place=The Barrens; class=WARRIOR; xl=10.2]
+[R Druid - Mulgore | at=33.42,22.13,1412; class=DRUID; xl=10.2]
+Time to train: head to Hana Lighthoof in Mulgore for your new Druid spells. The arrow takes you back to the route afterwards.
+You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
+[A 5922 Moonglade | at=76.5,27.2,1456; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.2]
+[T 5922 Moonglade | at=56.2,30.6,1450; place=Moonglade; class=DRUID; race=Tauren; xl=10.2]
+[A 5926 Heeding the Call | at=45.8,64.7,1456; ex=5927,5928; opt; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.2]
+[T 5926 Heeding the Call | at=76.5,27.2,1456; opt; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.2]
+[A 5930 Great Bear Spirit | at=56.2,30.6,1450; pre=5922; place=Moonglade; class=DRUID; race=Tauren; xl=10.2]
+[C 5930 Great Bear Spirit | at=39.1,27.5,1450; mob=Great Bear Spirit; class=DRUID; race=Tauren; xl=10.2]
+Great Bear Spirit has only one spawn point. If others are waiting for it, group up to share it.
+[T 5930 Great Bear Spirit | at=56.2,30.6,1450; place=Moonglade; class=DRUID; race=Tauren; xl=10.2]
+[A 5932 Back to Thunder Bluff | at=56.2,30.6,1450; pre=5930; place=Moonglade; class=DRUID; race=Tauren; xl=10.2]
+[T 5932 Back to Thunder Bluff | at=76.5,27.2,1456; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.2]
+[A 6002 Body and Heart | at=76.5,27.2,1456; pre=5932; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.2]
+[C 6002 Body and Heart | at=76.5,27.2,1456; mob=Lunaclaw Spirit; class=DRUID; race=Tauren; xl=10.2]
+Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
+[T 6002 Body and Heart | at=76.5,27.2,1456; place=Thunder Bluff; class=DRUID; race=Tauren; xl=10.2]
+[R Shaman - Mulgore | at=33.6,22.4,1412; class=SHAMAN; xl=10.2]
+Time to train: head to Palah Thunderhoof in Mulgore for your new Shaman spells. The arrow takes you back to the route afterwards.
+You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
+[A 1523 Call of Fire | at=25.2,20.5,1456; ex=1522,2983,2984; opt; place=Thunder Bluff; class=SHAMAN; xl=10.2]
+[T 1523 Call of Fire | at=56.0,19.9,1413; opt; place=The Barrens; class=SHAMAN; xl=10.2]
+[A 1524 Call of Fire | at=56.0,19.9,1413; ex=97243; place=The Barrens; class=SHAMAN; xl=10.2]
+[T 1524 Call of Fire | at=38.5,59.0,1411; place=Durotar; class=SHAMAN; xl=10.2]
+[A 1518 Call of Earth | at=44.0,76.2,1411; pre=1520; ex=1521,92468,94375; place=Durotar; class=SHAMAN; xl=10.2]
+[T 1518 Call of Earth | at=42.4,69.2,1411; place=Durotar; class=SHAMAN; xl=10.2]
+[A 1525 Call of Fire | at=38.5,59.0,1411; pre=1524; place=Durotar; class=SHAMAN; xl=10.2]
+[C 1525 Call of Fire | at=57.3,24.6,1413; mob=Razormane Geomancer / Burning Blade Cultist; item=5026:1,6652:1; drop=1; class=SHAMAN; xl=10.2]
+[T 1525 Call of Fire | at=38.5,59.0,1411; place=Durotar; class=SHAMAN; xl=10.2]
+[A 1526 Call of Fire | at=38.5,59.0,1411; pre=1525; place=Durotar; class=SHAMAN; xl=10.2]
+[C 1526 Call of Fire | at=38.7,58.3,1411; mob=Minor Manifestation of Fire; class=SHAMAN; xl=10.2]
+Minor Manifestation of Fire has only 2 spawn points. If others are waiting for it, group up to share it.
+[T 1526 Call of Fire | at=39.0,58.2,1411; place=Durotar; class=SHAMAN; xl=10.2]
+[A 1527 Call of Fire | at=39.0,58.2,1411; pre=1526; place=Durotar; class=SHAMAN; xl=10.2]
+[T 1527 Call of Fire | at=56.0,19.9,1413; place=The Barrens; class=SHAMAN; xl=10.2]
+[R Warlock - Orgrimmar | at=47.98,45.93,1454; class=WARLOCK; xl=10.2]
 Time to train: head to Grol'dar in Orgrimmar for your new Warlock spells. The arrow takes you back to the route afterwards.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[A 1485 Vile Familiars | at=42.6,69,1411; ex=1470; place=Durotar; class=WARLOCK; xl=11.0]
-[C 1485 Vile Familiars | at=44.2,55.3,1411; mob=Vile Familiar; item=6487:6; drop=5; class=WARLOCK; xl=11.0]
-[T 1485 Vile Familiars | at=42.6,69,1411; place=Durotar; class=WARLOCK; xl=11.0]
-[A 1499 Vile Familiars | at=42.6,69,1411; pre=1485; place=Durotar; class=WARLOCK; xl=11.0]
-[T 1499 Vile Familiars | at=42.9,69.2,1411; place=Durotar; class=WARLOCK; xl=11.0]
-[A 1506 Gan'rul's Summons | at=54.4,41.3,1411; opt; place=Durotar; class=WARLOCK; xl=11.0]
-[T 1506 Gan'rul's Summons | at=48.2,45.3,1454; opt; place=Orgrimmar; class=WARLOCK; xl=11.0]
-[R Mage - Thunder Bluff | at=22.76,14.53,1456; class=MAGE; xl=11.0]
+[A 1485 Vile Familiars | at=42.6,69,1411; ex=1470; place=Durotar; class=WARLOCK; xl=10.2]
+[C 1485 Vile Familiars | at=44.2,55.3,1411; mob=Vile Familiar; item=6487:6; drop=5; class=WARLOCK; xl=10.2]
+[T 1485 Vile Familiars | at=42.6,69,1411; place=Durotar; class=WARLOCK; xl=10.2]
+[A 1499 Vile Familiars | at=42.6,69,1411; pre=1485; place=Durotar; class=WARLOCK; xl=10.2]
+[T 1499 Vile Familiars | at=42.9,69.2,1411; place=Durotar; class=WARLOCK; xl=10.2]
+[A 1506 Gan'rul's Summons | at=54.4,41.3,1411; opt; place=Durotar; class=WARLOCK; xl=10.2]
+[T 1506 Gan'rul's Summons | at=48.2,45.3,1454; opt; place=Orgrimmar; class=WARLOCK; xl=10.2]
+[R Mage - Thunder Bluff | at=22.76,14.53,1456; class=MAGE; xl=10.2]
 Time to train: head to Archmage Shymm in Thunder Bluff for your new Mage spells. The arrow takes you back to the route afterwards.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[A 1883 Speak with Un'thuwa | at=25.2,21.0,1456; ex=1882; opt; place=Thunder Bluff; class=MAGE; xl=11.0]
-[T 1883 Speak with Un'thuwa | at=56.3,75.1,1411; opt; place=Durotar; class=MAGE; xl=11.0]
-[G 37.8,59.6 1456 Travel to Thunder Bluff | xl=11.0]
-[S Thunder Bluff | at=45.81,64.71,1456; xl=11.0]
-Talk to Innkeeper Pala and make this inn your home.
-[A 744 Preparation for Ceremony | at=37.8,59.6,1456; place=Thunder Bluff; xl=11.0]
-[T 775 Journey into Thunder Bluff | at=60.3,51.7,1456; place=Thunder Bluff; xl=11.0]
-[T 98430 The Longwalkers | at=60.3,51.7,1456; place=Thunder Bluff; xl=11.1]
-[T 99082 The High Chieftain | at=60.3,51.7,1456; place=Thunder Bluff; xl=11.3]
-[A 5722 Searching for the Lost Satchel | at=70.1,29.5,1456; place=Thunder Bluff; xl=11.3]
-[A 5723 Testing an Enemy's Strength | at=70.1,29.5,1456; place=Thunder Bluff; xl=11.3]
-[T 98435 Thunderhorn's Report | at=78.6,28.6,1456; place=Thunder Bluff; race=Tauren; xl=11.3]
-[T 861 The Hunter's Way | at=61.5,80.9,1456; place=Thunder Bluff; xl=11.3]
-[P Thunder Bluff | at=47,49.83,1456; xl=11.5]
-[L 12 | xl=11.5]
+[A 1883 Speak with Un'thuwa | at=25.2,21.0,1456; ex=1882; opt; place=Thunder Bluff; class=MAGE; xl=10.2]
+[T 1883 Speak with Un'thuwa | at=56.3,75.1,1411; opt; place=Durotar; class=MAGE; xl=10.2]
+[G 37.8,59.6 1456 Travel to Thunder Bluff | xl=10.2]
+[A 744 Preparation for Ceremony | at=37.8,59.6,1456; place=Thunder Bluff; xl=10.2]
+[T 98430 The Longwalkers | at=60.3,51.7,1456; place=Thunder Bluff; xl=10.2]
+[T 99082 The High Chieftain | at=60.3,51.7,1456; place=Thunder Bluff; xl=10.4]
+[A 5723 Testing an Enemy's Strength | at=70.1,29.5,1456; place=Thunder Bluff; xl=10.4]
+[P Thunder Bluff | at=47,49.83,1456; xl=10.4]
+[H Mulgore | xl=10.4]
+[C 759 Wildmane Totem | at=61.0,64.1,1412; mob=Prairie Wolf Alpha; ml=10; race=Tauren; xl=10.4]
+[T 759 Wildmane Totem | at=47.5,63.6,1412; place=Mulgore; race=Tauren; xl=10.4]
+[A 760 Wildmane Cleansing | at=47.5,63.6,1412; pre=759; place=Mulgore; race=Tauren; xl=10.6]
+[C 764 The Venture Co. | at=59.5,46.5,1412; mob=Venture Co. Worker / Venture Co. Supervisor; ml=10; xl=10.6]
+[T 773 Rite of Wisdom | at=58.3,30.7,1412; place=Mulgore; xl=10.6]
+[A 775 Journey into Thunder Bluff | at=58.3,30.7,1412; pre=773; place=Mulgore; xl=10.8]
+[C 861 The Hunter's Way | at=47.0,25.9,1412; mob=Flatland Prowler; ml=9; item=5203:4; drop=22; xl=10.8]
+[C 760 Wildmane Cleansing | at=42.7,25.0,1412; race=Tauren; xl=10.8]
+[C 744 Preparation for Ceremony | at=32.4,32.9,1412; mob=Windfury Sorceress / Windfury Matriarch; ml=11; item=4752:6,4753:6; drop=40; xl=10.8]
+[T 760 Wildmane Cleansing | at=47.5,63.6,1412; place=Mulgore; race=Tauren; xl=10.8]
+[A 98435 Thunderhorn's Report | at=47.5,63.6,1412; pre=760; place=Mulgore; xl=11.1]
+[T 764 The Venture Co. | at=54.8,64.3,1412; place=Mulgore; xl=11.1]
+[G 38,55.9 1456 Travel to Thunder Bluff | xl=11.2]
+[T 744 Preparation for Ceremony | at=37.8,59.6,1456; place=Thunder Bluff; xl=11.2]
+[T 775 Journey into Thunder Bluff | at=60.3,51.7,1456; place=Thunder Bluff; xl=11.4]
+[A 5722 Searching for the Lost Satchel | at=70.1,29.5,1456; place=Thunder Bluff; xl=11.5]
+[T 98435 Thunderhorn's Report | at=78.6,28.6,1456; place=Thunder Bluff; xl=11.5]
+[T 861 The Hunter's Way | at=61.5,80.9,1456; place=Thunder Bluff; xl=11.5]
+[L 12 | xl=11.7]
 Grind mobs around your level here; more quests open at the next level.
+[R Priest - Thunder Bluff | at=25.32,15.27,1456; class=PRIEST; xl=12.0]
+Miles Welsh is right here: pick up your new Priest spells.
+[R Paladin - Thunder Bluff | at=25.36,14.64,1456; class=PALADIN; xl=12.0]
+Alodan the Hopeful is right here: pick up your new Paladin spells.
 [R Shaman - Thunder Bluff | at=22.82,21.11,1456; class=SHAMAN; xl=12.0]
 Siln Skychaser is right here: pick up your new Shaman spells.
+[R Mage - Thunder Bluff | at=22.76,14.53,1456; class=MAGE; xl=12.0]
+Archmage Shymm is right here: pick up your new Mage spells.
 [G 54.8,64.3 1412 Travel to Mulgore | xl=12.0]
 [A 98427 Ceasing Operations | at=54.8,64.3,1412; pre=98424; opt; place=Mulgore; xl=12.0]
 Group quest (elite enemies) - optional; the guide skips it if you don't take it.
@@ -260,13 +268,8 @@ Venture Co. Clearclutter has only one spawn point. If others are waiting for it,
 [A 770 The Demon Scarred Cloak | at=34.7,34.2,1412; opt; place=Mulgore; xl=12.1]
 Starts from Demon Scarred Cloak, which drops in this area.
 Group quest (elite enemies) - optional; the guide skips it if you don't take it.
-[C 744 Preparation for Ceremony | at=32.4,32.9,1412; mob=Windfury Sorceress / Windfury Matriarch; ml=11; item=4752:6,4753:6; drop=40; xl=12.1]
-[R Druid - Mulgore | at=33.42,22.13,1412; class=DRUID; xl=12.1]
-Hana Lighthoof is right here: pick up your new Druid spells.
 [T 770 The Demon Scarred Cloak | at=46.0,63.4,1412; place=Mulgore; opt; xl=12.1]
-[H Thunder Bluff | xl=12.2]
-[T 744 Preparation for Ceremony | at=37.8,59.6,1456; place=Thunder Bluff; xl=12.2]
-[L 13 | xl=12.4]
+[L 13 | xl=12.2]
 Grind mobs around your level here; more quests open at the next level.
 [D Ragefire Chasm | quests=5722,5723; lvl=15; at=52.6,49,1454; xl=13.0]
 Find a group for Ragefire Chasm. Quests you skip there are dropped automatically.
@@ -274,7 +277,7 @@ Find a group for Ragefire Chasm. Quests you skip there are dropped automatically
 Inside Ragefire Chasm: turned in to Maur Grimtotem.
 [A 5724 Returning the Lost Satchel | at=52.6,49,1454; pre=5722; place=Orgrimmar; xl=13.0]
 Inside Ragefire Chasm: picked up from Maur Grimtotem.
-[H Thunder Bluff | xl=13.0]
+[G 60.3,51.7 1456 Travel to Thunder Bluff | xl=13.0]
 [T 5723 Testing an Enemy's Strength | at=70.1,29.5,1456; place=Thunder Bluff; xl=13.0]
 [T 5724 Returning the Lost Satchel | at=70.1,29.5,1456; place=Thunder Bluff; xl=13.0]
 [G 51.5,30.34 1413 Travel to Crossroads, The Barrens | xl=13.0]

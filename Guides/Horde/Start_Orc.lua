@@ -4,7 +4,7 @@ MittenQuest:RegisterGuide([==[Horde 1-13 Durotar (Orc/Troll)]==], [==[
 #levels 1-13
 #faction Horde
 #race Orc, Troll
-#next Horde 12-17 The Barrens, Silverpine Forest, Undercity
+#next Horde 12-16 The Barrens, Undercity, Silverpine Forest
 
 [A 4641 Your Place In The World | at=43.3,68.5,1411; opt; place=Durotar; xl=1.0]
 [T 4641 Your Place In The World | at=42.1,68.3,1411; place=Durotar; xl=1.0]
@@ -302,11 +302,32 @@ Zalazane has only one spawn point. If others are waiting for it, group up to sha
 [L 12 | xl=11.8]
 Grind mobs around your level here; more quests open at the next level.
 [G 55.3,75.5 1411 Travel to Durotar | xl=12.0]
+[A 99052 Threat from Below | at=52.2,43.1,1411; pre=99051; opt; place=Durotar; xl=12.0]
+Group quest (elite enemies) - optional; the guide skips it if you don't take it.
+[R Hunter - Durotar | at=51.85,43.49,1411; class=HUNTER; xl=12.0]
+Thotar is right here: pick up your new Hunter spells.
+[R Rogue - Durotar | at=51.98,43.69,1411; class=ROGUE; xl=12.0]
+Kaplak is right here: pick up your new Rogue spells.
+[R Priest - Durotar | at=54.26,42.93,1411; class=PRIEST; xl=12.0]
+Tai'jin is right here: pick up your new Priest spells.
+[R Warrior - Durotar | at=54.19,42.47,1411; class=WARRIOR; xl=12.0]
+Tarshaw Jaggedscar is right here: pick up your new Warrior spells.
+[R Shaman - Durotar | at=54.42,42.59,1411; class=SHAMAN; xl=12.0]
+Swart is right here: pick up your new Shaman spells.
+[R Warlock - Durotar | at=54.38,41.2,1411; class=WARLOCK; xl=12.0]
+Dhugru Gorelust is right here: pick up your new Warlock spells.
+[A 816 Lost But Not Forgotten | at=43.1,30.2,1411; place=Durotar; xl=12.0]
 [A 96877 Halikor's Hoof | at=43.4,23.8,1411; opt; place=Durotar; xl=12.0]
 Starts from Halikor's Hoof, which drops in this area.
 Group quest (elite enemies) - optional; the guide skips it if you don't take it.
-[T 96877 Halikor's Hoof | at=63.3,44.8,1454; place=Orgrimmar; opt; xl=12.0]
-[L 13 | xl=12.1]
+[C 99052 Threat from Below | at=59.2,17.6,1411; mob=Aggor the Young; ml=11; opt; xl=12.0]
+Aggor the Young has only one spawn point. If others are waiting for it, group up to share it, or skip this step and come back.
+[T 99052 Threat from Below | at=52.2,43.1,1411; place=Durotar; opt; xl=12.0]
+[C 816 Lost But Not Forgotten | at=34.3,52.7,1411; mob=Corrupted Dreadmaw Crocolisk; ml=12; xl=12.1]
+Corrupted Dreadmaw Crocolisk has only 2 spawn points. If others are waiting for it, group up to share it, or skip this step and come back.
+[T 816 Lost But Not Forgotten | at=43.1,30.2,1411; place=Durotar; xl=12.1]
+[T 96877 Halikor's Hoof | at=63.3,44.8,1454; place=Orgrimmar; opt; xl=12.3]
+[L 13 | xl=12.4]
 Grind mobs around your level here; more quests open at the next level.
 [D Ragefire Chasm | quests=5728,5761; lvl=15; at=52.6,49,1454; xl=13.0]
 Find a group for Ragefire Chasm. Quests you skip there are dropped automatically.

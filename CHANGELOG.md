@@ -1,5 +1,26 @@
 # MittenQuest
 
+## Unreleased
+
+**Changes**
+- MittenQuest turns itself off at level 60. Ding 60 and the guide window, arrow, map pins,
+  waypoints, quest automation and map extras all go away with a congratulations message; log in
+  at 60 and none of it starts. Your settings are kept for your other characters.
+- Quest data updated to QuestieDB 46d104c (November 29), which adds Forever's new dungeons. The
+  routes now run Alcaz Prison (Dustwallow Marsh), Krol'dok Stronghold (Riverglades), The Drowned
+  City (Stranglethorn Vale) and Blackmaw Hold (Azshara) for both factions, with the quest chains
+  that lead to them. Horde picks up the long Riverglades chain into Krol'dok Stronghold.
+- The routes are longer for it: Horde about 144 hours from level 12 (up from 133), Alliance
+  about 129 hours from level 19 (up from 110). Horde grinds less than before; Alliance grinds a
+  little more.
+- Every guide after the starting zones was rebuilt and renamed. Guides you're partway through
+  pick up where you are from your quest log.
+- A few dungeon quests dropped off the route in the reshuffle: Alliance loses Agmond's Fate
+  (Uldaman), Into The Temple of Atal'Hakkar and The Essence of Eranikus (so no Sunken Temple run),
+  and Horde loses The Prophecy of Mosh'aru (Zul'Farrak).
+- The Man in the Iron Chains and More Valuable Than Gold (Alcaz Prison) aren't on the route yet:
+  the quest data puts their giver in the wrong dungeon.
+
 ## 1.6.9
 
 **Changes**

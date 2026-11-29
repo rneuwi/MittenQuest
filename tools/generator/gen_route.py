@@ -255,7 +255,7 @@ ENEMY_TERRITORY = TERRITORY['Alliance' if FACTION == 'Horde' else 'Horde']
 # Dungeon quests are a priority: pickups count this much more when choosing the next zone,
 # and they skip the "is the turn-in zone busy" and worth-the-time checks.
 DUNGEON_WEIGHT = 2.0
-FEEDER_DEPTH = 8               # chain steps leading to a dungeon quest count as dungeon work
+FEEDER_DEPTH = 14              # chain steps leading to a dungeon quest count as dungeon work
 RETRY_LATE = (0, 2, 4)         # a retried dropped chain step is taken this many levels past its own
 RETRY_SLOWER = 1.02            # a retry may cost at most 2% more /played
 FEEDER_ERRAND_AGE = 3          # carried this many levels: go do a dungeon chain step's objectives
@@ -1081,6 +1081,23 @@ for _ in range(FEEDER_DEPTH):
     if not _frontier:
         break
 DUNGEON_FEEDERS = dict(DUNGEON_FEEDERS)
+# Dungeon quest -> later quests of the same dungeon its chain opens (transitively).
+DUNGEON_FOLLOWONS = collections.defaultdict(set)
+for _q in QUESTS.values():
+    if _q.dungeon:
+        for _p in set(_q.preAll) | set(_q.preAny):
+            if _p in QUESTS and QUESTS[_p].dungeon == _q.dungeon:
+                DUNGEON_FOLLOWONS[_p].add(_q.id)
+for _ in range(FEEDER_DEPTH):
+    _grew = False
+    for _p, _fs in DUNGEON_FOLLOWONS.items():
+        _more = set().union(*(DUNGEON_FOLLOWONS.get(f, set()) for f in _fs)) - _fs - {_p}
+        if _more:
+            _fs |= _more
+            _grew = True
+    if not _grew:
+        break
+DUNGEON_FOLLOWONS = dict(DUNGEON_FOLLOWONS)
 
 
 def feeds_dungeon(q, dname):
@@ -1724,6 +1741,12 @@ class Sim:
         map_xp = collections.Counter()
         for picks in bundles.values():
             gained = {q.id for _, q, _ in picks} | {t for _, _, ts in picks for t in ts}
+            # The dungeon quests these open in turn, picked up inside or on the way back
+            # (Alcaz Prison: No Orc Left Behind -> The Honor of the Kor'kron -> Bad News for
+            # Folkar -> Thrall Needs to Know). Without them the Dustwallow trip for the chain's
+            # start was worth too little to make.
+            gained |= {f for t in list(gained) for f in DUNGEON_FOLLOWONS.get(t, ())
+                       if not self.has(f) and f not in self.active and f not in self.banned}
             bundle_xp = sum(QUESTS[t].xp for t in gained) * DUNGEON_WEIGHT
             for m in {m for m, _, _ in picks}:
                 map_xp[m] += bundle_xp
