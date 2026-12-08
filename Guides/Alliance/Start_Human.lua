@@ -4,7 +4,7 @@ MittenQuest:RegisterGuide([==[Alliance 1-20 Elwynn Forest, Duskwood, Loch Modan,
 #levels 1-20
 #faction Alliance
 #race Human
-#next Alliance 19-23 Wetlands, Redridge Mountains, Loch Modan
+#next Alliance 19-23 Wetlands, Redridge Mountains, Duskwood
 
 [A 783 A Threat Within | at=48.2,42.9,1429; place=Elwynn Forest; xl=1.0]
 [T 783 A Threat Within | at=48.9,41.6,1429; place=Elwynn Forest; xl=1.0]
@@ -91,12 +91,11 @@ Priestess Anetta is right here: pick up your new Priest spells.
 [A 5623 In Favor of the Light | at=49.8,39.5,1429; opt; place=Elwynn Forest; class=PRIEST; race=Human; xl=5.1]
 [T 5623 In Favor of the Light | at=43.3,65.7,1429; opt; place=Elwynn Forest; class=PRIEST; race=Human; xl=5.1]
 [A 5624 Garments of the Light | at=43.3,65.7,1429; place=Elwynn Forest; class=PRIEST; race=Human; xl=5.1]
-[C 5624 Garments of the Light | at=48.1,68.0,1429; mob=Guard Roberts; class=PRIEST; race=Human; xl=5.1]
-Guard Roberts has only one spawn point. If others are waiting for it, group up to share it.
+[C 5624 Garments of the Light | at=48.1,68.0,1429; class=PRIEST; race=Human; xl=5.1]
 [T 5624 Garments of the Light | at=43.3,65.7,1429; place=Elwynn Forest; class=PRIEST; race=Human; xl=5.1]
 [A 99127 A Net Disaster | at=47.5,62.2,1429; place=Elwynn Forest; xl=5.1]
 [A 99143 Bottles and Baubles | at=47.6,62.3,1429; place=Elwynn Forest; xl=5.1]
-[C 99127 A Net Disaster | at=48.9,64.8,1429; xl=5.1]
+[C 99127 A Net Disaster | at=48.9,64.9,1429; xl=5.1]
 [T 99127 A Net Disaster | at=47.5,62.2,1429; place=Elwynn Forest; xl=5.1]
 [A 99128 Slimy Menace | at=47.5,62.2,1429; pre=99127; place=Elwynn Forest; xl=5.5]
 [T 2158 Rest and Relaxation | at=43.8,65.8,1429; place=Elwynn Forest; xl=5.5]
@@ -194,7 +193,7 @@ You have talent points from level 10 on: spend them (changing them later needs a
 Surena Caledon has only one spawn point. If others are waiting for it, group up to share it.
 [T 1688 Surena Caledon | at=39.2,85.2,1453; place=Stormwind City; class=WARLOCK; xl=10.1]
 [A 1689 The Binding | at=39.2,85.2,1453; pre=1688; place=Stormwind City; class=WARLOCK; xl=10.1]
-[C 1689 The Binding | at=39.2,85.2,1453; mob=Summoned Voidwalker; class=WARLOCK; xl=10.1]
+[C 1689 The Binding | at=39.2,85.2,1453; class=WARLOCK; xl=10.1]
 Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
 [T 1689 The Binding | at=39.2,85.2,1453; place=Stormwind City; class=WARLOCK; xl=10.1]
 [R Warrior - Elwynn Forest | at=41.09,65.77,1429; class=WARRIOR; xl=10.1]
@@ -205,7 +204,7 @@ You have talent points from level 10 on: spend them (changing them later needs a
 [A 1639 Bartleby the Drunk | at=77.1,53.3,1453; ex=1678,1683; place=Stormwind City; class=WARRIOR; xl=10.1]
 [T 1639 Bartleby the Drunk | at=76.8,52.5,1453; place=Stormwind City; class=WARRIOR; xl=10.1]
 [A 1640 Beat Bartleby | at=76.8,52.5,1453; pre=1639; place=Stormwind City; class=WARRIOR; xl=10.1]
-[C 1640 Beat Bartleby | at=76.8,52.5,1453; mob=Bartleby; class=WARRIOR; xl=10.1]
+[C 1640 Beat Bartleby | at=76.8,52.5,1453; class=WARRIOR; xl=10.1]
 [T 1640 Beat Bartleby | at=76.8,52.5,1453; place=Stormwind City; class=WARRIOR; xl=10.1]
 [A 1665 Bartleby's Mug | at=76.8,52.5,1453; pre=1640; place=Stormwind City; class=WARRIOR; xl=10.1]
 [T 1665 Bartleby's Mug | at=77.1,53.3,1453; place=Stormwind City; class=WARRIOR; xl=10.1]
@@ -221,16 +220,11 @@ You have talent points from level 10 on: spend them (changing them later needs a
 Josephine Carson is right here: pick up your new Hunter spells.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
 [A 94792 Taming the Beast | at=41.1,66.2,1429; place=Elwynn Forest; class=HUNTER; xl=10.1]
-[C 94792 Taming the Beast | at=57.2,76.4,1429; mob=Rockhide Boar; class=HUNTER; xl=10.1]
+[C 94792 Taming the Beast | at=57.2,76.4,1429; class=HUNTER; xl=10.1]
 [T 94792 Taming the Beast | at=41.1,66.2,1429; place=Elwynn Forest; class=HUNTER; xl=10.1]
 [A 94863 Taming the Beast | at=41.1,66.2,1429; pre=94792; place=Elwynn Forest; class=HUNTER; xl=10.1]
 [C 94863 Taming the Beast | at=69.0,62.9,1429; mob=Gray Forest Wolf; class=HUNTER; xl=10.1]
 [T 94863 Taming the Beast | at=41.1,66.2,1429; place=Elwynn Forest; class=HUNTER; xl=10.1]
-[A 94864 Taming the Beast | at=41.1,66.2,1429; pre=94863; place=Elwynn Forest; class=HUNTER; xl=10.1]
-[C 94864 Taming the Beast | at=62.8,77.6,1429; mob=Young Forest Bear; class=HUNTER; xl=10.1]
-[T 94864 Taming the Beast | at=41.1,66.2,1429; place=Elwynn Forest; class=HUNTER; xl=10.1]
-[A 94793 Training the Beast | at=41.1,66.2,1429; pre=94864; place=Elwynn Forest; class=HUNTER; xl=10.1]
-[T 94793 Training the Beast | at=41.8,66.4,1429; place=Elwynn Forest; class=HUNTER; xl=10.1]
 [R Rogue - Elwynn Forest | at=43.87,65.94,1429; class=ROGUE; xl=10.1]
 Keryn Sylvius is right here: pick up your new Rogue spells.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
@@ -285,15 +279,6 @@ Group quest (elite enemies) - optional; the guide skips it if you don't take it.
 [A 46 Bounty on Murlocs | at=74.0,72.2,1429; pre=39; place=Elwynn Forest; xl=11.2]
 [C 46 Bounty on Murlocs | at=78.3,57.5,1429; mob=Murloc Lurker; ml=10; item=780:8; drop=45; xl=11.2]
 [T 46 Bounty on Murlocs | at=74.0,72.2,1429; place=Elwynn Forest; xl=11.2]
-[R Shaman - Ironforge | at=47.1,13.79,1455; class=SHAMAN; xl=11.4]
-Time to train: head to Eldrun Stormbreaker in Ironforge for your new Shaman spells. The arrow takes you back to the route afterwards.
-[A 94466 Call of Fire | at=32.2,66.0,1432; pre=94465; place=Loch Modan; class=SHAMAN; xl=11.4]
-[C 94466 Call of Fire | at=57.3,24.6,1413; mob=Razormane Geomancer / Burning Blade Cultist; item=5026:1,6652:1; drop=1; class=SHAMAN; xl=11.4]
-[T 94466 Call of Fire | at=32.2,66.0,1432; place=Loch Modan; class=SHAMAN; xl=11.4]
-[A 94467 Call of Fire | at=32.2,66.0,1432; pre=94466; place=Loch Modan; class=SHAMAN; xl=11.4]
-[C 94467 Call of Fire | at=38.7,58.3,1411; mob=Minor Manifestation of Fire; class=SHAMAN; xl=11.4]
-Minor Manifestation of Fire has only 2 spawn points. If others are waiting for it, group up to share it.
-[T 94467 Call of Fire | at=31.8,64.5,1432; place=Loch Modan; class=SHAMAN; xl=11.4]
 [G 56.4,30.5 1436 Travel to Westfall | xl=11.4]
 [T 184 Furlbrow's Deed | at=60.0,19.4,1436; place=Westfall; xl=11.4]
 [A 64 The Forgotten Heirloom | at=60.0,19.4,1436; place=Westfall; danger=12; xl=11.5]
@@ -386,6 +371,8 @@ Time to train: head to Demisette Cloyce in Stormwind City for your new Warlock s
 Time to train: head to Ander Germaine in Stormwind City for your new Warrior spells. The arrow takes you back to the route afterwards.
 [R Druid - Stormwind City | at=35.84,67.38,1453; class=DRUID; xl=14.3]
 Time to train: head to Sheldras Moontree in Stormwind City for your new Druid spells. The arrow takes you back to the route afterwards.
+[R Shaman - Ironforge | at=47.1,13.79,1455; class=SHAMAN; xl=14.3]
+Time to train: head to Eldrun Stormbreaker in Ironforge for your new Shaman spells. The arrow takes you back to the route afterwards.
 [F Sentinel Hill | xl=14.3]
 [A 92744 Murloc Gills | at=52.5,53.0,1436; place=Sentinel Hill; danger=15; xl=14.3]
 [A 14 The People's Militia | at=56.3,47.5,1436; pre=13; place=Westfall; danger=15; xl=14.3]
@@ -407,8 +394,14 @@ Starts from Captain Sander's Treasure Map, which drops in this area.
 [T 153 Red Leather Bandanas | at=54.0,53.0,1436; place=Sentinel Hill; xl=14.8]
 [T 139 Captain Sander's Hidden Treasure | at=40.6,17.0,1436; place=Westfall; xl=14.9]
 [A 140 Captain Sander's Hidden Treasure | at=40.6,17.0,1436; pre=139; place=Westfall; xl=15.1]
+[R Priest - Stormwind City | at=49.53,44.6,1453; class=PRIEST; xl=15.1]
+Time to train: head to High Priestess Laurena in Stormwind City for your new Priest spells. The arrow takes you back to the route afterwards.
+[A 93928 Of Mice and Milk | at=32.5,71.8,1436; place=Westfall; class=PRIEST; xl=15.1]
+[T 93928 Of Mice and Milk | at=35.7,10.8,1434; place=Stranglethorn Vale; class=PRIEST; xl=15.1]
 [R Shaman - Ironforge | at=47.1,13.79,1455; class=SHAMAN; xl=15.1]
 Time to train: head to Eldrun Stormbreaker in Ironforge for your new Shaman spells. The arrow takes you back to the route afterwards.
+[A 93928 Of Mice and Milk | at=32.5,71.8,1436; place=Westfall; class=SHAMAN; xl=15.1]
+[T 93928 Of Mice and Milk | at=35.7,10.8,1434; place=Stranglethorn Vale; class=SHAMAN; xl=15.1]
 [F Lakeshire | xl=15.1]
 [T 65 The Defias Brotherhood | at=21.4,45.4,1433; place=Redridge Mountains; xl=15.1]
 [A 132 The Defias Brotherhood | at=21.4,45.4,1433; pre=65; place=Redridge Mountains; xl=15.3]
@@ -477,7 +470,7 @@ Time to train: head to Osborne the Night Man in Stormwind City for your new Rogu
 [T 86614 Silver of the Waves | at=40.3,39.3,1432; place=Loch Modan; xl=16.5]
 [C 2038 Bingles' Missing Supplies | at=48.7,30.1,1432; xl=16.7]
 [C 385 Crocolisk Hunting | at=56.1,37.8,1432; mob=Loch Crocolisk; ml=15; item=2924:5,2925:6; drop=22; xl=16.7]
-[C 86758 Twisting the Knife | at=63.0,44.8,1432; mob=Daggerfang; ml=15; xl=16.7]
+[C 86758 Twisting the Knife | at=62.9,44.8,1432; mob=Daggerfang; ml=15; xl=16.7]
 [T 2038 Bingles' Missing Supplies | at=63.6,47.9,1432; place=Loch Modan; xl=16.7]
 [T 436 Ironband's Excavation | at=64.9,66.7,1432; place=Loch Modan; xl=16.8]
 [C 257 A Hunter's Boast | at=76.3,74.8,1432; mob=Mountain Buzzard; ml=16; xl=16.8]
@@ -493,7 +486,7 @@ Starts from Excavation Tools, which drops in this area.
 [T 86613 Excavation Tools | at=65.9,65.6,1432; place=Loch Modan; danger=18; xl=17.2]
 [C 297 Gathering Idols | at=70.9,64.3,1432; mob=Berserk Trogg; ml=20; item=2636:8; drop=91; danger=18; xl=17.4]
 [T 297 Gathering Idols | at=64.9,66.7,1432; place=Loch Modan; xl=17.4]
-[C 258 A Hunter's Challenge | at=62.4,38.4,1432; mob=Elder Mountain Boar; xl=17.5]
+[C 258 A Hunter's Challenge | at=62.4,38.4,1432; xl=17.5]
 [T 298 Excavation Progress Report | at=37.2,47.4,1432; place=Thelsamar; xl=17.5]
 [C 307 Filthy Paws | at=34.9,24.9,1432; xl=17.5]
 [T 307 Filthy Paws | at=24.8,18.4,1432; place=Loch Modan; xl=17.5]
@@ -515,8 +508,6 @@ Dargh Trueaim is right here: pick up your new Hunter spells.
 [C 217 In Defense of the King's Lands | at=34.6,90.5,1432; mob=Grawmug / Gnasher; ml=17; xl=18.4]
 Brawler has only one spawn point. If others are waiting for it, group up to share it, or skip this step and come back.
 [T 217 In Defense of the King's Lands | at=23.2,73.7,1432; place=Loch Modan; xl=18.4]
-[R Priest - Stormwind City | at=49.53,44.6,1453; class=PRIEST; xl=18.5]
-Time to train: head to High Priestess Laurena in Stormwind City for your new Priest spells. The arrow takes you back to the route afterwards.
 [R Warlock - Stormwind City | at=39.24,84.96,1453; class=WARLOCK; xl=18.5]
 Time to train: head to Demisette Cloyce in Stormwind City for your new Warlock spells. The arrow takes you back to the route afterwards.
 [R Warrior - Stormwind City | at=80.19,61.26,1453; class=WARRIOR; xl=18.5]
@@ -561,8 +552,8 @@ Old Murk-Eye has only one spawn point. If others are waiting for it, group up to
 [T 155 The Defias Brotherhood | at=56.3,47.5,1436; place=Westfall; xl=19.4]
 [A 166 The Defias Brotherhood | at=56.3,47.5,1436; pre=155; place=Westfall; xl=19.6]
 [A 214 Red Silk Bandanas | at=56.7,47.4,1436; pre=155; place=Westfall; xl=19.6]
-[R Warrior - Stormwind City | at=80.19,61.26,1453; class=WARRIOR; xl=19.6]
-Time to train: head to Ander Germaine in Stormwind City for your new Warrior spells. The arrow takes you back to the route afterwards.
+[R Priest - Stormwind City | at=49.53,44.6,1453; class=PRIEST; xl=19.6]
+Time to train: head to High Priestess Laurena in Stormwind City for your new Priest spells. The arrow takes you back to the route afterwards.
 [R Shaman - Ironforge | at=47.1,13.79,1455; class=SHAMAN; xl=19.6]
 Time to train: head to Eldrun Stormbreaker in Ironforge for your new Shaman spells. The arrow takes you back to the route afterwards.
 [F Lakeshire | xl=19.6]
@@ -620,7 +611,7 @@ Done near the quest giver: follow the quest text (summon, use the item or talk t
 [C 65602 What Is Love? | at=26.6,22.0,1440; class=WARLOCK; xl=20.0]
 [T 65602 What Is Love? | at=39.2,85.2,1453; place=Stormwind City; class=WARLOCK; xl=20.0]
 [A 65603 The Binding | at=39.2,85.2,1453; pre=65602; place=Stormwind City; class=WARLOCK; xl=20.0]
-[C 65603 The Binding | at=84.4,22.8,1458; mob=Summoned Incubus; class=WARLOCK; xl=20.0]
+[C 65603 The Binding | at=84.1,27.1,1458; mob=Summoned Incubus; class=WARLOCK; xl=20.0]
 [T 65603 The Binding | at=39.2,85.2,1453; place=Stormwind City; class=WARLOCK; xl=20.0]
 [R Rogue - Ironforge | at=51.96,14.84,1455; class=ROGUE; xl=20.0]
 Time to train: head to Hulfdan Blackbeard in Ironforge for your new Rogue spells. The arrow takes you back to the route afterwards.
@@ -628,26 +619,6 @@ Time to train: head to Hulfdan Blackbeard in Ironforge for your new Rogue spells
 Time to train: head to Eldrun Stormbreaker in Ironforge for your new Shaman spells. The arrow takes you back to the route afterwards.
 [A 94494 Call of Water | at=47.1,13.8,1455; place=Ironforge; class=SHAMAN; xl=20.0]
 [T 94494 Call of Water | at=41.8,19.1,1432; place=Loch Modan; class=SHAMAN; xl=20.0]
-[A 94495 Call of Water | at=41.8,19.1,1432; pre=94494; place=Loch Modan; class=SHAMAN; xl=20.0]
-[T 94495 Call of Water | at=65.8,76.5,1437; place=Wetlands; class=SHAMAN; xl=20.0]
-[A 94497 Call of Water | at=65.8,76.5,1437; pre=94495; place=Wetlands; class=SHAMAN; xl=20.0]
-[C 94497 Call of Water | at=65.8,76.5,1437; class=SHAMAN; xl=20.0]
-Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
-[T 94497 Call of Water | at=65.8,76.5,1437; place=Wetlands; class=SHAMAN; xl=20.0]
-[A 94499 Call of Water | at=65.8,76.5,1437; pre=94497; place=Wetlands; class=SHAMAN; xl=20.0]
-[C 94499 Call of Water | at=65.8,76.5,1437; class=SHAMAN; xl=20.0]
-Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
-[T 94499 Call of Water | at=65.8,76.5,1437; place=Wetlands; class=SHAMAN; xl=20.0]
-[A 94500 Call of Water | at=65.8,76.5,1437; pre=94499; place=Wetlands; class=SHAMAN; xl=20.0]
-[C 94500 Call of Water | at=65.8,76.5,1437; class=SHAMAN; xl=20.0]
-Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
-[T 94500 Call of Water | at=65.8,76.5,1437; place=Wetlands; class=SHAMAN; xl=20.0]
-[A 94501 Call of Water | at=65.8,76.5,1437; pre=94500; place=Wetlands; class=SHAMAN; xl=20.0]
-[T 94501 Call of Water | at=41.8,19.1,1432; place=Loch Modan; class=SHAMAN; xl=20.0]
-[A 94502 Call of Water | at=41.8,19.1,1432; pre=94501; place=Loch Modan; class=SHAMAN; xl=20.0]
-[C 94502 Call of Water | at=38.8,44.3,1421; mob=Corrupt Minor Manifestation of Water; class=SHAMAN; xl=20.0]
-Corrupt Minor Manifestation of Water has only one spawn point. If others are waiting for it, group up to share it.
-[T 94502 Call of Water | at=45.6,59.9,1436; place=Westfall; class=SHAMAN; xl=20.0]
 [F Stormwind | xl=20.0]
 [T 167 Oh Brother. . . | at=70.3,40.8,1453; place=Stormwind City; xl=20.0]
 [T 2040 Underground Assault | at=62.6,34.1,1453; place=Stormwind City; xl=20.0]

@@ -1,5 +1,25 @@
 # MittenQuest
 
+## Unreleased
+
+**Changes**
+- Quest data updated to QuestieDB c0d80b9 (December 1). Every guide after the starting zones was
+  rebuilt and most were renamed, as was the Horde Skyborne starting guide (now 1-14). Guides
+  you're partway through pick up where you are from your quest log.
+- Quests that only ask you to speak with someone (Right Place, Wrong Time for the Horde, Our Man
+  in Theramore for the Alliance) are no longer treated as a fight. Both factions' Alcaz Prison
+  chains are back on the route.
+- More dungeon quests are on the route. Horde: Into the Depths and Secret of the Circle (Sunken
+  Temple) and The Prophecy of Mosh'aru (Zul'Farrak). Alliance: Agmond's Fate and The Lost Tablets
+  of Will (Uldaman), and Marshal Windsor, Abandoned Hope and Incendius! (Blackrock Depths).
+- At level 60 the last guide now collects the dungeon quests you haven't picked up yet (Dire
+  Maul's Feathermoon quests, for example) and runs those dungeons, instead of leaving them out.
+- The routes are longer, mostly from extra dungeon runs: Horde about 148 hours from level 12
+  (up from 144), Alliance about 143 hours from level 19 (up from 129, with five more runs).
+  Both grind a few more levels than before.
+- The three State Secrets quests (Alcaz Prison) now need More Valuable Than Gold first, which is
+  still off the route because the quest data puts its giver in the wrong dungeon.
+
 ## 1.7.0
 
 **Changes**

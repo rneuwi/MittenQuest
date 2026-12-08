@@ -94,14 +94,22 @@ flight paths it passes, carries dungeon quests and schedules one run per dungeon
 leaves a zone when nothing worthwhile remains and picks the next zone by available quest
 XP minus a travel cost. Level is tracked with QuestieDB's per-quest XP (plus an estimate
 for kills). Quests it would have to abandon are banned and the route is re-simulated, and
-anything never handed in is pruned, so every pickup in the guide gets turned in.
+anything never handed in is pruned, so every pickup in the guide gets turned in. A creature
+objective naming a friendly NPC (or townsfolk, or a `not_mobs` entry) is someone to speak
+with, not a kill: one interaction, no `mob=` tag, no respawn wait.
 
 At 60 the route wraps up its dungeon work: it hands in finished dungeon quests and the chain
-steps leading to them, takes the dungeon quests those open in the same town, and runs the
-dungeons still carrying quests that aren't grey (Blackrock Depths' KILL ON SIGHT and Rise of
-the Machines chains open at 58). A dungeon chain step about to go grey is fetched whatever
-the trip costs ("last chance" in `dungeon_errand`), since otherwise the dungeon quest it leads
-to is lost for good.
+steps leading to them, takes the dungeon quests those open in the same town, then goes on
+errands for dungeon work still open and not grey (pickups, chain steps and their objectives,
+doing nothing else on those maps), and only then runs the dungeons still carrying quests
+(Blackrock Depths' KILL ON SIGHT and Rise of the Machines chains open at 58; Dire Maul's
+Feathermoon quests when the last levels were spent elsewhere). A dungeon chain step about to
+go grey is fetched whatever the trip costs ("last chance" in `dungeon_errand`), since
+otherwise the dungeon quest it leads to is lost for good. For a step already in the log (a
+delivery, or objectives still to do) that holds across the sea too. A chain step whose
+turn-in is where its dungeon quest starts skips the "turn-in map has other quests" check.
+A start item looted on a run with a full log is kept and its quest started once the run's
+hand-ins free a slot.
 
 ### Faction territory
 

@@ -71,6 +71,14 @@ def mob_level(e):
     return hi
 
 
+def townsfolk(e):
+    """Forever adds many NPCs without faction data, so they read as hostile. One that sells,
+    trains or gives quests is a townsperson, not a mob. Booty Bay's "Flipfin" (50) and Jenna
+    (42) made it a level 42 spot, holding back most of Stranglethorn until then."""
+    return (not e.get('friendlyToFaction') and not e.get('factionID')
+            and bool(e.get('npcFlags') or e.get('questStarts') or e.get('questEnds')))
+
+
 def elite_foe(e):
     """An elite-ranked NPC the player has to fight. Friendly NPCs that a quest only talks to
     (Forever ranks many quest NPCs elite, like guards) don't make it a group quest."""
@@ -620,6 +628,16 @@ def build_quests():
         for o in idx(obj, 1) or []:
             nid = idx(o, 1) if isinstance(o, (list, dict)) else o
             e = N.get(str(nid))
+            if e and (not hostile(e) or townsfolk(e) or int(nid) in CORR_NOT_MOBS):
+                # A friendly NPC is someone to speak with, not to kill: Forever records "Speak
+                # with Sergeant Ulka" (Right Place, Wrong Time) as a creature objective. Counted
+                # as a kill, the lone spawn read as a contested mob in a crowded camp, and the
+                # route never took the step that opens Alcaz Prison for the Horde. Townsfolk
+                # without faction data (Sully McCleary, Our Man in Theramore) count as friendly
+                # here too, as in the area danger model.
+                pts += spawns_of(e)
+                x.objects += 1
+                continue
             if e:
                 sp = spawns_of(e)
                 pts += sp
@@ -793,14 +811,6 @@ def pickup_lead(L):
 
 
 _HOSTILE_SPAWNS = collections.defaultdict(list)    # map -> [(x, y, level, npc id)]
-
-
-def townsfolk(e):
-    """Forever adds many NPCs without faction data, so they read as hostile. One that sells,
-    trains or gives quests is a townsperson, not a mob. Booty Bay's "Flipfin" (50) and Jenna
-    (42) made it a level 42 spot, holding back most of Stranglethorn until then."""
-    return (not e.get('friendlyToFaction') and not e.get('factionID')
-            and bool(e.get('npcFlags') or e.get('questStarts') or e.get('questEnds')))
 
 
 # Capitals (by area). No open-world mobs live there.
@@ -1188,7 +1198,9 @@ class Sim:
         self.prior = set(prior or ())
         self.uncertain = set()
         self.cprior = {}              # class -> class quests some starter already covered
-        self.banned = set(banned or ())   # quests a previous pass had to drop
+        # Quests a previous pass had to drop, and corrections.json 'skip' (the shared route
+        # never got those before 2026-12-03: only starters and class quests did).
+        self.banned = set(banned or ()) | CORR_SKIP
         self.keep = dict(keep or {})      # dropped dungeon chain step -> levels past its own to take it
         self._dest_cache = {}
         self.dropped = set()
@@ -1212,6 +1224,7 @@ class Sim:
         self.cblock_maps = set()
         self.talent_note = set()
         self.dual_note = set()
+        self.dungeon_only = False     # after 60: only dungeon quests and the chain steps to them
 
     # -- rules
     def race_ok(self, q):
@@ -1275,6 +1288,12 @@ class Sim:
             return False
         if q.dungeon:
             return True    # the run takes you there anyway; turn-ins in capitals are on the way
+        if self.dungeon_only:
+            return True    # after 60 the trip is made for the dungeon quest the chain leads to
+        if any(QUESTS[t].start and QUESTS[t].start[0] == q.finish[0] for t in DUNGEON_FEEDERS.get(q.id, ())):
+            return True    # its turn-in is where the dungeon quest starts: that's the point of the
+                           # trip (Down the Scarlet Path from Desolace to Southshore, for Scarlet
+                           # Monastery's In the Name of the Light)
         # Quests that send you to other maps (objectives or turn-in) are only taken when
         # those maps are places we'd go anyway: they have a few quests for our level.
         for m in {q.finish[0], q.target[0] if q.target else q.start[0]}:
@@ -1619,11 +1638,14 @@ class Sim:
             if st['complete']:
                 if q.finish[0] == mapID and not q.finishInside:
                     yield 'T', q, q.finish
-            elif q.target and q.target[0] == mapID and not q.dungeon and self.can_do_objectives(q):
+            elif q.target and q.target[0] == mapID and not q.dungeon and self.can_do_objectives(q) \
+                    and (not self.dungeon_only or dungeon_work(q)):
                 yield 'C', q, q.target
         n = len(self.active)
         if n < LOG_LIMIT:
             for q in self.map_quests.get(mapID, ()):
+                if self.dungeon_only and not (dungeon_work(q) and dungeon_priority(q)):
+                    continue
                 # The last slots are for quick quests, and for quests of a dungeon already in
                 # the log (they ride along on the same run) or chain steps toward one (a run's
                 # fetch trip to Burning Steppes for A Taste of Flame found no slot and Blackrock
@@ -1705,16 +1727,24 @@ class Sim:
         # they save.)
         for qid, st in self.active.items():
             q = QUESTS[qid]
-            if st['complete'] or q.dungeon or qid not in DUNGEON_FEEDERS or not q.target or not room:
+            if st['complete'] or q.dungeon or qid not in DUNGEON_FEEDERS or not q.target:
                 continue
-            if q.target[0] == current or not dungeon_priority(q) or not self.can_do_objectives(q) \
-                    or self.L - st['acceptL'] < FEEDER_ERRAND_AGE:
+            if q.target[0] == current or not dungeon_priority(q) or not self.can_do_objectives(q):
                 continue
             if allowed_maps and q.target[0] not in allowed_maps:
                 continue
+            # (After 60 there are no more levels to wait: go now.)
+            aged = self.L - st['acceptL'] >= FEEDER_ERRAND_AGE or self.dungeon_only
             for t in DUNGEON_FEEDERS[qid]:
                 if not self.has(t) and t not in self.active and t not in self.banned:
-                    bundles[QUESTS[t].dungeon].append((q.target[0], q, {t}))
+                    if room and aged:
+                        bundles[QUESTS[t].dungeon].append((q.target[0], q, {t}))
+                    # Last chance, as for deliveries below: Kurzen's Mystery, picked up in
+                    # Stranglethorn at 35 before its tablets were safe, was carried to 60 and
+                    # The Drowned City's Southshore quests went grey. Objectives take no slot.
+                    lvl = QUESTS[t].level
+                    if self.L - grey_gap(self.L) <= lvl < self.L + 2 - grey_gap(self.L + 2) and self.pos:
+                        last_chance.add(q.target[0])
         # Hand-ins: finished dungeon quests, and deliveries that move a dungeon chain along
         # (the Defias Brotherhood to Westfall).
         for qid, st in self.active.items():
@@ -1731,10 +1761,11 @@ class Sim:
                 if not self.has(t) and t not in self.active and t not in self.banned:
                     bundles[QUESTS[t].dungeon].append((q.finish[0], q, {t}))
                     # Last chance for what it opens (Lonebrow's Journal to Thalanaar before
-                    # The Crone of the Kraul goes grey).
+                    # The Crone of the Kraul goes grey), even across the sea: it's already in
+                    # the log (Return to Fel'Zerul, carried from the Hinterlands while the route
+                    # was in Kalimdor, reached Stonard at 60 with the Sunken Temple quest grey).
                     lvl = QUESTS[t].level
-                    if self.L - grey_gap(self.L) <= lvl < self.L + 2 - grey_gap(self.L + 2) \
-                            and self.pos and continent(self.map_area.get(q.finish[0])) == continent(self.pos[3]):
+                    if self.L - grey_gap(self.L) <= lvl < self.L + 2 - grey_gap(self.L + 2) and self.pos:
                         last_chance.add(q.finish[0])
         # A town with quests for several dungeons (Thunder Bluff: Ragefire Chasm and Wailing
         # Caverns) is one trip for all of them, so its value adds up every bundle it serves.
@@ -1750,7 +1781,9 @@ class Sim:
             bundle_xp = sum(QUESTS[t].xp for t in gained) * DUNGEON_WEIGHT
             for m in {m for m, _, _ in picks}:
                 map_xp[m] += bundle_xp
-        best, best_value = None, per_level * ERRAND_MIN
+        # After 60 (dungeon_only) no trip is too small: XP no longer matters, the dungeon
+        # quests do, and a level 59 bar made every errand look worthless.
+        best, best_value = None, -1e18 if self.dungeon_only else per_level * ERRAND_MIN
         for m in sorted(map_xp):
             value = map_xp[m] - self.travel_cost(m) + handins[m] * per_level * HANDIN_SLOT
             if value > best_value:
@@ -1798,6 +1831,8 @@ class Sim:
     def check_dungeons(self, area, force=False, cross=False, only=None):
         """Run each carried dungeon once it's ready. cross: the route would grind otherwise,
         so don't wait to be on the dungeon's continent. only: run just these dungeons."""
+        if self.dungeon_only and not force:
+            return    # collecting after 60: wrap_up_dungeons runs them once everything is picked up
         for dname, qids in list(self.carried_dungeon.items()):
             if only is not None and dname not in only:
                 continue
@@ -1848,9 +1883,18 @@ class Sim:
                 self.t += DUNGEON_SECONDS
                 if DUNGEON_XP_COUNTS:
                     self.add_xp(XP_TO_LEVEL[min(self.L, 59) - 1] * DUNGEON_RUN_XP)  # the run itself
-                self.inside_run(dname)
+                held = self.inside_run(dname)
                 if ent:
                     self.handin_at(ent[0])
+                # Start items looted with a full log: the hand-ins freed slots (Krol'dok
+                # Moulding, from Tunk, handed in to Kreza Darkthorn next to the entrance).
+                for q in held:
+                    if len(self.active) >= LOG_LIMIT or not self.eligible(q):
+                        continue
+                    self.accept(q)
+                    self.emit(f"Start it from {q.startName.split(',')[0]}, looted in {dname}.")
+                    if ent:
+                        self.handin_at(ent[0])
 
     def handin_at(self, mapID):
         """Right after a run: hand in what's finished on the entrance's map, and take what that
@@ -1868,7 +1912,10 @@ class Sim:
     def inside_run(self, dname):
         """During a run: hand in quests whose turn-in is inside and pick up quests whose giver
         (or start item) is inside, repeating while that opens more (Necklace Recovery, Take 2
-        -> Translating the Journal in Uldaman). Steps sit at the entrance with a note."""
+        -> Translating the Journal in Uldaman). Steps sit at the entrance with a note.
+        Returns the quests whose start item dropped while the log was full and that nothing in
+        here needs: you keep the item and start the quest once the run's hand-ins free a slot."""
+        held = []
         for _ in range(10):
             changed = False
             for qid in [q for q, st in self.active.items()
@@ -1883,6 +1930,8 @@ class Sim:
                 if not self.eligible(q) or (q.level > self.L + 5 and q.dungeon != dname):
                     continue
                 if len(self.active) >= LOG_LIMIT and not self.make_room():
+                    if q.itemStart and not (q.hasObjectives and q.dungeon == dname) and q not in held:
+                        held.append(q)
                     continue
                 self.accept(q)
                 self.emit(q.insideStartNote)
@@ -1900,6 +1949,7 @@ class Sim:
             self.carried_dungeon[dname] = left
         else:
             self.carried_dungeon.pop(dname, None)
+        return [q for q in held if q.id not in self.active]
 
     def dungeon_fetch(self, dname, ent):
         """A map on the dungeon's continent with quests for it to pick up now: the run waits
@@ -2148,15 +2198,21 @@ class Sim:
         # done on a late run (Hurley Blackbreath from Blackrock Depths at 58, the route hit 60
         # before Kharanos) are still handed in.
         if self.L >= until_level:
-            segments += self.wrap_up_dungeons(allowed_maps)
+            segments += self.wrap_up_dungeons(allowed_maps, collect=until_level >= 60)
         return segments
 
-    def wrap_up_dungeons(self, allowed_maps=None):
+    def wrap_up_dungeons(self, allowed_maps=None, collect=False):
         """At the end of the route: hand in finished dungeon quests and the chain steps that
         lead to them, take the dungeon quests those open in the same town, and run the dungeons
         still carrying unfinished quests that aren't grey yet. Blackrock Depths' late chains
         (KILL ON SIGHT, The Rise of the Machines: level 54-58 quests opened at 58) were left in
-        the log when the route hit 60 before their second run."""
+        the log when the route hit 60 before their second run.
+
+        With collect (the shared route's end), dungeon quests and chain steps toward them that
+        are still open and not grey are fetched too, one errand at a time, doing only that
+        dungeon work. Otherwise whatever the route hadn't picked up by 60 was lost: whether
+        Dire Maul's Feathermoon quests or the Alliance's Theramore chain into Alcaz Prison got
+        done hung on where the last levels happened to be spent."""
         segments = []
         reach = lambda m: not allowed_maps or m in allowed_maps
         for _ in range(LOG_LIMIT * 3):
@@ -2180,6 +2236,23 @@ class Sim:
                         self.accept(nq)
                 segments.append((self.pos[0], start_idx, len(self.steps), start_level, self.L))
                 continue
+            # Collect before running, so each dungeon is still one trip with all its quests.
+            if collect:
+                here = self.pos[0] if self.pos else None
+                self.dungeon_only = True
+                try:
+                    errand = self.dungeon_errand(here, allowed_maps)
+                    if errand is None and here is not None and self.next_action(here):
+                        errand = here    # dungeon work right where the route is
+                    if errand is not None and self.next_action(errand):
+                        if errand != here:
+                            self.travel_to(errand)
+                        self.run_map(errand, self.map_area[errand], allowed_maps)
+                finally:
+                    self.dungeon_only = False
+                if len(self.steps) != start_idx:
+                    segments.append((self.pos[0], start_idx, len(self.steps), start_level, self.L))
+                    continue
             due = {QUESTS[qid].dungeon for qid, st in self.active.items()
                    if not st['complete'] and QUESTS[qid].dungeon in self.carried_dungeon
                    and QUESTS[qid].level >= self.L - grey_gap(self.L)}
