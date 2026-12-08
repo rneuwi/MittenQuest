@@ -1,6 +1,6 @@
 # MittenQuest
 
-## Unreleased
+## 1.7.1
 
 **Changes**
 - Quest data updated to QuestieDB c0d80b9 (December 1). Every guide after the starting zones was
