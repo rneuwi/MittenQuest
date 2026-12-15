@@ -13,7 +13,7 @@ MittenQuest:RegisterGuide([==[Alliance 23-27 Duskwood, Wetlands, Redridge Mounta
 [T 56 The Night Watch | at=73.5,46.8,1431; place=Darkshire; xl=23.2]
 [A 57 The Night Watch | at=73.5,46.8,1431; pre=56; place=Darkshire; danger=24; xl=23.3]
 [A 245 Eight-Legged Menaces | at=45.1,67.0,1431; place=Duskwood; danger=24; xl=23.3]
-[A 79363 Silvia's Sword | at=21.4,67.6,1431; place=Duskwood; danger=24; xl=23.3]
+[A 79363 Silvia's Sword | at=21.8,67.9,1431; place=Duskwood; danger=24; xl=23.3]
 Starts from Silvia's Sword, which drops in this area.
 [C 96139 The Valor Family | at=21.1,55.6,1431; xl=23.3]
 [A 96137 Ira's Dagger | at=10.9,38.4,1431; place=Duskwood; danger=24; xl=23.3]
@@ -42,8 +42,6 @@ Bellygrub has only one spawn point. If others are waiting for it, group up to sh
 [T 115 Shadow Magic | at=28.4,49.0,1433; place=Redridge Mountains; opt; xl=24.2]
 [C 128 Blackrock Bounty | at=25.3,9.9,1433; mob=Blackrock Champion; ml=25; xl=24.3]
 [T 128 Blackrock Bounty | at=26.4,57.9,1433; place=Lakeshire; xl=24.3]
-[R Hunter - Stormwind City | at=67.35,36.25,1453; class=HUNTER; xl=24.4]
-Time to train: head to Einris Brightspear in Stormwind City for your new Hunter spells. The arrow takes you back to the route afterwards.
 [F Darkshire | xl=24.4]
 [A 66 The Legend of Stalvan | at=75.8,45.3,1431; place=Darkshire; xl=24.4]
 [A 165 The Hermit | at=75.3,48.8,1431; opt; place=Duskwood; danger=25; xl=24.4]
@@ -65,7 +63,7 @@ Time to train: head to Einris Brightspear in Stormwind City for your new Hunter 
 [A 81736 Duskwood Mission VII: Recover Shadowscythe | at=45.6,51.2,1431; place=Duskwood; danger=26; xl=25.0]
 [D The Stockade | quests=377,386,387,388; lvl=25; at=52.41,70.01,1453; xl=25.0]
 Find a group for The Stockade. Quests you skip there are dropped automatically.
-[T 387 Quell The Uprising | at=51.5,69.4,1453; place=Stormwind City; xl=25.0]
+[T 387 Quell the Uprising | at=51.5,69.4,1453; place=Stormwind City; xl=25.0]
 [A 2923 Tinkmaster Overspark | at=51.0,48.4,1453; opt; place=Stormwind City; xl=25.0]
 [A 2928 Gyrodrillmatic Excavationators | at=62.6,34.1,1453; place=Stormwind City; xl=25.0]
 [T 388 The Color of Blood | at=76.4,63.7,1453; place=Stormwind City; xl=25.0]
@@ -109,6 +107,8 @@ Maxan Anvol is right here: pick up your new Priest spells.
 Gimrizz Shadowcog is right here: pick up your new Warlock spells.
 [R Paladin - Dun Morogh | at=47.6,52.07,1426; class=PALADIN; xl=25.1]
 Azar Stronghammer is right here: pick up your new Paladin spells.
+[R Hunter - Dun Morogh | at=45.81,53.04,1426; class=HUNTER; xl=25.1]
+Grif Wildheart is right here: pick up your new Hunter spells.
 [R Shaman - Dun Morogh | at=47.58,51.95,1426; class=SHAMAN; xl=25.1]
 Ingrid Dunwald is right here: pick up your new Shaman spells.
 [G 75.8,47.6 1431 Travel to Duskwood | xl=25.1]
@@ -117,7 +117,7 @@ Ingrid Dunwald is right here: pick up your new Shaman spells.
 [A 173 Worgen in the Woods | at=75.8,47.6,1431; place=Darkshire; danger=26; xl=25.3]
 [T 165 The Hermit | at=28.1,31.5,1431; place=Duskwood; xl=25.3]
 [A 148 Supplies from Darkshire | at=28.1,31.5,1431; place=Duskwood; xl=25.3]
-[A 79362 Grant's Shield | at=20.6,35.6,1431; place=Duskwood; xl=25.3]
+[A 79362 Grant's Shield | at=20.4,35.7,1431; place=Duskwood; xl=25.3]
 Starts from Grant's Shield, which drops in this area.
 [C 57 The Night Watch | at=20.6,46.4,1431; mob=Skeletal Fiend / Skeletal Horror; ml=25; xl=25.3]
 [A 95 Sven's Revenge | at=7.8,34.1,1431; place=Duskwood; danger=26; xl=25.3]
@@ -176,8 +176,8 @@ Time to train: head to Bilban Tosslespanner in Ironforge for your new Warrior sp
 [T 98221 From the Ashes | at=9.9,57.5,1437; place=Menethil Harbor; xl=26.0]
 [A 473 Report to Captain Stoutfist | at=10.1,56.9,1437; pre=455; opt; place=Menethil Harbor; xl=26.2]
 [T 473 Report to Captain Stoutfist | at=9.9,57.5,1437; place=Menethil Harbor; xl=26.2]
-[A 472 Fall of Dun Modr | at=10.8,55.9,1437; place=Menethil Harbor; xl=26.2]
-[C 275 Blisters on The Land | at=27.4,37.1,1437; mob=Fen Creeper; ml=25; xl=26.2]
+[A 472 Fall of Dun Modr | at=10.8,55.9,1437; opt; place=Menethil Harbor; xl=26.2]
+[C 275 Blisters on the Land | at=27.4,37.1,1437; mob=Fen Creeper; ml=25; xl=26.2]
 [C 471 Apprentice's Duties | at=18.4,27.0,1437; mob=Giant Wetlands Crocolisk; ml=26; item=3348:6; drop=87; xl=26.2]
 [T 471 Apprentice's Duties | at=8.6,55.7,1437; place=Menethil Harbor; xl=26.2]
 [A 98072 Crocs of the Sky | at=8.6,55.7,1437; pre=471; place=Menethil Harbor; xl=26.3]
@@ -187,13 +187,13 @@ Time to train: head to Bilban Tosslespanner in Ironforge for your new Warrior sp
 [A 299 Uncovering the Past | at=38.8,52.4,1437; place=Wetlands; xl=26.4]
 [C 299 Uncovering the Past | at=34.2,47.6,1437; item=2658:4,2659:4,2660:4,2661:4; xl=26.4]
 [T 299 Uncovering the Past | at=38.8,52.4,1437; place=Wetlands; xl=26.4]
-[T 275 Blisters on The Land | at=56.4,40.4,1437; place=Wetlands; xl=26.6]
+[T 275 Blisters on the Land | at=56.4,40.4,1437; place=Wetlands; xl=26.6]
 [C 98072 Crocs of the Sky | at=66.0,44.5,1437; mob=Crimson Whelp; ml=26; item=279385:8; xl=26.7]
 [T 472 Fall of Dun Modr | at=49.8,18.3,1437; place=Wetlands; xl=26.7]
 [A 87491 Spark of Freedom | at=45.7,16.7,1437; place=Wetlands; xl=26.8]
 [T 87491 Spark of Freedom | at=49.9,18.1,1437; place=Wetlands; xl=26.8]
 [T 98072 Crocs of the Sky | at=8.6,55.7,1437; place=Menethil Harbor; xl=26.9]
-[A 98240 Crimson Crate Delivery | at=8.6,55.7,1437; pre=98072; place=Menethil Harbor; xl=27.1]
+[A 98240 Crimson Crate Delivery | at=8.6,55.7,1437; pre=98072; opt; place=Menethil Harbor; xl=27.1]
 [A 98815 Highland Hides | at=8.6,55.7,1437; pre=484; place=Menethil Harbor; xl=27.1]
 [A 464 War Banners | at=9.9,57.5,1437; place=Menethil Harbor; xl=27.1]
 [A 95647 Lost in the Thicket Things | at=11.9,58.8,1437; place=Menethil Harbor; xl=27.1]
@@ -203,7 +203,7 @@ Time to train: head to Bilban Tosslespanner in Ironforge for your new Warrior sp
 [T 464 War Banners | at=9.9,57.5,1437; place=Menethil Harbor; xl=27.2]
 [A 465 Nek'rosh's Gambit | at=9.9,57.5,1437; pre=464,98221; place=Menethil Harbor; xl=27.3]
 [T 465 Nek'rosh's Gambit | at=47.5,47.0,1437; place=Wetlands; xl=27.3]
-[A 98223 Old Habits | at=53.5,54.6,1437; place=Wetlands; xl=27.4]
+[A 98223 Old Habits | at=53.5,54.6,1437; pre=98221; place=Wetlands; xl=27.4]
 [T 98223 Old Habits | at=9.9,57.5,1437; place=Menethil Harbor; xl=27.4]
 [A 631 The Thandol Span | at=49.9,18.2,1437; place=Wetlands; xl=27.5]
 [T 631 The Thandol Span | at=51.3,8.0,1437; place=Wetlands; xl=27.5]

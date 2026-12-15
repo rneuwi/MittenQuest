@@ -170,19 +170,19 @@ Q[163] = { name = "Raven Hill", level = 20, minLevel = 17, map = 1431, x = 75.3,
 Q[164] = { name = "Deliveries to Sven", level = 23, minLevel = 17, map = 1431, x = 75.3, y = 48.8, giver = "Elaine Carevin", faction = "Alliance", turnin = { 1431, 7.8, 34.1 } }
 Q[165] = { name = "The Hermit", level = 25, minLevel = 17, map = 1431, x = 75.3, y = 48.8, giver = "Elaine Carevin", faction = "Alliance", turnin = { 1431, 28.1, 31.5 } }
 Q[166] = { name = "The Defias Brotherhood", level = 22, minLevel = 14, map = 1436, x = 56.3, y = 47.5, giver = "Gryan Stoutmantle", faction = "Alliance", pre = { 155 }, dungeon = "The Deadmines", turnin = { 1436, 56.3, 47.5 } }
-Q[167] = { name = "Oh Brother. . .", level = 20, minLevel = 15, map = 1453, x = 70.3, y = 40.8, giver = "Wilder Thistlenettle", faction = "Alliance", dungeon = "The Deadmines", turnin = { 1453, 70.3, 40.8 } }
+Q[167] = { name = "Oh Brother...", level = 20, minLevel = 15, map = 1453, x = 70.3, y = 40.8, giver = "Wilder Thistlenettle", faction = "Alliance", dungeon = "The Deadmines", turnin = { 1453, 70.3, 40.8 } }
 Q[168] = { name = "Collecting Memories", level = 18, minLevel = 14, map = 1453, x = 70.3, y = 40.8, giver = "Wilder Thistlenettle", faction = "Alliance", dungeon = "The Deadmines", turnin = { 1453, 70.3, 40.8 } }
 Q[169] = { name = "WANTED: Gath'Ilzogg", level = 26, minLevel = 15, map = 1433, x = 24.5, y = 46.2, giver = "Wanted: Gath'Ilzogg", start = "object", faction = "Alliance", group = true, turnin = { 1433, 24.9, 44.5 } }
 Q[170] = { name = "A New Threat", level = 2, minLevel = 1, map = 1426, x = 29.7, y = 71.2, giver = "Balir Frosthammer", faction = "Alliance", pre = { 179 }, turnin = { 1426, 29.7, 71.2 } }
 Q[173] = { name = "Worgen in the Woods", level = 28, minLevel = 23, map = 1431, x = 75.8, y = 47.6, giver = "Calor", faction = "Alliance", turnin = { 1431, 75.8, 47.6 } }
-Q[174] = { name = "Look To The Stars", level = 25, minLevel = 20, map = 1431, x = 79.8, y = 48.0, giver = "Viktori Prism'Antras", faction = "Alliance", turnin = { 1431, 79.8, 48.0 } }
-Q[175] = { name = "Look To The Stars", level = 25, minLevel = 20, map = 1431, x = 79.8, y = 48.0, giver = "Viktori Prism'Antras", faction = "Alliance", pre = { 174 }, turnin = { 1431, 82.0, 59.1 } }
+Q[174] = { name = "Look to the Stars", level = 25, minLevel = 20, map = 1431, x = 79.8, y = 48.0, giver = "Viktori Prism'Antras", faction = "Alliance", turnin = { 1431, 79.8, 48.0 } }
+Q[175] = { name = "Look to the Stars", level = 25, minLevel = 20, map = 1431, x = 79.8, y = 48.0, giver = "Viktori Prism'Antras", faction = "Alliance", pre = { 174 }, turnin = { 1431, 82.0, 59.1 } }
 Q[176] = { name = "WANTED: \"Hogger\"", level = 11, minLevel = 5, map = 1429, x = 24.6, y = 74.7, giver = "Wanted Poster", start = "object", faction = "Alliance", group = true, turnin = { 1429, 42.1, 65.9 } }
-Q[177] = { name = "Look To The Stars", level = 25, minLevel = 20, map = 1431, x = 82.0, y = 59.1, giver = "Blind Mary", faction = "Alliance", pre = { 175 }, turnin = { 1431, 79.8, 48.0 } }
+Q[177] = { name = "Look to the Stars", level = 25, minLevel = 20, map = 1431, x = 82.0, y = 59.1, giver = "Blind Mary", faction = "Alliance", pre = { 175 }, turnin = { 1431, 79.8, 48.0 } }
 Q[178] = { name = "Theocritus' Retrieval", level = 23, minLevel = 15, map = 1433, x = 73.9, y = 49.4, giver = "Drop: Glowing Shadowhide Pendant", start = "drop", item = "Glowing Shadowhide Pendant", from = { "Shadowhide Darkweaver", "Shadowhide Slayer", "Shadowhide Brute", "+5 more" }, faction = "Alliance", turnin = { 1429, 65.2, 69.7 } }
 Q[179] = { name = "Dwarven Outfitters", level = 1, minLevel = 1, map = 1426, x = 29.9, y = 71.2, giver = "Sten Stoutarm", faction = "Alliance", turnin = { 1426, 29.9, 71.2 } }
 Q[180] = { name = "WANTED: Lieutenant Fangore", level = 26, minLevel = 15, map = 1433, x = 21.7, y = 46.4, giver = "Wanted: Lieutenant Fangore", start = "object", faction = "Alliance", turnin = { 1433, 24.9, 44.5 } }
-Q[181] = { name = "Look To The Stars", level = 30, minLevel = 20, map = 1431, x = 79.8, y = 48.0, giver = "Viktori Prism'Antras", faction = "Alliance", pre = { 177 }, turnin = { 1431, 79.8, 48.0 } }
+Q[181] = { name = "Look to the Stars", level = 30, minLevel = 20, map = 1431, x = 79.8, y = 48.0, giver = "Viktori Prism'Antras", faction = "Alliance", pre = { 177 }, turnin = { 1431, 79.8, 48.0 } }
 Q[182] = { name = "The Troll Cave", level = 4, minLevel = 1, map = 1426, x = 25.1, y = 75.7, giver = "Grelin Whitebeard", faction = "Alliance", turnin = { 1426, 25.1, 75.7 } }
 Q[183] = { name = "The Boar Hunter", level = 3, minLevel = 1, map = 1426, x = 22.6, y = 71.4, giver = "Talin Keeneye", faction = "Alliance", turnin = { 1426, 22.6, 71.4 } }
 Q[184] = { name = "Furlbrow's Deed", level = 9, minLevel = 8, map = 1429, x = 26.2, y = 58.7, giver = "Drop: Westfall Deed", start = "drop", item = "Westfall Deed", from = { "Defias Bandit", "Defias Rogue Wizard", "Defias Ambusher", "+5 more" }, faction = "Alliance", turnin = { 1436, 60.0, 19.4 } }
@@ -266,7 +266,7 @@ Q[271] = { name = "Vyrin's Revenge", level = 20, minLevel = 15, map = 1432, x = 
 Q[272] = { name = "Trial of the Sea Lion", level = 16, minLevel = 16, map = 1450, x = 36.5, y = 40.1, giver = "Tajarri", faction = "Alliance", pre = { 29 }, race = { NIGHTELF = true, SKYBORNE_A = true }, class = { DRUID = true }, turnin = { 1450, 56.2, 30.6 } }
 Q[273] = { name = "Resupplying the Excavation", level = 15, minLevel = 10, map = 1432, x = 37.2, y = 47.4, giver = "Jern Hornhelm", faction = "Alliance", pre = { 302 }, turnin = { 1432, 52.2, 69.3 } }
 Q[274] = { name = "A Dark Threat Looms", level = 18, minLevel = 16, map = 1437, x = 50.0, y = 18.2, giver = "Ashlan Stonesmirk", faction = "Alliance", pre = { 161 }, turnin = { 1432, 46.0, 13.6 } }
-Q[275] = { name = "Blisters on The Land", level = 26, minLevel = 20, map = 1437, x = 56.4, y = 40.4, giver = "Rethiel the Greenwarden", faction = "Alliance", pre = { 277 }, turnin = { 1437, 56.4, 40.4 } }
+Q[275] = { name = "Blisters on the Land", level = 26, minLevel = 20, map = 1437, x = 56.4, y = 40.4, giver = "Rethiel the Greenwarden", faction = "Alliance", pre = { 277 }, turnin = { 1437, 56.4, 40.4 } }
 Q[276] = { name = "Tramping Paws", level = 21, minLevel = 20, map = 1437, x = 56.4, y = 40.4, giver = "Rethiel the Greenwarden", faction = "Alliance", turnin = { 1437, 56.4, 40.4 } }
 Q[277] = { name = "Fire Taboo", level = 23, minLevel = 20, map = 1437, x = 56.4, y = 40.4, giver = "Rethiel the Greenwarden", faction = "Alliance", pre = { 276 }, turnin = { 1437, 56.4, 40.4 } }
 Q[278] = { name = "A Dark Threat Looms", level = 18, minLevel = 16, map = 1432, x = 46.0, y = 13.6, giver = "Chief Engineer Hinderweir VII", faction = "Alliance", pre = { 274 }, group = true, turnin = { 1432, 46.0, 13.6 } }
@@ -295,8 +295,8 @@ Q[301] = { name = "Report to Ironforge", level = 15, minLevel = 10, map = 1432, 
 Q[302] = { name = "Powder to Ironband", level = 15, minLevel = 10, map = 1455, x = 74.6, y = 11.7, giver = "Prospector Stormpike", faction = "Alliance", pre = { 301 }, turnin = { 1432, 37.2, 47.4 } }
 Q[303] = { name = "The Dark Iron War", level = 30, minLevel = 22, map = 1437, x = 49.7, y = 18.2, giver = "Motley Garmason", faction = "Alliance", group = true, turnin = { 1437, 49.7, 18.2 } }
 Q[304] = { name = "A Grim Task", level = 34, minLevel = 26, map = 1437, x = 49.8, y = 18.3, giver = "Longbraid the Grim", faction = "Alliance", group = true, turnin = { 1437, 49.8, 18.3 } }
-Q[305] = { name = "In Search of The Excavation Team", level = 24, minLevel = 21, map = 1437, x = 11.5, y = 52.2, giver = "Tarrel Rockweaver", faction = "Alliance", turnin = { 1437, 38.9, 52.3 } }
-Q[306] = { name = "In Search of The Excavation Team", level = 24, minLevel = 21, map = 1437, x = 38.9, y = 52.3, giver = "Merrin Rockweaver", faction = "Alliance", pre = { 305 }, turnin = { 1437, 11.5, 52.2 } }
+Q[305] = { name = "In Search of the Excavation Team", level = 24, minLevel = 21, map = 1437, x = 11.5, y = 52.2, giver = "Tarrel Rockweaver", faction = "Alliance", turnin = { 1437, 38.9, 52.3 } }
+Q[306] = { name = "In Search of the Excavation Team", level = 24, minLevel = 21, map = 1437, x = 38.9, y = 52.3, giver = "Merrin Rockweaver", faction = "Alliance", pre = { 305 }, turnin = { 1437, 11.5, 52.2 } }
 Q[307] = { name = "Filthy Paws", level = 15, minLevel = 9, map = 1432, x = 24.8, y = 18.4, giver = "Mountaineer Stormpike", faction = "Alliance", turnin = { 1432, 24.8, 18.4 } }
 Q[309] = { name = "Protecting the Shipment", level = 15, minLevel = 10, map = 1432, x = 52.2, y = 69.4, giver = "Miran", faction = "Alliance", pre = { 454 }, turnin = { 1432, 65.9, 65.6 } }
 Q[310] = { name = "Bitter Rivals", level = 6, minLevel = 2, map = 1426, x = 30.2, y = 45.5, giver = "Marleth Barleybrew", faction = "Alliance", turnin = { 1426, 47.7, 52.7 } }
@@ -369,7 +369,7 @@ Q[382] = { name = "The Red Messenger", level = 5, minLevel = 2, map = 1420, x = 
 Q[383] = { name = "Vital Intelligence", level = 5, minLevel = 2, map = 1420, x = 32.1, y = 66.0, giver = "Executor Arren", faction = "Horde", pre = { 382 }, turnin = { 1420, 60.6, 51.8 } }
 Q[385] = { name = "Crocolisk Hunting", level = 15, minLevel = 10, map = 1432, x = 81.8, y = 61.7, giver = "Marek Ironheart", faction = "Alliance", turnin = { 1432, 81.8, 61.7 } }
 Q[386] = { name = "What Comes Around...", level = 25, minLevel = 22, map = 1433, x = 21.2, y = 46.6, giver = "Guard Berton", faction = "Alliance", dungeon = "The Stockade", turnin = { 1433, 21.2, 46.6 } }
-Q[387] = { name = "Quell The Uprising", level = 26, minLevel = 22, map = 1453, x = 51.5, y = 69.4, giver = "Warden Thelwater", faction = "Alliance", dungeon = "The Stockade", turnin = { 1453, 51.5, 69.4 } }
+Q[387] = { name = "Quell the Uprising", level = 26, minLevel = 22, map = 1453, x = 51.5, y = 69.4, giver = "Warden Thelwater", faction = "Alliance", dungeon = "The Stockade", turnin = { 1453, 51.5, 69.4 } }
 Q[388] = { name = "The Color of Blood", level = 26, minLevel = 22, map = 1453, x = 76.4, y = 63.7, giver = "Nikova Raskol", path = 1721, faction = "Alliance", dungeon = "The Stockade", turnin = { 1453, 76.4, 63.7 } }
 Q[389] = { name = "Bazil Thredd", level = 22, minLevel = 16, map = 1453, x = 57.7, y = 47.9, giver = "Baros Alexston", faction = "Alliance", pre = { 373 }, turnin = { 1453, 51.5, 69.4 } }
 Q[397] = { name = "You Have Served Us Well", level = 30, minLevel = 25, map = 1453, x = 40.1, y = 85.3, giver = "Zardeth of the Black Claw", faction = "Alliance", pre = { 336 }, race = { HUMAN = true, GNOME = true }, class = { WARLOCK = true }, turnin = { 1453, 40.2, 85.3 } }
@@ -576,7 +576,7 @@ Q[630] = { name = "Message in a Bottle", level = 51, minLevel = 45, map = 1434, 
 Q[631] = { name = "The Thandol Span", level = 31, minLevel = 26, map = 1437, x = 49.9, y = 18.2, giver = "Rhag Garmason", faction = "Alliance", turnin = { 1437, 51.3, 8.0 } }
 Q[632] = { name = "The Thandol Span", level = 31, minLevel = 26, map = 1437, x = 51.3, y = 8.0, giver = "Ebenezer Rustlocke's Corpse", start = "object", faction = "Alliance", pre = { 631 }, turnin = { 1437, 49.9, 18.2 } }
 Q[633] = { name = "The Thandol Span", level = 31, minLevel = 26, map = 1437, x = 49.9, y = 18.2, giver = "Rhag Garmason", faction = "Alliance", pre = { 632 }, turnin = { 1437, 49.9, 18.2 } }
-Q[634] = { name = "Plea To The Alliance", level = 31, minLevel = 28, map = 1437, x = 49.9, y = 18.2, giver = "Rhag Garmason", faction = "Alliance", pre = { 633 }, turnin = { 1417, 45.8, 47.6 } }
+Q[634] = { name = "Plea to the Alliance", level = 31, minLevel = 28, map = 1437, x = 49.9, y = 18.2, giver = "Rhag Garmason", faction = "Alliance", pre = { 633 }, turnin = { 1417, 45.8, 47.6 } }
 Q[635] = { name = "Crystal in the Mountains", level = 35, minLevel = 30, map = 1443, x = 54.8, y = 27.8, giver = "Drop: Pendant of Myzrael", start = "drop", item = "Pendant of Myzrael", from = { "Bloodscalp Warrior", "Bloodscalp Scout", "Bloodscalp Hunter", "+187 more" }, turnin = { 1417, 62.5, 33.7 } }
 Q[637] = { name = "Sully Balloo's Letter", level = 30, minLevel = 25, map = 1417, x = 44.3, y = 92.9, giver = "Drop: Waterlogged Envelope", start = "loot", item = "Waterlogged Envelope", from = { "Waterlogged Letter" }, faction = "Alliance", turnin = { 1455, 63.5, 67.3 } }
 Q[638] = { name = "Trollbane", level = 37, minLevel = 32, map = 1434, x = 32.2, y = 27.7, giver = "Nimboya", faction = "Horde", turnin = { 1417, 73.8, 34.0 } }
@@ -1160,7 +1160,7 @@ Q[1420] = { name = "Report to Helgrum", level = 40, minLevel = 30, map = 1418, x
 Q[1421] = { name = "The Lost Caravan", level = 35, minLevel = 30, map = 1435, x = 26.7, y = 59.8, giver = "Watcher Biggs", faction = "Alliance", pre = { 1396 }, turnin = { 1435, 26.7, 59.8 } }
 Q[1422] = { name = "Threat From the Sea", level = 45, minLevel = 35, map = 1435, x = 81.3, y = 81.0, giver = "Tok'Kar", faction = "Horde", pre = { 699 }, turnin = { 1435, 83.8, 80.4 } }
 Q[1424] = { name = "Pool of Tears", level = 43, minLevel = 38, map = 1435, x = 47.9, y = 54.8, giver = "Fel'zerul", faction = "Horde", turnin = { 1435, 47.9, 54.8 } }
-Q[1425] = { name = "Deliver the Shipment", level = 42, minLevel = 30, map = 1435, x = 26.7, y = 59.8, giver = "Watcher Biggs", faction = "Alliance", pre = { 1398 }, turnin = { 1419, 66.5, 21.4 } }
+Q[1425] = { name = "Deliver the First Shipment", level = 42, minLevel = 30, map = 1435, x = 26.7, y = 59.8, giver = "Watcher Biggs", faction = "Alliance", pre = { 1398 }, turnin = { 1419, 66.5, 21.4 } }
 Q[1426] = { name = "Threat From the Sea", level = 43, minLevel = 35, map = 1435, x = 83.8, y = 80.4, giver = "Katar", faction = "Horde", pre = { 1422 }, turnin = { 1435, 83.8, 80.4 } }
 Q[1427] = { name = "Threat From the Sea", level = 43, minLevel = 35, map = 1435, x = 83.8, y = 80.4, giver = "Katar", faction = "Horde", pre = { 1426 }, turnin = { 1435, 81.3, 81.0 } }
 Q[1428] = { name = "Continued Threat", level = 45, minLevel = 35, map = 1435, x = 83.8, y = 80.4, giver = "Katar", faction = "Horde", pre = { 1427 }, turnin = { 1435, 83.8, 80.4 } }
@@ -1498,7 +1498,7 @@ Q[2681] = { name = "The Stones That Bind Us", level = 57, minLevel = 45, map = 1
 Q[2701] = { name = "Heroes of Old", level = 57, minLevel = 45, map = 1435, x = 33.5, y = 66.0, giver = "Corporal Thund Splithoof", pre = { 2702 }, turnin = { 1435, 33.3, 66.2 } }
 Q[2702] = { name = "Heroes of Old", level = 57, minLevel = 45, map = 1435, x = 34.3, y = 66.1, giver = "Fallen Hero of the Horde", pre = { 2681 }, turnin = { 1435, 33.5, 66.0 } }
 Q[2742] = { name = "Rin'ji is Trapped!", level = 47, minLevel = 42, map = 1425, x = 30.7, y = 46.9, giver = "Rin'ji", faction = "Horde", turnin = { 1425, 86.3, 59.0 } }
-Q[2766] = { name = "Find OOX-22/FE!", level = 45, minLevel = 40, map = 1444, x = 73.1, y = 56.9, giver = "Drop: OOX-22/FE Distress Beacon", start = "drop", item = "OOX-22/FE Distress Beacon", from = { "Gordunni Ogre", "Gordunni Brute", "Gordunni Mauler", "+66 more" }, turnin = { 1444, 53.4, 55.7 } }
+Q[2766] = { name = "Find OOX-22/FE!", level = 45, minLevel = 40, map = 1444, x = 73.1, y = 56.9, giver = "Drop: OOX-22/FE Distress Beacon", start = "drop", item = "OOX-22/FE Distress Beacon", from = { "Gordunni Ogre", "Gordunni Brute", "Gordunni Mauler", "+65 more" }, turnin = { 1444, 53.4, 55.7 } }
 Q[2767] = { name = "Rescue OOX-22/FE!", level = 45, minLevel = 40, map = 1444, x = 53.4, y = 55.7, giver = "Homing Robot OOX-22/FE", pre = { 2766 }, turnin = { 1434, 28.4, 76.3 } }
 Q[2768] = { name = "Divino-matic Rod", level = 47, minLevel = 40, map = 1446, x = 52.5, y = 28.5, giver = "Chief Engineer Bilgewhizzle", dungeon = "Zul'Farrak", turnin = { 1446, 52.5, 28.5 } }
 Q[2769] = { name = "The Brassbolts Brothers", level = 46, minLevel = 40, map = 1455, x = 67.9, y = 46.1, giver = "Klockmort Spannerspan", faction = "Alliance", turnin = { 1441, 78.1, 77.1 } }
@@ -1682,9 +1682,9 @@ Q[3376] = { name = "Break Sharptusk!", level = 5, minLevel = 3, map = 1412, x = 
 Q[3377] = { name = "Prayer to Elune", level = 50, minLevel = 40, map = 1427, x = 29.6, y = 26.3, giver = "Zamael Lunthistle", faction = "Alliance", turnin = { 1427, 29.6, 26.3 } }
 Q[3378] = { name = "Prayer to Elune", level = 50, minLevel = 40, map = 1427, x = 29.6, y = 26.3, giver = "Zamael Lunthistle", faction = "Alliance", pre = { 3377 }, group = true, turnin = { 1457, 38.3, 81.0 } }
 Q[3380] = { name = "The Sunken Temple", level = 51, minLevel = 46, map = 1444, x = 74.4, y = 43.4, giver = "Witch Doctor Uzer'i", faction = "Horde", dungeon = "The Temple of Atal'Hakkar", turnin = { 1446, 52.7, 45.9 } }
-Q[3441] = { name = "Divine Retribution", level = 48, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Kalaran Windblade", turnin = { 1427, 39.1, 39.0 } }
-Q[3442] = { name = "The Flawless Flame", level = 48, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Kalaran Windblade", pre = { 3441 }, turnin = { 1427, 39.1, 39.0 } }
-Q[3443] = { name = "Forging the Shaft", level = 48, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Kalaran Windblade", pre = { 3442 }, turnin = { 1427, 39.1, 39.0 } }
+Q[3441] = { name = "Divine Retribution", level = 48, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Velarok Windblade", turnin = { 1427, 39.1, 39.0 } }
+Q[3442] = { name = "The Flawless Flame", level = 48, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Velarok Windblade", pre = { 3441 }, turnin = { 1427, 39.1, 39.0 } }
+Q[3443] = { name = "Forging the Shaft", level = 48, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Velarok Windblade", pre = { 3442 }, turnin = { 1427, 39.1, 39.0 } }
 Q[3444] = { name = "The Stone Circle", level = 51, minLevel = 46, map = 1446, x = 52.7, y = 45.9, giver = "Marvon Rivetseeker", turnin = { 1446, 52.7, 45.9 } }
 Q[3445] = { name = "The Sunken Temple", level = 51, minLevel = 46, map = 1444, x = 31.8, y = 45.6, giver = "Angelas Moonbreeze", faction = "Alliance", turnin = { 1446, 52.7, 45.9 } }
 Q[3446] = { name = "Into the Depths", level = 51, minLevel = 46, map = 1446, x = 52.7, y = 45.9, giver = "Marvon Rivetseeker", pre = { 3444 }, dungeon = "The Temple of Atal'Hakkar", turnin = { 1435, 69.9, 53.5 } }
@@ -1693,11 +1693,11 @@ Q[3448] = { name = "Passing the Burden", level = 52, minLevel = 45, map = 1455, 
 Q[3449] = { name = "Arcane Runes", level = 52, minLevel = 45, map = 1455, x = 31.0, y = 4.8, giver = "Tymor", faction = "Alliance", pre = { 3448 }, turnin = { 1447, 77.8, 91.4 } }
 Q[3450] = { name = "An Easy Pickup", level = 52, minLevel = 45, map = 1455, x = 31.0, y = 4.8, giver = "Tymor", faction = "Alliance", turnin = { 1455, 70.9, 94.6 } }
 Q[3451] = { name = "Signal for Pickup", level = 52, minLevel = 45, map = 1455, x = 70.9, y = 94.6, giver = "Xiggs Fuselighter", faction = "Alliance", pre = { 3450 }, turnin = { 1455, 70.9, 94.6 } }
-Q[3452] = { name = "The Flame's Casing", level = 50, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Kalaran Windblade", pre = { 3443 }, group = true, turnin = { 1427, 39.1, 39.0 } }
-Q[3453] = { name = "The Torch of Retribution", level = 50, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Kalaran Windblade", pre = { 3452 }, turnin = { 1427, 39.1, 39.0 } }
-Q[3454] = { name = "The Torch of Retribution", level = 50, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Kalaran Windblade", pre = { 3453 }, turnin = { 1427, 39.1, 39.1 } }
+Q[3452] = { name = "The Flame's Casing", level = 50, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Velarok Windblade", pre = { 3443 }, group = true, turnin = { 1427, 39.1, 39.0 } }
+Q[3453] = { name = "The Torch of Retribution", level = 50, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Velarok Windblade", pre = { 3452 }, turnin = { 1427, 39.1, 39.0 } }
+Q[3454] = { name = "The Torch of Retribution", level = 50, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Velarok Windblade", pre = { 3453 }, turnin = { 1427, 39.1, 39.1 } }
 Q[3461] = { name = "Return to Tymor", level = 52, minLevel = 45, map = 1447, x = 77.8, y = 91.4, giver = "Pilot Xiggs Fuselighter", faction = "Alliance", pre = { 3449 }, turnin = { 1455, 31.0, 4.8 } }
-Q[3462] = { name = "Squire Maltrake", level = 50, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Kalaran Windblade", pre = { 3454 }, turnin = { 1427, 39.2, 39 } }
+Q[3462] = { name = "Squire Maltrake", level = 50, minLevel = 40, map = 1427, x = 39.1, y = 39.0, giver = "Velarok Windblade", pre = { 3454 }, turnin = { 1427, 39.2, 39 } }
 Q[3463] = { name = "Set Them Ablaze!", level = 52, minLevel = 40, map = 1427, x = 39.2, y = 39, giver = "Squire Maltrake", pre = { 3462 }, turnin = { 1427, 39.2, 39 } }
 Q[3481] = { name = "Trinkets...", level = 50, minLevel = 40, map = 1427, x = 38.9, y = 39.0, giver = "Hoard of the Black Dragonflight", start = "object", pre = { 3463 }, turnin = { 1427, 38.9, 39.0 } }
 Q[3501] = { name = "Everything Counts In Large Amounts", level = 55, minLevel = 45, map = 1419, x = 52.0, y = 35.6, giver = "Kum'isha the Collector", turnin = { 1419, 52.0, 35.6 } }
@@ -1708,7 +1708,7 @@ Q[3507] = { name = "Betrayed", level = 56, minLevel = 44, map = 1447, x = 22.3, 
 Q[3512] = { name = "In Eranikus' Own Words", level = 55, minLevel = 48, map = 1435, x = 13.7, y = 71.7, giver = "Itharius", pre = { 3374 }, turnin = { 1452, 67.8, 27.4 } }
 Q[3513] = { name = "The Runed Scroll", level = 25, minLevel = 15, map = 1413, x = 46, y = 70, giver = "Drop: Runed Scroll", start = "drop", item = "Runed Scroll", from = { "Aean Swiftriver (rare elite)" }, faction = "Horde", group = true, turnin = { 1413, 48.1, 5.4 } }
 Q[3517] = { name = "Stealing Knowledge", level = 52, minLevel = 45, map = 1447, x = 22.6, y = 51.4, giver = "Jediga", faction = "Horde", turnin = { 1447, 22.6, 51.4 } }
-Q[3518] = { name = "Delivery to Magatha", level = 52, minLevel = 45, map = 1447, x = 22.6, y = 51.4, giver = "Jediga", faction = "Horde", pre = { 3517 }, turnin = { 1456, 69.8, 30.9 } }
+Q[3518] = { name = "Delivery to Magatha Grimtotem", level = 52, minLevel = 45, map = 1447, x = 22.6, y = 51.4, giver = "Jediga", faction = "Horde", pre = { 3517 }, turnin = { 1456, 69.8, 30.9 } }
 Q[3519] = { name = "A Friend in Need", level = 4, minLevel = 2, map = 1438, x = 54.6, y = 33.0, giver = "Iverron", faction = "Alliance", pre = { 4495 }, turnin = { 1438, 60.9, 42.0 } }
 Q[3520] = { name = "Screecher Spirits", level = 44, minLevel = 40, map = 1446, x = 67.0, y = 22.4, giver = "Yeh'kinya", turnin = { 1446, 67.0, 22.4 } }
 Q[3521] = { name = "Iverron's Antidote", level = 4, minLevel = 2, map = 1438, x = 60.9, y = 42.0, giver = "Dirania Silvershine", faction = "Alliance", pre = { 3519 }, turnin = { 1438, 60.9, 42.0 } }
@@ -1792,7 +1792,7 @@ Q[3962] = { name = "It's Dangerous to Go Alone", level = 56, minLevel = 47, map 
 Q[3981] = { name = "Commander Gor'shak", level = 52, minLevel = 48, map = 1418, x = 6.0, y = 47.7, giver = "Galamav the Marksman", faction = "Horde", pre = { 3906 }, dungeon = "Blackrock Depths", turnin = { 1427, 34.8, 85.3 } }
 Q[3982] = { name = "What Is Going On?", level = 54, minLevel = 48, map = 1427, x = 34.8, y = 85.3, giver = "Commander Gor'shak", start = "inside", faction = "Horde", pre = { 3981 }, dungeon = "Blackrock Depths", turnin = { 1427, 34.8, 85.3 } }
 Q[4001] = { name = "What Is Going On?", level = 54, minLevel = 48, map = 1427, x = 34.8, y = 85.3, giver = "Commander Gor'shak", start = "inside", faction = "Horde", pre = { 3982 }, dungeon = "Blackrock Depths", turnin = { 1454, 31.7, 37.8 } }
-Q[4002] = { name = "The Eastern Kingdom", level = 54, minLevel = 48, map = 1454, x = 31.7, y = 37.8, giver = "Thrall", faction = "Horde", pre = { 4001 }, dungeon = "Blackrock Depths", turnin = { 1454, 31.7, 37.8 } }
+Q[4002] = { name = "The Eastern Kingdoms", level = 54, minLevel = 48, map = 1454, x = 31.7, y = 37.8, giver = "Thrall", faction = "Horde", pre = { 4001 }, dungeon = "Blackrock Depths", turnin = { 1454, 31.7, 37.8 } }
 Q[4003] = { name = "The Royal Rescue", level = 59, minLevel = 48, map = 1454, x = 31.7, y = 37.8, giver = "Thrall", faction = "Horde", pre = { 4002 }, dungeon = "Blackrock Depths", turnin = { 1427, 34.8, 85.3 } }
 Q[4004] = { name = "The Princess Saved?", level = 60, minLevel = 48, map = 1427, x = 34.8, y = 85.3, giver = "Princess Moira Bronzebeard", start = "inside", faction = "Horde", pre = { 4003 }, dungeon = "Blackrock Depths", turnin = { 1454, 31.7, 37.8 } }
 Q[4005] = { name = "Aquementas", level = 54, minLevel = 47, map = 1448, x = 51.4, y = 81.5, giver = "Eridan Bluewind", pre = { 4084 }, turnin = { 1449, 41.9, 2.7 } }
@@ -1920,7 +1920,7 @@ Q[4602] = { name = "The Sparklematic 5200!", level = 30, minLevel = 25, map = 14
 Q[4605] = { name = "The Sparklematic 5200!", level = 30, minLevel = 25, map = 1426, x = 24.3, y = 39.8, giver = "The Sparklematic 5200", start = "inside", dungeon = "Gnomeregan", turnin = { 1426, 24.3, 39.8 } }
 Q[4606] = { name = "The Sparklematic 5200!", level = 30, minLevel = 25, map = 1426, x = 24.3, y = 39.8, giver = "The Sparklematic 5200", start = "inside", dungeon = "Gnomeregan", turnin = { 1426, 24.3, 39.8 } }
 Q[4621] = { name = "Avast Ye, Admiral!", level = 60, minLevel = 55, map = 1434, x = 30.6, y = 90.6, giver = "Fleet Master Firallon", turnin = { 1434, 30.6, 90.6 } }
-Q[4641] = { name = "Your Place In The World", level = 1, minLevel = 1, map = 1411, x = 43.3, y = 68.5, giver = "Kaltunk", faction = "Horde", turnin = { 1411, 42.1, 68.3 } }
+Q[4641] = { name = "Your Place in the World", level = 1, minLevel = 1, map = 1411, x = 43.3, y = 68.5, giver = "Kaltunk", faction = "Horde", turnin = { 1411, 42.1, 68.3 } }
 Q[4642] = { name = "Melding of Influences", level = 55, minLevel = 48, map = 1458, x = 47.5, y = 73.3, giver = "Chemist Fuely", faction = "Horde", pre = { 4293, 4294 }, turnin = { 1458, 47.5, 73.3 } }
 Q[4681] = { name = "Washed Ashore", level = 14, minLevel = 11, map = 1439, x = 36.6, y = 45.6, giver = "Gwennyth Bly'Leggonde", faction = "Alliance", pre = { 3524 }, turnin = { 1439, 36.6, 45.6 } }
 Q[4721] = { name = "Wild Guardians", level = 59, minLevel = 52, map = 1448, x = 34.7, y = 52.8, giver = "Trull Failbane", faction = "Horde", pre = { 4741 }, turnin = { 1448, 34.7, 52.8 } }
@@ -2176,13 +2176,13 @@ Q[5637] = { name = "Desperate Prayer", level = 10, minLevel = 10, map = 1426, x 
 Q[5638] = { name = "Desperate Prayer", level = 10, minLevel = 10, map = 1453, x = 35.7, y = 63.2, giver = "Nara Meideros", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1453, 49.5, 44.6 } }
 Q[5639] = { name = "Desperate Prayer", level = 10, minLevel = 10, map = 1455, x = 24.7, y = 8.2, giver = "High Priest Rohan", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1453, 49.5, 44.6 } }
 Q[5640] = { name = "Desperate Prayer", level = 10, minLevel = 10, map = 1457, x = 39.5, y = 81.2, giver = "Priestess Alathea", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1453, 49.5, 44.6 } }
-Q[5641] = { name = "A Lack of Fear", level = 20, minLevel = 20, map = 1455, x = 24.7, y = 8.2, giver = "High Priest Rohan", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1455, 24.7, 8.2 } }
+Q[5641] = { name = "Chastise", level = 20, minLevel = 20, map = 1455, x = 24.7, y = 8.2, giver = "High Priest Rohan", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1455, 24.7, 8.2 } }
 Q[5642] = { name = "Shadowguard", level = 20, minLevel = 20, map = 1456, x = 25.3, y = 15.3, giver = "Miles Welsh", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
-Q[5643] = { name = "Shadowguard", level = 20, minLevel = 20, map = 1458, x = 49.3, y = 17.1, giver = "Aelthalyste", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
-Q[5644] = { name = "Dark Sacrifice", level = 20, minLevel = 20, map = 1456, x = 25.3, y = 15.3, giver = "Miles Welsh", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49.3, 17.1 } }
-Q[5645] = { name = "A Lack of Fear", level = 20, minLevel = 20, map = 1453, x = 49.5, y = 44.6, giver = "High Priestess Laurena", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1455, 24.7, 8.2 } }
-Q[5646] = { name = "Dark Sacrifice", level = 20, minLevel = 20, map = 1454, x = 35.6, y = 87.8, giver = "Ur'kyo", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49.3, 17.1 } }
-Q[5647] = { name = "A Lack of Fear", level = 20, minLevel = 20, map = 1457, x = 39.5, y = 81.2, giver = "Priestess Alathea", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1455, 24.7, 8.2 } }
+Q[5643] = { name = "Shadowguard", level = 20, minLevel = 20, map = 1458, x = 49, y = 18.3, giver = "Aelthalyste", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
+Q[5644] = { name = "Dark Sacrifice", level = 20, minLevel = 20, map = 1456, x = 25.3, y = 15.3, giver = "Miles Welsh", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49, 18.3 } }
+Q[5645] = { name = "Chastise", level = 20, minLevel = 20, map = 1453, x = 49.5, y = 44.6, giver = "High Priestess Laurena", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1455, 24.7, 8.2 } }
+Q[5646] = { name = "Dark Sacrifice", level = 20, minLevel = 20, map = 1454, x = 35.6, y = 87.8, giver = "Ur'kyo", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49, 18.3 } }
+Q[5647] = { name = "Chastise", level = 20, minLevel = 20, map = 1457, x = 39.5, y = 81.2, giver = "Priestess Alathea", faction = "Alliance", race = { DWARF = true }, class = { PRIEST = true }, turnin = { 1455, 24.7, 8.2 } }
 Q[5648] = { name = "Garments of Spirituality", level = 4, minLevel = 5, map = 1411, x = 54.3, y = 42.9, giver = "Tai'jin", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1411, 54.3, 42.9 } }
 Q[5649] = { name = "In Favor of Spirituality", level = 4, minLevel = 5, map = 1411, x = 42.4, y = 68.8, giver = "Ken'jai", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1411, 54.3, 42.9 } }
 Q[5650] = { name = "Garments of Darkness", level = 4, minLevel = 5, map = 1420, x = 61.6, y = 52.2, giver = "Dark Cleric Beryl", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1420, 61.6, 52.2 } }
@@ -2191,12 +2191,12 @@ Q[5652] = { name = "Hex of Weakness", level = 10, minLevel = 10, map = 1454, x =
 Q[5654] = { name = "Hex of Weakness", level = 10, minLevel = 10, map = 1411, x = 54.3, y = 42.9, giver = "Tai'jin", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
 Q[5655] = { name = "Hex of Weakness", level = 10, minLevel = 10, map = 1412, x = 46.2, y = 62.3, giver = "Var'jun", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
 Q[5656] = { name = "Hex of Weakness", level = 10, minLevel = 10, map = 1456, x = 25.3, y = 15.3, giver = "Miles Welsh", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
-Q[5657] = { name = "Hex of Weakness", level = 10, minLevel = 10, map = 1458, x = 49.3, y = 17.1, giver = "Aelthalyste", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
-Q[5658] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1458, x = 49.3, y = 17.1, giver = "Aelthalyste", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49.3, 17.1 } }
-Q[5660] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1411, x = 54.3, y = 42.9, giver = "Tai'jin", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49.3, 17.1 } }
-Q[5661] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1412, x = 46.2, y = 62.3, giver = "Var'jun", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49.3, 17.1 } }
-Q[5662] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1454, x = 35.6, y = 87.8, giver = "Ur'kyo", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49.3, 17.1 } }
-Q[5663] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1456, x = 25.3, y = 15.3, giver = "Miles Welsh", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49.3, 17.1 } }
+Q[5657] = { name = "Hex of Weakness", level = 10, minLevel = 10, map = 1458, x = 49, y = 18.3, giver = "Aelthalyste", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
+Q[5658] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1458, x = 49, y = 18.3, giver = "Aelthalyste", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49, 18.3 } }
+Q[5660] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1411, x = 54.3, y = 42.9, giver = "Tai'jin", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49, 18.3 } }
+Q[5661] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1412, x = 46.2, y = 62.3, giver = "Var'jun", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49, 18.3 } }
+Q[5662] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1454, x = 35.6, y = 87.8, giver = "Ur'kyo", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49, 18.3 } }
+Q[5663] = { name = "Touch of Weakness", level = 10, minLevel = 10, map = 1456, x = 25.3, y = 15.3, giver = "Miles Welsh", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49, 18.3 } }
 Q[5672] = { name = "Elune's Grace", level = 20, minLevel = 20, map = 1457, x = 39.5, y = 81.2, giver = "Priestess Alathea", faction = "Alliance", race = { NIGHTELF = true }, class = { PRIEST = true }, turnin = { 1457, 39.5, 81.2 } }
 Q[5673] = { name = "Elune's Grace", level = 20, minLevel = 20, map = 1453, x = 49.5, y = 44.6, giver = "High Priestess Laurena", faction = "Alliance", race = { NIGHTELF = true }, class = { PRIEST = true }, turnin = { 1457, 39.5, 81.2 } }
 Q[5674] = { name = "Elune's Grace", level = 20, minLevel = 20, map = 1453, x = 35.7, y = 63.2, giver = "Nara Meideros", faction = "Alliance", race = { NIGHTELF = true }, class = { PRIEST = true }, turnin = { 1457, 39.5, 81.2 } }
@@ -2204,7 +2204,7 @@ Q[5675] = { name = "Elune's Grace", level = 20, minLevel = 20, map = 1455, x = 2
 Q[5676] = { name = "Arcane Feedback", level = 20, minLevel = 20, map = 1453, x = 49.5, y = 44.6, giver = "High Priestess Laurena", faction = "Alliance", race = { HUMAN = true }, class = { PRIEST = true }, turnin = { 1453, 49.5, 44.6 } }
 Q[5677] = { name = "Arcane Feedback", level = 20, minLevel = 20, map = 1455, x = 24.7, y = 8.2, giver = "High Priest Rohan", faction = "Alliance", race = { HUMAN = true }, class = { PRIEST = true }, turnin = { 1453, 49.5, 44.6 } }
 Q[5678] = { name = "Arcane Feedback", level = 20, minLevel = 20, map = 1457, x = 39.5, y = 81.2, giver = "Priestess Alathea", faction = "Alliance", race = { HUMAN = true }, class = { PRIEST = true }, turnin = { 1453, 49.5, 44.6 } }
-Q[5679] = { name = "Dark Sacrifice", level = 20, minLevel = 20, map = 1458, x = 49.3, y = 17.1, giver = "Aelthalyste", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49.3, 17.1 } }
+Q[5679] = { name = "Dark Sacrifice", level = 20, minLevel = 20, map = 1458, x = 49, y = 18.3, giver = "Aelthalyste", faction = "Horde", race = { SCOURGE = true }, class = { PRIEST = true }, turnin = { 1458, 49, 18.3 } }
 Q[5680] = { name = "Shadowguard", level = 20, minLevel = 20, map = 1454, x = 35.6, y = 87.8, giver = "Ur'kyo", faction = "Horde", race = { TROLL = true }, class = { PRIEST = true }, turnin = { 1454, 35.6, 87.8 } }
 Q[5713] = { name = "One Shot.  One Kill.", level = 15, minLevel = 10, map = 1439, x = 45.9, y = 90.3, giver = "Sentinel Aynasha", faction = "Alliance", turnin = { 1440, 26.6, 36.7 } }
 Q[5721] = { name = "The Battle of Darrowshire", level = 60, minLevel = 55, map = 1422, x = 39.5, y = 66.8, giver = "Chromie", pre = { 5941 }, turnin = { 1423, 31.1, 78.0 } }
@@ -2361,7 +2361,7 @@ Q[6382] = { name = "The Ashenvale Hunt", level = 20, minLevel = 20, map = 1413, 
 Q[6383] = { name = "The Ashenvale Hunt", level = 20, minLevel = 20, map = 1440, x = 73.8, y = 61.5, giver = "Senani Thunderheart", faction = "Horde", turnin = { 1440, 73.8, 61.5 } }
 Q[6384] = { name = "Ride to Orgrimmar", level = 10, minLevel = 10, map = 1413, x = 51.5, y = 30.3, giver = "Devrak", faction = "Horde", pre = { 6365 }, race = { ORC = true, TROLL = true }, turnin = { 1454, 54.1, 68.4 } }
 Q[6385] = { name = "Doras the Wind Rider Master", level = 10, minLevel = 10, map = 1454, x = 54.1, y = 68.4, giver = "Innkeeper Gryshka", faction = "Horde", pre = { 6384 }, race = { ORC = true, TROLL = true }, turnin = { 1454, 45.1, 63.9 } }
-Q[6386] = { name = "Return to the Crossroads.", level = 10, minLevel = 10, map = 1454, x = 45.1, y = 63.9, giver = "Doras", faction = "Horde", pre = { 6385 }, race = { ORC = true, TROLL = true }, turnin = { 1413, 52.6, 29.8 } }
+Q[6386] = { name = "Return to the Crossroads", level = 10, minLevel = 10, map = 1454, x = 45.1, y = 63.9, giver = "Doras", faction = "Horde", pre = { 6385 }, race = { ORC = true, TROLL = true }, turnin = { 1413, 52.6, 29.8 } }
 Q[6387] = { name = "Honor Students", level = 10, minLevel = 10, map = 1432, x = 37.0, y = 47.8, giver = "Brock Stoneseeker", faction = "Alliance", race = { DWARF = true, GNOME = true }, turnin = { 1432, 33.9, 51.0 } }
 Q[6388] = { name = "Gryth Thurden", level = 10, minLevel = 10, map = 1455, x = 51.5, y = 26.3, giver = "Golnir Bouldertoe", faction = "Alliance", pre = { 6391 }, race = { DWARF = true, GNOME = true }, turnin = { 1455, 55.5, 47.7 } }
 Q[6389] = { name = "A Plague Upon Thee", level = 55, minLevel = 48, map = 1422, x = 48.3, y = 32.0, giver = "Termite Barrel", start = "object", faction = "Alliance", pre = { 5904 }, turnin = { 1422, 43.4, 84.8 } }
@@ -2381,7 +2381,7 @@ Q[6461] = { name = "Blood Feeders", level = 19, minLevel = 13, map = 1442, x = 7
 Q[6462] = { name = "Troll Charm", level = 24, minLevel = 19, map = 1440, x = 11.7, y = 34.9, giver = "Mitsuwa", faction = "Horde", turnin = { 1440, 11.7, 34.9 } }
 Q[6481] = { name = "Earthen Arise", level = 20, minLevel = 14, map = 1442, x = 47.2, y = 64.0, giver = "Mor'rogal", faction = "Horde", pre = { 6421 }, group = true, turnin = { 1442, 47.2, 64.0 } }
 Q[6482] = { name = "Freedom to Ruul", level = 24, minLevel = 19, map = 1440, x = 41.5, y = 34.5, giver = "Ruul Snowhoof", faction = "Horde", turnin = { 1440, 74.1, 60.9 } }
-Q[6501] = { name = "The Dragon's Eye", level = 60, minLevel = 50, map = 1453, x = 80.2, y = 38.4, giver = "Highlord Bolvar Fordragon", faction = "Alliance", pre = { 6403 }, turnin = { 1452, 54.5, 51.2 } }
+Q[6501] = { name = "The Dragon's Eye", level = 60, minLevel = 50, map = 1453, x = 80.2, y = 38.4, giver = "Highlord Bolvar Fordragon", faction = "Alliance", turnin = { 1452, 54.5, 51.2 } }
 Q[6503] = { name = "Ashenvale Outrunners", level = 24, minLevel = 19, map = 1440, x = 71.1, y = 68.1, giver = "Kuray'bin", faction = "Horde", turnin = { 1440, 71.1, 68.1 } }
 Q[6504] = { name = "The Lost Pages", level = 30, minLevel = 23, map = 1440, x = 70.0, y = 71.2, giver = "Gurda Ragescar", faction = "Horde", turnin = { 1440, 70.0, 71.2 } }
 Q[6521] = { name = "An Unholy Alliance", level = 36, minLevel = 28, map = 1458, x = 56.2, y = 92.2, giver = "Varimathras", faction = "Horde", pre = { 6522 }, dungeon = "Razorfen Downs", turnin = { 1458, 56.2, 92.2 } }
@@ -2507,7 +2507,7 @@ Q[7639] = { name = "To Show Due Judgment", level = 60, minLevel = 60, map = 1455
 Q[7640] = { name = "Exorcising Terrordale", level = 60, minLevel = 60, map = 1453, x = 48.4, y = 50.2, giver = "Lord Grayson Shadowbreaker", faction = "Alliance", pre = { 7639 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 48.4, 50.2 } }
 Q[7641] = { name = "The Work of Grimand Elmore", level = 60, minLevel = 60, map = 1453, x = 48.4, y = 50.2, giver = "Lord Grayson Shadowbreaker", faction = "Alliance", pre = { 7640 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 59.7, 33.8 } }
 Q[7642] = { name = "Collection of Goods", level = 60, minLevel = 60, map = 1453, x = 59.7, y = 33.8, giver = "Grimand Elmore", faction = "Alliance", pre = { 7641 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 59.7, 33.8 } }
-Q[7643] = { name = "Ancient Equine Spirit", level = 60, minLevel = 60, map = 1453, x = 48.4, y = 50.2, giver = "Lord Grayson Shadowbreaker", faction = "Alliance", pre = { 7642 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1444, 60.3, 30.2 } }
+Q[7643] = { name = "Ancient Equine Spirit", level = 60, minLevel = 60, map = 1453, x = 48.4, y = 50.2, giver = "Lord Grayson Shadowbreaker", faction = "Alliance", pre = { 7648 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1444, 60.3, 30.2 } }
 Q[7644] = { name = "Blessed Arcanite Barding", level = 60, minLevel = 60, map = 1444, x = 60.3, y = 30.2, giver = "Ancient Equine Spirit", start = "inside", faction = "Alliance", pre = { 7643 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 48.4, 50.2 } }
 Q[7645] = { name = "Manna-Enriched Horse Feed", level = 60, minLevel = 60, map = 1424, x = 52.2, y = 55.5, giver = "Merideth Carlson", faction = "Alliance", race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1424, 52.2, 55.5 } }
 Q[7646] = { name = "The Divination Scryer", level = 60, minLevel = 60, map = 1453, x = 48.4, y = 50.2, giver = "Lord Grayson Shadowbreaker", faction = "Alliance", pre = { 7644 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 48.4, 50.2 } }
@@ -2559,10 +2559,11 @@ Q[7846] = { name = "Recover the Key!", level = 51, minLevel = 46, map = 1425, x 
 Q[7847] = { name = "Return to Primal Torntusk", level = 51, minLevel = 46, map = 1425, x = 59.7, y = 77.8, giver = "Elder Torntusk", faction = "Horde", pre = { 7846 }, turnin = { 1425, 78.2, 81.2 } }
 Q[7849] = { name = "Separation Anxiety", level = 50, minLevel = 46, map = 1425, x = 79.2, y = 79.5, giver = "Huntsman Markhor", faction = "Horde", turnin = { 1425, 79.2, 79.5 } }
 Q[7850] = { name = "Dark Vessels", level = 50, minLevel = 46, map = 1425, x = 78.2, y = 81.2, giver = "Primal Torntusk", faction = "Horde", turnin = { 1425, 78.2, 81.2 } }
-Q[7861] = { name = "Wanted: Vile Priestess Hexx and Her Minions", level = 51, minLevel = 46, map = 1425, x = 79.1, y = 79.0, giver = "Call to Arms!", start = "object", faction = "Horde", group = true, turnin = { 1425, 78.2, 81.2 } }
+Q[7861] = { name = "WANTED: Vile Priestess Hexx and Her Minions", level = 51, minLevel = 46, map = 1425, x = 79.1, y = 79.0, giver = "Call to Arms!", start = "object", faction = "Horde", group = true, turnin = { 1425, 78.2, 81.2 } }
 Q[7862] = { name = "Job Opening: Guard Captain of Revantusk Village", level = 51, minLevel = 46, map = 1425, x = 79.1, y = 79.0, giver = "Call to Arms!", start = "object", faction = "Horde", group = true, turnin = { 1425, 78.2, 81.2 } }
 Q[7877] = { name = "The Treasure of the Shen'dralar", level = 60, minLevel = 56, map = 1444, x = 60.3, y = 30.2, giver = "Shen'dralar Ancient", start = "inside", pre = { 7461 }, dungeon = "Dire Maul", turnin = { 1444, 62.5, 24.9 } }
 Q[8151] = { name = "The Hunter's Charm", level = 52, minLevel = 50, map = 1456, x = 57.3, y = 89.8, giver = "Holt Thunderhorn", alliance = { map = 1457, x = 42.2, y = 7.3, giver = "Dorion" }, class = { HUNTER = true }, turnin = { 1447, 42.4, 42.6 } }
+Q[8152] = { name = "Rapid Escape", level = 57, minLevel = 53, map = 1422, x = 70.1, y = 44.1, giver = "Argent Wayfinder", start = "object", pre = { 7790 } }
 Q[8153] = { name = "Courser Antlers", level = 52, minLevel = 50, map = 1447, x = 42.4, y = 42.6, giver = "Ogtinc", pre = { 8151 }, class = { HUNTER = true }, turnin = { 1447, 42.4, 42.6 } }
 Q[8231] = { name = "Wavethrashing", level = 52, minLevel = 50, map = 1447, x = 42.4, y = 42.6, giver = "Ogtinc", pre = { 8153 }, class = { HUNTER = true }, turnin = { 1447, 42.4, 42.6 } }
 Q[8232] = { name = "The Green Drake", level = 52, minLevel = 50, map = 1447, x = 42.4, y = 42.6, giver = "Ogtinc", pre = { 8231 }, class = { HUNTER = true }, group = true, turnin = { 1447, 42.4, 42.6 } }
@@ -2575,7 +2576,7 @@ Q[8251] = { name = "Magic Dust", level = 52, minLevel = 50, map = 1447, x = 29.2
 Q[8252] = { name = "The Siren's Coral", level = 52, minLevel = 50, map = 1447, x = 29.2, y = 40.2, giver = "Archmage Xylem", pre = { 8251 }, class = { MAGE = true }, turnin = { 1447, 29.2, 40.2 } }
 Q[8253] = { name = "Destroy Morphaz", level = 52, minLevel = 50, map = 1447, x = 29.2, y = 40.2, giver = "Archmage Xylem", pre = { 8252 }, class = { MAGE = true }, group = true, turnin = { 1447, 29.2, 40.2 } }
 Q[8254] = { name = "Cenarion Aid", level = 52, minLevel = 50, map = 1456, x = 24.6, y = 22.6, giver = "Malakai Cross", alliance = { map = 1453, x = 49.5, y = 45.2, giver = "Brother Joshua" }, class = { PRIEST = true }, turnin = { 1447, 42.4, 42.6 } }
-Q[8255] = { name = "Of Coursers We Know", level = 52, minLevel = 50, map = 1447, x = 42.4, y = 42.6, giver = "Ogtinc", pre = { 8254 }, class = { PRIEST = true }, turnin = { 1447, 42.4, 42.6 } }
+Q[8255] = { name = "Of Coursers We Know", level = 52, minLevel = 50, map = 1447, x = 42.4, y = 42.6, giver = "Ogtinc", class = { PRIEST = true }, turnin = { 1447, 42.4, 42.6 } }
 Q[8256] = { name = "The Ichor of Undeath", level = 52, minLevel = 50, map = 1447, x = 42.4, y = 42.6, giver = "Ogtinc", pre = { 8255 }, class = { PRIEST = true }, turnin = { 1447, 42.4, 42.6 } }
 Q[8257] = { name = "Blood of Morphaz", level = 52, minLevel = 50, map = 1447, x = 42.4, y = 42.6, giver = "Ogtinc", pre = { 8256 }, class = { PRIEST = true }, group = true, turnin = { 1448, 51.2, 82.1 } }
 Q[8258] = { name = "The Darkreaver Menace", level = 60, minLevel = 60, map = 1454, x = 38.7, y = 35.9, giver = "Sagorne Creststrider", faction = "Horde", pre = { 7667 }, class = { SHAMAN = true }, group = true, turnin = { 1454, 38.7, 35.9 } }
@@ -2588,7 +2589,7 @@ Q[8279] = { name = "The Twilight Lexicon", level = 60, minLevel = 54, map = 1451
 Q[8280] = { name = "Securing the Supply Lines", level = 55, minLevel = 54, map = 1451, x = 51.1, y = 38.3, giver = "Windcaller Proudhorn", turnin = { 1451, 51.1, 38.3 } }
 Q[8281] = { name = "Stepping Up Security", level = 57, minLevel = 54, map = 1451, x = 51.1, y = 38.3, giver = "Windcaller Proudhorn", pre = { 8280 }, turnin = { 1451, 51.1, 38.3 } }
 Q[8282] = { name = "Noggle's Lost Satchel", level = 58, minLevel = 54, map = 1451, x = 51.6, y = 38.5, giver = "Noggle Ficklespragg", pre = { 8278 }, turnin = { 1451, 51.6, 38.5 } }
-Q[8283] = { name = "Wanted - Deathclasp, Terror of the Sands", level = 59, minLevel = 54, map = 1451, x = 51.4, y = 38.3, giver = "Wanted Poster: Deathclasp", start = "object", group = true, turnin = { 1451, 50.8, 33.6 } }
+Q[8283] = { name = "WANTED: Deathclasp, Terror of the Sands", level = 59, minLevel = 54, map = 1451, x = 51.4, y = 38.3, giver = "Wanted Poster: Deathclasp", start = "object", group = true, turnin = { 1451, 50.8, 33.6 } }
 Q[8284] = { name = "The Twilight Mystery", level = 58, minLevel = 54, map = 1451, x = 49.7, y = 37.5, giver = "Geologist Larksbane", turnin = { 1451, 49.7, 37.5 } }
 Q[8285] = { name = "The Deserter", level = 59, minLevel = 54, map = 1451, x = 49.7, y = 37.5, giver = "Geologist Larksbane", pre = { 8284 }, turnin = { 1451, 67.2, 69.8 } }
 Q[8286] = { name = "What Tomorrow Brings", level = 60, minLevel = 60, map = 1451, x = 49.5, y = 36.5, giver = "Baristolth of the Shifting Sands", turnin = { 1451, 49.5, 36.5 } }
@@ -2770,11 +2771,11 @@ Q[76156] = { name = "Stalk With The Earthmother", level = 10, minLevel = 4, map 
 Q[76160] = { name = "Stalk With The Earthmother", level = 11, minLevel = 4, map = 1456, x = 39.4, y = 65.8, giver = "Boarton Shadetotem", faction = "Horde", pre = { 76156 }, race = { TAUREN = true }, turnin = { 1456, 39.4, 65.8 } }
 Q[76240] = { name = "Stalk With The Earthmother", level = 11, minLevel = 4, map = 1456, x = 39.4, y = 65.8, giver = "Boarton Shadetotem", faction = "Horde", pre = { 76160 }, race = { TAUREN = true }, turnin = { 1456, 39.4, 65.8 } }
 Q[78088] = { name = "A Strange Artifact", level = 30, minLevel = 22, map = 1439, x = 56.2, y = 26.4, giver = "Strange Orb", start = "object", faction = "Alliance", class = { PALADIN = true }, turnin = { 1440, 26.2, 38.7 } }
-Q[78089] = { name = "Advice From Stormwind", level = 30, minLevel = 22, map = 1440, x = 26.2, y = 38.7, giver = "Delgren the Purifier", faction = "Alliance", pre = { 78088 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
-Q[78090] = { name = "A Second Opinion", level = 30, minLevel = 22, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", pre = { 78089 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 39.9, 84.2 } }
-Q[78091] = { name = "Earning Your Salt", level = 30, minLevel = 22, map = 1453, x = 39.9, y = 84.2, giver = "Ursula Deline", faction = "Alliance", pre = { 78090 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 39.9, 84.2 } }
-Q[78092] = { name = "It Must Be Destroyed", level = 30, minLevel = 22, map = 1453, x = 39.9, y = 84.2, giver = "Ursula Deline", faction = "Alliance", pre = { 78091 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1440, 89.5, 77.0 } }
-Q[78093] = { name = "Return to Delgren", level = 30, minLevel = 22, map = 1440, x = 89.4, y = 77.0, giver = "Shattered Orb", start = "object", faction = "Alliance", pre = { 78092 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1440, 26.2, 38.7 } }
+Q[78089] = { name = "Advice From Stormwind", level = 30, minLevel = 22, map = 1440, x = 26.2, y = 38.7, giver = "Delgren the Purifier", faction = "Alliance", pre = { 78088 }, class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
+Q[78090] = { name = "A Second Opinion", level = 30, minLevel = 22, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", pre = { 78089 }, class = { PALADIN = true }, turnin = { 1453, 39.9, 84.2 } }
+Q[78091] = { name = "Earning Your Salt", level = 30, minLevel = 22, map = 1453, x = 39.9, y = 84.2, giver = "Ursula Deline", faction = "Alliance", pre = { 78090 }, class = { PALADIN = true }, turnin = { 1453, 39.9, 84.2 } }
+Q[78092] = { name = "It Must Be Destroyed", level = 30, minLevel = 22, map = 1453, x = 39.9, y = 84.2, giver = "Ursula Deline", faction = "Alliance", pre = { 78091 }, class = { PALADIN = true }, turnin = { 1440, 89.5, 77.0 } }
+Q[78093] = { name = "Return to Delgren", level = 30, minLevel = 22, map = 1440, x = 89.4, y = 77.0, giver = "Shattered Orb", start = "object", faction = "Alliance", pre = { 78092 }, class = { PALADIN = true }, turnin = { 1440, 26.2, 38.7 } }
 Q[78676] = { name = "The Eye of Bhossca", level = 35, minLevel = 25, map = 1421, x = 47.1, y = 71.0, giver = "Dead Drop", start = "object", pre = { 78307 }, class = { ROGUE = true }, turnin = { 1421, 47.1, 71.0 } }
 Q[78699] = { name = "The Eye of Bhossca", level = 35, minLevel = 25, map = 1421, x = 47.1, y = 71.0, giver = "Dead Drop", start = "object", pre = { 78676 }, class = { ROGUE = true }, turnin = { 1421, 47.1, 71.0 } }
 Q[79007] = { name = "... and that note you found", level = 22, minLevel = 14, map = 1413, x = 46.4, y = 73.9, giver = "Burned-Out Remains", start = "object", faction = "Horde", turnin = { 1436, 37.4, 50.7 } }
@@ -2785,23 +2786,23 @@ Q[79235] = { name = "On the Lam", level = 40, minLevel = 30, map = 1443, x = 62.
 Q[79236] = { name = "Cherry for Your Thoughts?", level = 40, minLevel = 30, map = 1434, x = 27.0, y = 77.3, giver = "Tokal", pre = { 79235 }, turnin = { 1434, 27.0, 77.3 } }
 Q[79242] = { name = "No Honor Among Thieves", level = 40, minLevel = 30, map = 1434, x = 27.0, y = 77.3, giver = "Tokal", pre = { 79236 }, turnin = { 1417, 94.1, 69.4 } }
 Q[79360] = { name = "Elemental Aid", level = 33, minLevel = 30, map = 1441, x = 46.1, y = 51.7, giver = "Rau Cliffrunner", faction = "Horde", class = { SHAMAN = true }, group = true, turnin = { 1441, 46.1, 51.7 } }
-Q[79362] = { name = "Grant's Shield", level = 25, minLevel = 18, map = 1431, x = 20.6, y = 35.6, giver = "Drop: Grant's Shield", start = "drop", item = "Grant's Shield", from = { "Lost Knight" }, faction = "Alliance", turnin = { 1431, 72.6, 47.6 } }
-Q[79363] = { name = "Silvia's Sword", level = 27, minLevel = 18, map = 1431, x = 21.4, y = 67.6, giver = "Drop: Silvia's Sword", start = "drop", item = "Silvia's Sword", from = { "Lost Defender" }, faction = "Alliance", turnin = { 1431, 72.6, 47.6 } }
+Q[79362] = { name = "Grant's Shield", level = 25, minLevel = 18, map = 1431, x = 20.4, y = 35.7, giver = "Drop: Grant's Shield", start = "drop", item = "Grant's Shield", from = { "Lost Knight" }, faction = "Alliance", turnin = { 1431, 72.6, 47.6 } }
+Q[79363] = { name = "Silvia's Sword", level = 27, minLevel = 18, map = 1431, x = 21.8, y = 67.9, giver = "Drop: Silvia's Sword", start = "drop", item = "Silvia's Sword", from = { "Lost Defender" }, faction = "Alliance", turnin = { 1431, 72.6, 47.6 } }
 Q[79364] = { name = "Eyes on the Sky", level = 33, minLevel = 30, map = 1441, x = 46.1, y = 51.7, giver = "Rau Cliffrunner", faction = "Horde", pre = { 79360 }, class = { SHAMAN = true }, turnin = { 1441, 53.5, 42.6 } }
 Q[79365] = { name = "With Wind Beneath Your Wings", level = 40, minLevel = 30, map = 1416, x = 80.5, y = 66.9, giver = "Bath'rah the Windwatcher", path = 6176, faction = "Horde", race = { ORC = true, TAUREN = true }, class = { SHAMAN = true }, turnin = { 1441, 46.1, 51.7 } }
 Q[79366] = { name = "Heed My Call", level = 40, minLevel = 30, map = 1441, x = 46.1, y = 51.7, giver = "Rau Cliffrunner", faction = "Horde", pre = { 79361 }, class = { SHAMAN = true }, group = true, turnin = { 1441, 46.1, 51.7 } }
 Q[79442] = { name = "The Tempest's Weapons", level = 40, minLevel = 30, map = 1441, x = 46.1, y = 51.7, giver = "Rau Cliffrunner", faction = "Horde", class = { SHAMAN = true }, turnin = { 1416, 80.5, 66.9 } }
 Q[79624] = { name = "Anyone Can Cook", level = 40, minLevel = 32, map = 1417, x = 33.6, y = 44.6, giver = "Drop: Illegible Recipe", start = "drop", item = "Illegible Recipe", from = { "Boulderfist Ogre", "Boulderfist Enforcer", "Boulderfist Brute", "+1 more" }, turnin = { 1417, 57.7, 74.7 } }
 Q[79939] = { name = "The Broken Hammer", level = 40, minLevel = 35, map = 1443, x = 52.7, y = 84.8, giver = "Broken Warhammer", start = "object", faction = "Alliance", class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
-Q[79940] = { name = "A Lost Brother", level = 40, minLevel = 35, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", pre = { 79939 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
-Q[79946] = { name = "A Brother In Need", level = 40, minLevel = 35, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", pre = { 79945 }, race = { HUMAN = true, DWARF = true }, class = { PALADIN = true } }
+Q[79940] = { name = "A Lost Brother", level = 40, minLevel = 35, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", pre = { 79939 }, class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
+Q[79946] = { name = "A Brother In Need", level = 40, minLevel = 35, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", pre = { 79945 }, class = { PALADIN = true } }
 Q[79980] = { name = "Scramble", level = 24, minLevel = 14, map = 1442, x = 40.8, y = 52.6, giver = "Pocket Litter", start = "object", pre = { 79192 }, turnin = { 1442, 39.6, 49.8 } }
 Q[80411] = { name = "The Talisman of Kazdor", level = 50, minLevel = 45, map = 1416, x = 84.5, y = 80.3, giver = "Fahrad", pre = { 80526 }, class = { ROGUE = true }, turnin = { 1416, 84.5, 80.3 } }
-Q[80453] = { name = "Best Laid Plans", level = 50, minLevel = 45, map = 1416, x = 84.5, y = 80.3, giver = "Fahrad", class = { ROGUE = true }, turnin = { 1416, 86.0, 80.0 } }
-Q[80454] = { name = "One Last Drop", level = 50, minLevel = 45, map = 1416, x = 86.0, y = 80.0, giver = "Zan Shivsproket", class = { ROGUE = true }, turnin = { 1421, 47.1, 71.0 } }
-Q[80455] = { name = "Biding Our Time", level = 50, minLevel = 45, map = 1421, x = 47.1, y = 71.0, giver = "Dead Drop", start = "object", class = { ROGUE = true }, turnin = { 1416, 84.5, 80.3 } }
+Q[80453] = { name = "Best Laid Plans", level = 50, minLevel = 45, map = 1416, x = 84.5, y = 80.3, giver = "Fahrad", pre = { 80411 }, class = { ROGUE = true }, turnin = { 1416, 86.0, 80.0 } }
+Q[80454] = { name = "One Last Drop", level = 50, minLevel = 45, map = 1416, x = 86.0, y = 80.0, giver = "Zan Shivsproket", pre = { 80453 }, class = { ROGUE = true }, turnin = { 1421, 47.1, 71.0 } }
+Q[80455] = { name = "Biding Our Time", level = 50, minLevel = 45, map = 1421, x = 47.1, y = 71.0, giver = "Dead Drop", start = "object", pre = { 80454 }, class = { ROGUE = true }, turnin = { 1416, 84.5, 80.3 } }
 Q[80526] = { name = "Fool Me Twice", level = 50, minLevel = 45, map = 1416, x = 84.5, y = 80.3, giver = "Fahrad", class = { ROGUE = true }, turnin = { 1416, 84.5, 80.3 } }
-Q[81570] = { name = "Jarl Needs a Blade", level = 35, minLevel = 30, map = 1445, x = 55.4, y = 26.3, giver = "\"Swamp Eye\" Jarl", turnin = { 1445, 55.4, 26.3 } }
+Q[81570] = { name = "Jarl Needs a Blade", level = 35, minLevel = 30, map = 1445, x = 55.4, y = 26.3, giver = "\"Swamp Eye\" Jarl", pre = { 1206 }, turnin = { 1445, 55.4, 26.3 } }
 Q[81730] = { name = "Duskwood Mission I: Defeat Worgen", level = 27, minLevel = 23, map = 1431, x = 45.6, y = 51.2, giver = "Field Captain Palandar", turnin = { 1431, 45.6, 51.2 } }
 Q[81731] = { name = "Duskwood Mission II: Defeat Ogres", level = 27, minLevel = 23, map = 1431, x = 45.6, y = 51.2, giver = "Field Captain Palandar", turnin = { 1431, 45.6, 51.2 } }
 Q[81732] = { name = "Duskwood Mission III: Defeat Dragonkin", level = 27, minLevel = 23, map = 1431, x = 45.6, y = 51.2, giver = "Field Captain Palandar", turnin = { 1431, 45.6, 51.2 } }
@@ -2820,9 +2821,9 @@ Q[81744] = { name = "Duskwood Mission XV: Defeat Amokarok", level = 27, minLevel
 Q[81745] = { name = "Duskwood Mission XVI: Rescue Kroll Mountainshade", level = 27, minLevel = 23, map = 1431, x = 45.6, y = 51.2, giver = "Field Captain Palandar", turnin = { 1431, 45.6, 51.2 } }
 Q[81746] = { name = "Duskwood Mission XVII: Rescue Alara Grovemender", level = 27, minLevel = 23, map = 1431, x = 45.6, y = 51.2, giver = "Field Captain Palandar", turnin = { 1431, 45.6, 51.2 } }
 Q[81747] = { name = "Duskwood Mission XVIII: Rescue Elenora Marshwalker", level = 27, minLevel = 23, map = 1431, x = 45.6, y = 51.2, giver = "Field Captain Palandar", turnin = { 1431, 45.6, 51.2 } }
-Q[81762] = { name = "Some Good News", level = 50, minLevel = 45, map = 1453, x = 48.6, y = 49.1, giver = "Aeonas the Vindicated", faction = "Alliance", class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
-Q[81764] = { name = "The Mysterious Merchant", level = 50, minLevel = 45, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", class = { PALADIN = true }, turnin = { 1445, 66.5, 45.4 } }
-Q[81765] = { name = "Elrick, Paladin of the Silver Hand", level = 50, minLevel = 45, map = 1445, x = 66.5, y = 45.4, giver = "Elrick", faction = "Alliance", class = { PALADIN = true }, turnin = { 1445, 66.6, 45.2 } }
+Q[81762] = { name = "Some Good News", level = 50, minLevel = 45, map = 1453, x = 48.6, y = 49.1, giver = "Aeonas the Vindicated", faction = "Alliance", pre = { 79970 }, class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
+Q[81764] = { name = "The Mysterious Merchant", level = 50, minLevel = 45, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", pre = { 81762 }, class = { PALADIN = true }, turnin = { 1445, 66.5, 45.4 } }
+Q[81765] = { name = "Elrick, Paladin of the Silver Hand", level = 50, minLevel = 45, map = 1445, x = 66.5, y = 45.4, giver = "Elrick", faction = "Alliance", pre = { 81764 }, class = { PALADIN = true }, turnin = { 1445, 66.6, 45.2 } }
 Q[81786] = { name = "Hinterlands Mission I: Defeat Moonkin", level = 52, minLevel = 47, map = 1425, x = 61.4, y = 34.4, giver = "Field Captain Korlian", turnin = { 1425, 61.4, 34.4 } }
 Q[81787] = { name = "Hinterlands Mission II: Defeat Giant Turtles", level = 52, minLevel = 47, map = 1425, x = 61.4, y = 34.4, giver = "Field Captain Korlian", turnin = { 1425, 61.4, 34.4 } }
 Q[81788] = { name = "Hinterlands Mission III: Defeat Dragonkin", level = 52, minLevel = 47, map = 1425, x = 61.4, y = 34.4, giver = "Field Captain Korlian", group = true, turnin = { 1425, 61.4, 34.4 } }
@@ -2863,16 +2864,17 @@ Q[81874] = { name = "Feralas Mission XVIII: Rescue Jamniss Treemender", level = 
 Q[81885] = { name = "The Ritual", level = 53, minLevel = 45, map = 1448, x = 45.1, y = 52.1, giver = "Aeonas the Vindicated", faction = "Alliance", class = { PALADIN = true }, turnin = { 1448, 45.1, 52.1 } }
 Q[81900] = { name = "The Burning Beast", level = 54, minLevel = 45, map = 1427, x = 14.6, y = 36.4, giver = "Weathered Etching", start = "object", turnin = { 1419, 50.6, 14.3 } }
 Q[81917] = { name = "Chains That Bind", level = 54, minLevel = 45, map = 1419, x = 50.6, y = 14.3, giver = "Bloodmage Lynnore", pre = { 81900 }, turnin = { 1419, 50.6, 14.3 } }
-Q[81919] = { name = "Brought to Heel", level = 54, minLevel = 45, map = 1419, x = 50.6, y = 14.3, giver = "Bloodmage Lynnore", group = true, turnin = { 1419, 50.6, 14.3 } }
+Q[81919] = { name = "Brought to Heel", level = 54, minLevel = 45, map = 1419, x = 50.6, y = 14.3, giver = "Bloodmage Lynnore", pre = { 81917 }, group = true, turnin = { 1419, 50.6, 14.3 } }
 Q[81924] = { name = "Wisdom of the Guardians", level = 50, minLevel = 40, map = 1444, x = 57.2, y = 68.9, giver = "Tyrisius", class = { DRUID = true }, turnin = { 1444, 57.2, 68.9 } }
 Q[81944] = { name = "A Newly Discovered Purpose...", level = 53, minLevel = 45, map = 1424, x = 67.5, y = 14.8, giver = "Brave Stonetorch", faction = "Alliance", class = { PALADIN = true }, turnin = { 1424, 67.5, 14.8 } }
+Q[82062] = { name = "Ever After", level = 56, minLevel = 48, map = 1427, x = 34.8, y = 85.3, giver = "Rugged Traveler", start = "inside", dungeon = "Blackrock Depths", turnin = { 1427, 34.8, 85.3 } }
 Q[82084] = { name = "A Lesson in Literacy", level = 45, minLevel = 42, map = 1458, x = 73.4, y = 33, giver = "Owen Thadd", alliance = { map = 1453, x = 48.9, y = 86.5, giver = "Garion Wendell" }, class = { MAGE = true }, turnin = { 1458, 73.4, 33 } }
-Q[82135] = { name = "The Price of Hope", level = 53, minLevel = 44, map = 1448, x = 45.1, y = 52.1, giver = "Aeonas the Vindicated", faction = "Alliance", class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
+Q[82135] = { name = "The Price of Hope", level = 53, minLevel = 44, map = 1448, x = 45.1, y = 52.1, giver = "Aeonas the Vindicated", faction = "Alliance", pre = { 81885 }, class = { PALADIN = true }, turnin = { 1453, 48.5, 49.1 } }
 Q[83934] = { name = "Show Me the Money!", level = 60, minLevel = 55, map = 1434, x = 28.5, y = 75.9, giver = "Pix Xizzix", turnin = { 1434, 28.5, 75.9 } }
-Q[84135] = { name = "Beach Bot", level = 60, minLevel = 55, map = 1446, x = 59.2, y = 91.5, giver = "Half-Buried Mech", start = "object", turnin = { 1446, 59.3, 91.6 } }
-Q[84137] = { name = "Mechanical Romance", level = 60, minLevel = 55, map = 1446, x = 59.2, y = 91.5, giver = "Half-Buried Mech", start = "object", pre = { 84135 }, turnin = { 1446, 59.2, 99.6 } }
-Q[84138] = { name = "Frosty Favors", level = 60, minLevel = 55, map = 1446, x = 59.2, y = 99.6, giver = "Sebastian Jurgens", pre = { 84137 }, turnin = { 2482, 60.1, 61.2 } }
-Q[84146] = { name = "Red Bag Blues", level = 60, minLevel = 55, map = 2482, x = 60.1, y = 61.2, giver = "Nami", pre = { 84138 }, turnin = { 1428, 53, 24.4 } }
+Q[84135] = { name = "Beach Bot", level = 60, minLevel = 55, map = 1446, x = 59.3, y = 91.5, giver = "Half-Buried Mech", start = "object", turnin = { 1446, 59.3, 91.6 } }
+Q[84137] = { name = "Mechanical Romance", level = 60, minLevel = 55, map = 1446, x = 59.3, y = 91.5, giver = "Half-Buried Mech", start = "object", pre = { 84135 }, turnin = { 947, 29.8, 88.4 } }
+Q[84138] = { name = "Frosty Favors", level = 60, minLevel = 55, map = 947, x = 29.8, y = 88.4, giver = "Sebastian Jurgens", pre = { 84137 }, turnin = { 1452, 61.3, 36.9 } }
+Q[84146] = { name = "Red Bag Blues", level = 60, minLevel = 55, map = 1452, x = 61.3, y = 36.9, giver = "Nami", pre = { 84138 }, turnin = { 1428, 53, 24.4 } }
 Q[84147] = { name = "An Earnest Proposition", level = 60, minLevel = 58, map = 1455, x = 43.6, y = 52.6, giver = "Deliana", faction = "Alliance", class = { DRUID = true }, group = true, turnin = { 1455, 43.6, 52.6 } }
 Q[84148] = { name = "An Earnest Proposition", level = 60, minLevel = 58, map = 1455, x = 43.6, y = 52.6, giver = "Deliana", faction = "Alliance", class = { HUNTER = true }, group = true, turnin = { 1455, 43.6, 52.6 } }
 Q[84149] = { name = "An Earnest Proposition", level = 60, minLevel = 58, map = 1455, x = 43.6, y = 52.6, giver = "Deliana", faction = "Alliance", class = { MAGE = true }, group = true, turnin = { 1455, 43.6, 52.6 } }
@@ -2937,14 +2939,14 @@ Q[84207] = { name = "Saving the Best for Last", level = 60, minLevel = 58, map =
 Q[84208] = { name = "Saving the Best for Last", level = 60, minLevel = 58, map = 1454, x = 35.0, y = 38.3, giver = "Mokvar", faction = "Horde", pre = { 8998 }, class = { SHAMAN = true }, group = true, turnin = { 1454, 35.0, 38.3 } }
 Q[84209] = { name = "Saving the Best for Last", level = 60, minLevel = 58, map = 1454, x = 35.0, y = 38.3, giver = "Mokvar", faction = "Horde", pre = { 8998 }, class = { WARLOCK = true }, group = true, turnin = { 1454, 35.0, 38.3 } }
 Q[84210] = { name = "Saving the Best for Last", level = 60, minLevel = 58, map = 1454, x = 35.0, y = 38.3, giver = "Mokvar", faction = "Horde", pre = { 8998 }, class = { WARRIOR = true }, group = true, turnin = { 1454, 35.0, 38.3 } }
-Q[84211] = { name = "Poacher's Den", level = 60, minLevel = 58, map = 1428, x = 53, y = 24.4, giver = "Red Bag", pre = { 84146 }, turnin = { 2482, 60.1, 61.2 } }
-Q[84212] = { name = "Bookin' it Back", level = 60, minLevel = 58, map = 2482, x = 60.1, y = 61.2, giver = "Nami", pre = { 84211 }, turnin = { 1446, 59.2, 99.6 } }
-Q[84213] = { name = "Rift Away", level = 62, minLevel = 58, map = 1446, x = 59.2, y = 99.6, giver = "Sebastian Jurgens", pre = { 84212 }, turnin = { 1420, 53.6, 57.2 } }
-Q[84318] = { name = "Oi!", level = 57, minLevel = 54, map = 1423, x = 53.4, y = 58.5, giver = "Orthas", class = { PALADIN = true }, turnin = { 1423, 53.4, 58.5 } }
-Q[84319] = { name = "Oh No Ye Don't!", level = 58, minLevel = 54, map = 1423, x = 53.4, y = 58.5, giver = "Orthas", pre = { 84318 }, class = { PALADIN = true }, turnin = { 1423, 53.4, 58.5 } }
-Q[84330] = { name = "A Wee Bit O' Necromancy", level = 59, minLevel = 54, map = 1423, x = 53.4, y = 58.5, giver = "Orthas", class = { PALADIN = true }, group = true, turnin = { 1423, 23.1, 73.5 } }
-Q[84332] = { name = "A Thane's Gratitude", level = 59, minLevel = 54, map = 1423, x = 23.1, y = 73.5, giver = "Mysterious Chest", start = "object", class = { PALADIN = true }, turnin = { 1423, 23.1, 73.5 } }
-Q[84414] = { name = "Send Me On Me Way", level = 59, minLevel = 54, map = 1423, x = 23.1, y = 73.5, giver = "Rotting Dwarf Corpse", class = { PALADIN = true }, turnin = { 1423, 23.1, 73.5 } }
+Q[84211] = { name = "Poacher's Den", level = 60, minLevel = 58, map = 1428, x = 53, y = 24.4, giver = "Red Bag", pre = { 84146 }, turnin = { 1452, 61.3, 36.9 } }
+Q[84212] = { name = "Bookin' it Back", level = 60, minLevel = 58, map = 1452, x = 61.3, y = 36.9, giver = "Nami", pre = { 84211 }, turnin = { 947, 29.8, 88.4 } }
+Q[84213] = { name = "Rift Away", level = 62, minLevel = 58, map = 947, x = 29.8, y = 88.4, giver = "Sebastian Jurgens", pre = { 84212 }, group = true, turnin = { 1420, 53.6, 57.2 } }
+Q[84318] = { name = "Oi!", level = 57, minLevel = 54, map = 1423, x = 53.5, y = 58.5, giver = "Orthas", class = { PALADIN = true }, turnin = { 1423, 53.5, 58.5 } }
+Q[84319] = { name = "Oh No Ye Don't!", level = 58, minLevel = 54, map = 1423, x = 53.5, y = 58.5, giver = "Orthas", pre = { 84318 }, class = { PALADIN = true }, turnin = { 1423, 53.5, 58.5 } }
+Q[84330] = { name = "A Wee Bit O' Necromancy", level = 59, minLevel = 54, map = 1423, x = 53.5, y = 58.5, giver = "Orthas", pre = { 84319 }, class = { PALADIN = true }, group = true, turnin = { 1423, 23.1, 73.5 } }
+Q[84332] = { name = "A Thane's Gratitude", level = 59, minLevel = 54, map = 1423, x = 23.1, y = 73.5, giver = "Mysterious Chest", start = "object", pre = { 84414 }, class = { PALADIN = true }, turnin = { 1423, 23.1, 73.5 } }
+Q[84414] = { name = "Send Me On Me Way", level = 59, minLevel = 54, map = 1423, x = 23.1, y = 73.5, giver = "Rotting Dwarf Corpse", pre = { 84330 }, class = { PALADIN = true }, turnin = { 1423, 23.1, 73.5 } }
 Q[86574] = { name = "Stonetalon Supply Run", level = 24, minLevel = 20, map = 1442, x = 48.7, y = 39.9, giver = "Night Elf Courier", faction = "Alliance", turnin = { 1442, 35.8, 5.7 } }
 Q[86576] = { name = "Bloodfury Trinkets", level = 26, minLevel = 18, map = 1442, x = 47.2, y = 61.2, giver = "Maggran Earthbinder", faction = "Horde", turnin = { 1442, 47.2, 64.0 } }
 Q[86577] = { name = "A Sampling of Putrescence", level = 55, minLevel = 48, map = 1448, x = 51.1, y = 81.8, giver = "Kelek Skykeeper", turnin = { 1448, 51.1, 81.8 } }
@@ -2958,30 +2960,31 @@ Q[86616] = { name = "Repurposed Totems", level = 48, minLevel = 45, map = 1425, 
 Q[86620] = { name = "Fledgling Rescue", level = 51, minLevel = 40, map = 1425, x = 9.8, y = 44.5, giver = "Gryphon Master Talonaxe", faction = "Alliance", turnin = { 1425, 9.8, 44.5 } }
 Q[86667] = { name = "Snowbound", level = 10, minLevel = 10, map = 1432, x = 36.5, y = 48.3, giver = "Grenhild Darktalon", faction = "Alliance", turnin = { 1432, 41.8, 19.1 } }
 Q[86746] = { name = "The Legashi Threat", level = 53, minLevel = 47, map = 1447, x = 42, y = 38.9, giver = "Ekkal", turnin = { 1447, 42, 38.9 } }
-Q[86752] = { name = "Report to Rageroar", level = 53, minLevel = 47, map = 1447, x = 42, y = 38.9, giver = "Ekkal", turnin = { 1447, 42.3, 20.1 } }
+Q[86752] = { name = "Report to Rageroar", level = 53, minLevel = 47, map = 1447, x = 42, y = 38.9, giver = "Ekkal", pre = { 86746 }, turnin = { 1447, 42.3, 20.1 } }
 Q[86757] = { name = "Slowing the Orc Advance", level = 30, minLevel = 25, map = 1440, x = 49.5, y = 67.1, giver = "Shandrina", faction = "Alliance", turnin = { 1440, 49.5, 67.1 } }
 Q[86758] = { name = "Twisting the Knife", level = 16, minLevel = 12, map = 1432, x = 81.8, y = 61.7, giver = "Marek Ironheart", faction = "Alliance", turnin = { 1432, 81.8, 61.7 } }
-Q[86777] = { name = "Master Feardred", level = 53, minLevel = 47, map = 1447, x = 63.0, y = 21.4, giver = "Korsa", turnin = { 1447, 63.0, 21.4 } }
+Q[86777] = { name = "Master Feardred", level = 53, minLevel = 47, map = 1447, x = 63.0, y = 21.4, giver = "Korsa", pre = { 86791 }, turnin = { 1447, 63.0, 21.4 } }
 Q[86784] = { name = "Sticks and Bones", level = 7, minLevel = 4, map = 1420, x = 58.5, y = 51.4, giver = "Deathguard Bartholomew", path = 1742, faction = "Horde", turnin = { 1420, 57.3, 55.5 } }
-Q[86791] = { name = "Missing Blackmaw Scouts", level = 53, minLevel = 47, map = 1447, x = 42.3, y = 20.1, giver = "Gatekeeper Rageroar", turnin = { 1447, 63.0, 21.4 } }
-Q[86792] = { name = "Thinning Their Forces", level = 54, minLevel = 47, map = 1447, x = 63.0, y = 21.4, giver = "Korsa", turnin = { 1447, 63.0, 21.4 } }
+Q[86791] = { name = "Missing Blackmaw Scouts", level = 53, minLevel = 47, map = 1447, x = 42.3, y = 20.1, giver = "Gatekeeper Rageroar", pre = { 86752 }, turnin = { 1447, 63.0, 21.4 } }
+Q[86792] = { name = "Thinning Their Forces", level = 54, minLevel = 47, map = 1447, x = 63.0, y = 21.4, giver = "Korsa", pre = { 86791 }, turnin = { 1447, 63.0, 21.4 } }
 Q[86796] = { name = "Later, Satyr", level = 54, minLevel = 47, map = 1447, x = 66.6, y = 14.6, giver = "Graal", turnin = { 1447, 63.0, 21.4 } }
-Q[86797] = { name = "Return to Rageroar", level = 53, minLevel = 47, map = 1447, x = 63.0, y = 21.4, giver = "Korsa", turnin = { 1447, 42.3, 20.1 } }
+Q[86797] = { name = "Return to Rageroar", level = 53, minLevel = 47, map = 1447, x = 63.0, y = 21.4, giver = "Korsa", pre = { 86777, 86792 }, turnin = { 1447, 42.3, 20.1 } }
+Q[86798] = { name = "Timbermaw Reinforcements", level = 55, minLevel = 47, map = 1447, x = 42.3, y = 20.1, giver = "Gatekeeper Rageroar", pre = { 86797 }, turnin = { 1448, 65.2, 2.7 } }
 Q[86799] = { name = "Encroaching Corruption", level = 53, minLevel = 47, map = 1447, x = 45.3, y = 22.3, giver = "Furze", turnin = { 1447, 41.7, 19.5 } }
-Q[86804] = { name = "An Unlikely Source", level = 53, minLevel = 47, map = 1447, x = 41.7, y = 19.5, giver = "Elder Bramblesnap", turnin = { 1447, 57.7, 21.0 } }
-Q[86812] = { name = "Transmuted Tincture", level = 53, minLevel = 47, map = 1447, x = 41.7, y = 19.5, giver = "Elder Bramblesnap", turnin = { 1447, 41.7, 19.5 } }
-Q[86813] = { name = "Potential Panacea", level = 53, minLevel = 47, map = 1447, x = 41.7, y = 19.5, giver = "Elder Bramblesnap", turnin = { 1447, 41.7, 19.5 } }
-Q[86814] = { name = "Blackmaw Counter-Offensive", level = 55, minLevel = 47, map = 1448, x = 65.2, y = 2.7, giver = "Gorn One Eye", group = true, turnin = { 1447, 42.3, 20.1 } }
-Q[86925] = { name = "Toil and Trouble", level = 53, minLevel = 47, map = 1447, x = 57.7, y = 21.0, giver = "Legashi Cauldron", start = "object", turnin = { 1447, 57.7, 21.0 } }
-Q[86926] = { name = "Felfire Burn, Cauldron Bubble", level = 53, minLevel = 47, map = 1447, x = 57.7, y = 21.0, giver = "Legashi Cauldron", start = "object", turnin = { 1447, 57.7, 21.0 } }
-Q[86927] = { name = "Running Firewater", level = 53, minLevel = 47, map = 1447, x = 57.7, y = 21.0, giver = "Legashi Cauldron", start = "object", turnin = { 1447, 41.7, 19.5 } }
+Q[86804] = { name = "An Unlikely Source", level = 53, minLevel = 47, map = 1447, x = 41.7, y = 19.5, giver = "Elder Bramblesnap", pre = { 86799 }, turnin = { 1447, 57.7, 21.0 } }
+Q[86812] = { name = "Transmuted Tincture", level = 53, minLevel = 47, map = 1447, x = 41.7, y = 19.5, giver = "Elder Bramblesnap", pre = { 86927 }, turnin = { 1447, 41.7, 19.5 } }
+Q[86813] = { name = "Potential Panacea", level = 53, minLevel = 47, map = 1447, x = 41.7, y = 19.5, giver = "Elder Bramblesnap", pre = { 86812 }, turnin = { 1447, 41.7, 19.5 } }
+Q[86814] = { name = "Blackmaw Counter-Offensive", level = 55, minLevel = 47, map = 1448, x = 65.2, y = 2.7, giver = "Gorn One Eye", pre = { 87346 }, group = true, turnin = { 1447, 42.3, 20.1 } }
+Q[86925] = { name = "Toil and Trouble", level = 53, minLevel = 47, map = 1447, x = 57.7, y = 21.0, giver = "Legashi Cauldron", start = "object", pre = { 86804 }, turnin = { 1447, 57.7, 21.0 } }
+Q[86926] = { name = "Felfire Burn, Cauldron Bubble", level = 53, minLevel = 47, map = 1447, x = 57.7, y = 21.0, giver = "Legashi Cauldron", start = "object", pre = { 86925 }, turnin = { 1447, 57.7, 21.0 } }
+Q[86927] = { name = "Running Firewater", level = 53, minLevel = 47, map = 1447, x = 57.7, y = 21.0, giver = "Legashi Cauldron", start = "object", pre = { 86926 }, turnin = { 1447, 41.7, 19.5 } }
 Q[87288] = { name = "Soft Saber Pelts", level = 7, minLevel = 4, map = 1438, x = 55.5, y = 57.1, giver = "Aldia", faction = "Alliance", turnin = { 1438, 55.5, 57.1 } }
 Q[87295] = { name = "Deflective Surface", level = 52, minLevel = 46, map = 1419, x = 63.5, y = 17.0, giver = "Bernie Heisten", faction = "Alliance", turnin = { 1419, 63.5, 17.0 } }
-Q[87318] = { name = "Hearts of the Lost", level = 33, minLevel = 28, map = 1437, x = 49.9, y = 12.6, giver = "Comar Villard", faction = "Alliance", turnin = { 1437, 51.5, 9.0 } }
-Q[87346] = { name = "Chieftain Bloodmaw", level = 55, minLevel = 47, map = 1448, x = 65.2, y = 2.7, giver = "Gorn One Eye", turnin = { 1448, 65.2, 2.7 } }
-Q[87491] = { name = "Spark of Freedom", level = 30, minLevel = 25, map = 1437, x = 45.7, y = 16.7, giver = "Captive Fire Elemental", faction = "Alliance", turnin = { 1437, 49.9, 18.1 } }
+Q[87318] = { name = "Hearts of the Lost", level = 33, minLevel = 28, map = 1437, x = 49.9, y = 12.6, giver = "Corma Villard", faction = "Alliance", turnin = { 1437, 51.5, 9.0 } }
+Q[87346] = { name = "Chieftain Bloodmaw", level = 55, minLevel = 47, map = 1448, x = 65.2, y = 2.7, giver = "Gorn One Eye", pre = { 86798 }, turnin = { 1448, 65.2, 2.7 } }
+Q[87491] = { name = "Spark of Freedom", level = 30, minLevel = 25, map = 1437, x = 45.7, y = 16.7, giver = "Renegade Fire Elemental", faction = "Alliance", turnin = { 1437, 49.9, 18.1 } }
 Q[87492] = { name = "Uncanny Crystal", level = 55, minLevel = 50, map = 1449, x = 71.6, y = 76.0, giver = "Torwa Pathfinder", turnin = { 1449, 71.6, 76.0 } }
-Q[87494] = { name = "Microcrystal Contamination", level = 55, minLevel = 45, map = 1449, x = 71.6, y = 76.0, giver = "Torwa Pathfinder", turnin = { 1449, 71.6, 76.0 } }
+Q[87494] = { name = "Microcrystal Contamination", level = 55, minLevel = 45, map = 1449, x = 27.6, y = 39.6, giver = "Drop: Crystal Infused Scale", start = "drop", item = "Crystal Infused Scale", from = { "Ravasaur", "Ravasaur Runner", "Ravasaur Hunter", "+7 more" }, turnin = { 1449, 71.6, 76.0 } }
 Q[87760] = { name = "Holy Diver", level = 20, minLevel = 15, map = 1439, x = 36.6, y = 45.6, giver = "Gwennyth Bly'Leggonde", faction = "Alliance", pre = { 4722, 4723, 4725, 4727, 4728, 4730, 4731, 4732, 4733 }, turnin = { 1439, 36.6, 45.6 } }
 Q[88756] = { name = "Bring Back a Bang", level = 31, minLevel = 25, map = 1437, x = 50.0, y = 18.2, giver = "Ashlan Stonesmirk", faction = "Alliance", turnin = { 1437, 50.0, 18.2 } }
 Q[88757] = { name = "Accessories of the Lost", level = 33, minLevel = 28, map = 1437, x = 51.5, y = 9.0, giver = "Essene Villard", faction = "Alliance", pre = { 87318 }, class = { PALADIN = true, HUNTER = true }, turnin = { 1437, 51.5, 9.0 } }
@@ -2996,26 +2999,25 @@ Q[88884] = { name = "Highborne Tablets", level = 52, minLevel = 47, map = 1447, 
 Q[88917] = { name = "Slithering Looters", level = 52, minLevel = 47, map = 1447, x = 50.6, y = 42.7, giver = "Saria Fairmoon", faction = "Alliance", pre = { 88821 }, turnin = { 1447, 50.6, 42.7 } }
 Q[89001] = { name = "Home on the Range", level = 48, minLevel = 45, map = 1447, x = 12.6, y = 77.4, giver = "Berdun Cliffbrew", faction = "Alliance", turnin = { 1447, 12.6, 77.4 } }
 Q[89013] = { name = "Gettin' Buzzed", level = 48, minLevel = 45, map = 1447, x = 12.6, y = 77.4, giver = "Berdun Cliffbrew", faction = "Alliance", turnin = { 1447, 12.6, 77.4 } }
-Q[89015] = { name = "Deadliest Catch", level = 56, minLevel = 50, map = 1447, x = 12.6, y = 77.4, giver = "Berdun Cliffbrew", faction = "Alliance", turnin = { 1447, 12.6, 77.4 } }
 Q[89037] = { name = "Murloc Thieves", level = 52, minLevel = 47, map = 1447, x = 50.6, y = 42.7, giver = "Saria Fairmoon", faction = "Alliance", pre = { 88884 }, turnin = { 1447, 50.6, 42.7 } }
 Q[89038] = { name = "A Monumental Task", level = 55, minLevel = 47, map = 1447, x = 50.6, y = 42.7, giver = "Saria Fairmoon", faction = "Alliance", pre = { 89037 }, turnin = { 1447, 50.6, 42.7 } }
 Q[89053] = { name = "Your Final Reward", level = 55, minLevel = 47, map = 1447, x = 50.6, y = 42.7, giver = "Saria Fairmoon", faction = "Alliance", pre = { 89038 }, turnin = { 1447, 49.4, 41.8 } }
-Q[89228] = { name = "Winter Frontier Fishery", level = 48, minLevel = 45, map = 1447, x = 12.6, y = 77.4, giver = "Berdun Cliffbrew", faction = "Alliance", turnin = { 1447, 12.6, 77.4 } }
 Q[89470] = { name = "Ill Tidings", level = 55, minLevel = 47, map = 1447, x = 49.4, y = 41.8, giver = "Saria's Knapsack", start = "object", faction = "Alliance", pre = { 89053 }, turnin = { 1447, 11.8, 78.4 } }
-Q[90487] = { name = "Ancient Allies", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 93747, 95611 }, turnin = { 2482, 53.3, 84.3 } }
-Q[90647] = { name = "The Staff of the Mountain", level = 57, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 92317, 92335, 92500 }, turnin = { 2482, 68.8, 50.6 } }
+Q[90487] = { name = "Ancient Allies", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 93747, 95611 }, turnin = { 2482, 53.3, 84.3 } }
+Q[90647] = { name = "The Staff of the Mountain", level = 57, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 92317, 92335, 92500 }, turnin = { 2482, 68.8, 50.6 } }
 Q[90702] = { name = "Disturbed Grave", level = 58, minLevel = 54, map = 2482, x = 22.5, y = 48.6, giver = "Unmarked Grave", start = "object", faction = "Alliance", turnin = { 2482, 15.7, 54.7 } }
 Q[90750] = { name = "More Work?", level = 55, minLevel = 54, map = 2482, x = 15.7, y = 54.7, giver = "Sefira Everbright", faction = "Alliance", turnin = { 2482, 15.6, 52.1 } }
 Q[90789] = { name = "Scalebeard", level = 60, minLevel = 60, map = 1447, x = 29.2, y = 40.2, giver = "Archmage Xylem", class = { MAGE = true }, turnin = { 1447, 29.2, 40.2 } }
+Q[90813] = { name = "Pay Dirt!", level = 53, minLevel = 50, map = 1447, x = 55.4, y = 81.3, giver = "Drop: Humongous Crystal", start = "drop", item = "Humongous Crystal", from = { "Cliff Breaker (elite)", "Cliff Thunderer (elite)", "Cliff Walker (elite)" }, faction = "Alliance", group = true, turnin = { 1447, 12.6, 77.4 } }
 Q[90865] = { name = "Eyes of the Watchers", level = 58, minLevel = 54, map = 2482, x = 18.8, y = 62.0, giver = "Eluneth", turnin = { 2482, 18.8, 62.0 } }
-Q[90902] = { name = "Rediscovering the Light", level = 2, minLevel = 2, map = 1420, x = 31.1, y = 66.4, giver = "Aramis Hammerhand", faction = "Horde", pre = { 364 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 31.1, 66.4 } }
-Q[91208] = { name = "Coming to Terms", level = 4, minLevel = 4, map = 1420, x = 31.1, y = 66.4, giver = "Aramis Hammerhand", faction = "Horde", pre = { 90902 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 31.1, 66.4 } }
-Q[91209] = { name = "Continue Your Training", level = 4, minLevel = 4, map = 1420, x = 31.1, y = 66.4, giver = "Aramis Hammerhand", faction = "Horde", race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 60.2, 52.7 } }
-Q[91282] = { name = "A Second Home", level = 11, minLevel = 8, map = 1420, x = 60.2, y = 52.7, giver = "Shari Stilwell", faction = "Horde", race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 21.9, 45.2 } }
-Q[91285] = { name = "Murlocs at the Gates", level = 11, minLevel = 7, map = 1420, x = 21.9, y = 45.2, giver = "Breton Samuels", faction = "Horde", race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 21.9, 45.2 } }
-Q[91294] = { name = "Touring the Grounds", level = 11, minLevel = 8, map = 1420, x = 21.9, y = 45.2, giver = "Breton Samuels", faction = "Horde", pre = { 91285 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
-Q[91316] = { name = "Making Repairs", level = 11, minLevel = 8, map = 1420, x = 22.7, y = 44.7, giver = "Jorin Croge", faction = "Horde", pre = { 91294 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 22.7, 44.7 } }
-Q[91317] = { name = "The Tarnished", level = 12, minLevel = 9, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 91294 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
+Q[90902] = { name = "Rediscovering the Light", level = 2, minLevel = 2, map = 1420, x = 31.1, y = 66.4, giver = "Aramis Hammerhand", faction = "Horde", pre = { 364 }, class = { PALADIN = true }, turnin = { 1420, 31.1, 66.4 } }
+Q[91208] = { name = "Coming to Terms", level = 4, minLevel = 4, map = 1420, x = 31.1, y = 66.4, giver = "Aramis Hammerhand", faction = "Horde", pre = { 90902 }, class = { PALADIN = true }, turnin = { 1420, 31.1, 66.4 } }
+Q[91209] = { name = "Continue Your Training", level = 4, minLevel = 4, map = 1420, x = 31.1, y = 66.4, giver = "Aramis Hammerhand", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 60.2, 52.7 } }
+Q[91282] = { name = "A Second Home", level = 11, minLevel = 8, map = 1420, x = 60.2, y = 52.7, giver = "Shari Stilwell", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 21.9, 45.2 } }
+Q[91285] = { name = "Murlocs at the Gates", level = 11, minLevel = 7, map = 1420, x = 21.9, y = 45.2, giver = "Breton Samuels", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 21.9, 45.2 } }
+Q[91294] = { name = "Touring the Grounds", level = 11, minLevel = 8, map = 1420, x = 21.9, y = 45.2, giver = "Breton Samuels", faction = "Horde", pre = { 91285 }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
+Q[91316] = { name = "Making Repairs", level = 11, minLevel = 8, map = 1420, x = 22.7, y = 44.7, giver = "Jorin Croge", faction = "Horde", pre = { 91294 }, class = { PALADIN = true }, turnin = { 1420, 22.7, 44.7 } }
+Q[91317] = { name = "The Tarnished", level = 12, minLevel = 9, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 91294 }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
 Q[91488] = { name = "Home on the Range", level = 48, minLevel = 45, map = 1447, x = 21.8, y = 52.1, giver = "Kurll", faction = "Horde", turnin = { 1447, 21.8, 52.1 } }
 Q[91497] = { name = "Seals of the Sin'dorei", level = 53, minLevel = 44, map = 1447, x = 59.5, y = 31.3, giver = "Sin'dorei Tome of Summoning", faction = "Horde", pre = { 3505 }, turnin = { 1447, 59.5, 31.3 } }
 Q[91500] = { name = "An Explosive Gambit", level = 55, minLevel = 44, map = 1447, x = 59.5, y = 31.3, giver = "Sin'dorei Tome of Summoning", faction = "Horde", pre = { 91497 }, turnin = { 1447, 22.3, 51.5 } }
@@ -3023,12 +3025,10 @@ Q[91531] = { name = "Revenge Exacted", level = 55, minLevel = 44, map = 1447, x 
 Q[91538] = { name = "Sin'dorei Tome of Summoning", level = 55, minLevel = 44, map = 1447, x = 59.5, y = 31.3, giver = "Sin'dorei Tome of Summoning", faction = "Horde", pre = { 91497 }, turnin = { 1447, 22.6, 51.4 } }
 Q[91547] = { name = "Sin'dorei Tome of Summoning", level = 55, minLevel = 44, map = 1447, x = 22.6, y = 51.4, giver = "Jediga", faction = "Horde", pre = { 91538 }, turnin = { 1454, 48.5, 45.4 } }
 Q[91548] = { name = "Vek'zol", level = 55, minLevel = 44, map = 1454, x = 48.5, y = 45.4, giver = "Zevrost", faction = "Horde", pre = { 91547 }, group = true, turnin = { 1454, 48.5, 45.4 } }
-Q[91564] = { name = "Itching for a Fixing", level = 57, minLevel = 54, map = 2482, x = 15.6, y = 50.0, giver = "Hnaz Blunderflame", faction = "Alliance", turnin = { 2482, 15.6, 50.0 } }
 Q[91568] = { name = "Long Walks on the Beach", level = 51, minLevel = 45, map = 1447, x = 22.5, y = 51.9, giver = "Izvi Gildfizz", faction = "Horde", turnin = { 1447, 22.5, 51.9 } }
 Q[91569] = { name = "Blue Gold", level = 53, minLevel = 45, map = 1447, x = 22.5, y = 51.9, giver = "Izvi Gildfizz", faction = "Horde", turnin = { 1447, 22.5, 51.9 } }
+Q[91607] = { name = "Pay Dirt!", level = 53, minLevel = 50, map = 1447, x = 55.4, y = 81.3, giver = "Drop: Humongous Crystal", start = "drop", item = "Humongous Crystal", from = { "Cliff Breaker (elite)", "Cliff Thunderer (elite)", "Cliff Walker (elite)" }, faction = "Horde", group = true, turnin = { 1447, 22.5, 51.9 } }
 Q[91608] = { name = "Gettin' Buzzed", level = 48, minLevel = 45, map = 1447, x = 21.8, y = 52.1, giver = "Kurll", faction = "Horde", turnin = { 1447, 21.8, 52.1 } }
-Q[91610] = { name = "Winter Frontier Fishery", level = 48, minLevel = 45, map = 1447, x = 21.8, y = 52.1, giver = "Kurll", faction = "Horde", turnin = { 1447, 21.8, 52.1 } }
-Q[91611] = { name = "Deadliest Catch", level = 56, minLevel = 50, map = 1447, x = 21.8, y = 52.1, giver = "Kurll", faction = "Horde", turnin = { 1447, 21.8, 52.1 } }
 Q[91685] = { name = "Ley of the Land", level = 54, minLevel = 45, map = 1447, x = 22.5, y = 51.9, giver = "Izvi Gildfizz", faction = "Horde", pre = { 91569 }, group = true, turnin = { 1447, 22.5, 51.9 } }
 Q[91688] = { name = "To the Summit of Eternity", level = 59, minLevel = 54, map = 2482, x = 15.7, y = 54.7, giver = "Sefira Everbright", faction = "Alliance", pre = { 92449, 92591 }, turnin = { 2482, 69.0, 50.0 } }
 Q[91696] = { name = "Open Season", level = 58, minLevel = 54, map = 2482, x = 31.5, y = 58.6, giver = "Barkskin Matriarch", pre = { 91698 }, turnin = { 2482, 20.6, 71.7 } }
@@ -3047,7 +3047,7 @@ Q[91740] = { name = "Croaky's Head", level = 11, minLevel = 7, map = 1429, x = 7
 Q[91741] = { name = "Nibbled-On Book", level = 2, minLevel = 1, map = 1429, x = 48.4, y = 33.6, giver = "Drop: Nibbled-On Book", start = "drop", item = "Nibbled-On Book", from = { "Kobold Vermin", "Kobold Laborer", "Kobold Worker" }, faction = "Alliance", turnin = { 1429, 49.6, 40.4 } }
 Q[91743] = { name = "Rascally Rodents", level = 2, minLevel = 1, map = 1429, x = 49.6, y = 40.4, giver = "Brother Paxton", faction = "Alliance", pre = { 92124 }, turnin = { 1429, 49.6, 40.4 } }
 Q[91745] = { name = "Mining Consultant", level = 3, minLevel = 1, map = 1429, x = 49.6, y = 40.4, giver = "Brother Paxton", faction = "Alliance", pre = { 91743 }, turnin = { 1429, 47.2, 32.2 } }
-Q[91746] = { name = "Elmpaw's Head", level = 12, minLevel = 7, map = 1429, x = 74.2, y = 40.8, giver = "Drop: Elmpaw's Head", start = "drop", item = "Elmpaw's Head", from = { "Elmpaw (elite)" }, faction = "Alliance", group = true, turnin = { 1429, 46.2, 62.2 } }
+Q[91746] = { name = "Elmpaw's Head", level = 12, minLevel = 7, map = 1429, x = 73.5, y = 39.9, giver = "Drop: Elmpaw's Head", start = "drop", item = "Elmpaw's Head", from = { "Elmpaw (elite)" }, faction = "Alliance", group = true, turnin = { 1429, 46.2, 62.2 } }
 Q[91752] = { name = "The Big Picture", level = 3, minLevel = 1, map = 1429, x = 47.2, y = 32.2, giver = "Kelsey Fargo", faction = "Alliance", pre = { 91745 }, group = true, turnin = { 1429, 48.9, 41.6 } }
 Q[91754] = { name = "Rub Some Dirt In It", level = 56, minLevel = 54, map = 2482, x = 54.0, y = 84.4, giver = "Hyacinth", turnin = { 2482, 54.0, 84.4 } }
 Q[91755] = { name = "Leaves to Ligatures", level = 56, minLevel = 54, map = 2482, x = 54.0, y = 84.4, giver = "Hyacinth", turnin = { 2482, 54.0, 84.4 } }
@@ -3057,11 +3057,11 @@ Q[91772] = { name = "Shhh! We're Hunting Kobolds", level = 4, minLevel = 1, map 
 Q[91775] = { name = "Book Return", level = 6, minLevel = 1, map = 1429, x = 42.1, y = 65.9, giver = "Marshal Dughan", faction = "Alliance", pre = { 91772 }, group = true, turnin = { 1429, 42.1, 65.9 } }
 Q[91777] = { name = "Rare Books", level = 7, minLevel = 1, map = 1429, x = 42.1, y = 65.9, giver = "Marshal Dughan", faction = "Alliance", pre = { 91775 }, group = true, turnin = { 1429, 49.6, 40.4 } }
 Q[91794] = { name = "Flags of Our Forebears", level = 59, minLevel = 54, map = 2482, x = 13.8, y = 53.1, giver = "Kal'tinzan", faction = "Horde", turnin = { 2482, 13.8, 53.1 } }
-Q[91858] = { name = "Diplomatic Incident", level = 22, minLevel = 18, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1421, 43.4, 41.1 } }
-Q[91859] = { name = "A Curious Pair", level = 22, minLevel = 18, map = 1421, x = 43.4, y = 41.1, giver = "Trevan Rol", faction = "Horde", pre = { 91858 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1421, 45.8, 41.9 } }
-Q[91860] = { name = "A Grim Fate", level = 22, minLevel = 18, map = 1421, x = 45.8, y = 41.9, giver = "Deathguard Baldren", faction = "Horde", pre = { 91859 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1421, 65.0, 34.1 } }
-Q[91861] = { name = "Into Fenris Keep", level = 22, minLevel = 18, map = 1421, x = 65.0, y = 34.1, giver = "Charred Remains", start = "object", faction = "Horde", pre = { 91860 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1421, 65.5, 23.3 } }
-Q[91862] = { name = "Lumina Windsinger", level = 22, minLevel = 18, map = 1421, x = 65.5, y = 23.3, giver = "Lumina Windsinger", faction = "Horde", pre = { 91861 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1421, 65.5, 23.3 } }
+Q[91858] = { name = "Diplomatic Incident", level = 22, minLevel = 18, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", class = { PALADIN = true }, turnin = { 1421, 43.4, 41.1 } }
+Q[91859] = { name = "A Curious Pair", level = 22, minLevel = 18, map = 1421, x = 43.4, y = 41.1, giver = "Trevan Rol", faction = "Horde", pre = { 91858 }, class = { PALADIN = true }, turnin = { 1421, 45.8, 41.9 } }
+Q[91860] = { name = "A Grim Fate", level = 22, minLevel = 18, map = 1421, x = 45.8, y = 41.9, giver = "Deathguard Baldren", faction = "Horde", pre = { 91859 }, class = { PALADIN = true }, turnin = { 1421, 65.0, 34.1 } }
+Q[91861] = { name = "Into Fenris Keep", level = 22, minLevel = 18, map = 1421, x = 65.0, y = 34.1, giver = "Charred Remains", start = "object", faction = "Horde", pre = { 91860 }, class = { PALADIN = true }, turnin = { 1421, 65.5, 23.3 } }
+Q[91862] = { name = "Lumina Windsinger", level = 22, minLevel = 18, map = 1421, x = 65.5, y = 23.3, giver = "Lumina Windsinger", faction = "Horde", pre = { 91861 }, class = { PALADIN = true }, turnin = { 1421, 65.5, 23.3 } }
 Q[91877] = { name = "Demon Hunter's Hunter", level = 55, minLevel = 55, map = 1447, x = 60.8, y = 66.3, giver = "Loramus Thalipedes", turnin = { 2482, 63.4, 26.1 } }
 Q[91881] = { name = "The Western Post", level = 57, minLevel = 54, map = 2482, x = 48.3, y = 85.7, giver = "Curious Crow", faction = "Alliance", pre = { 95316 }, turnin = { 2482, 15.7, 54.7 } }
 Q[91882] = { name = "The Grand Alliance", level = 55, minLevel = 55, map = 1419, x = 67.6, y = 19.3, giver = "Ambassador Ardalan", faction = "Alliance", turnin = { 2482, 15.7, 54.7 } }
@@ -3069,9 +3069,9 @@ Q[91883] = { name = "Spear of the Skylord", level = 59, minLevel = 55, map = 248
 Q[91920] = { name = "Wild Eyes", level = 11, minLevel = 10, map = 1421, x = 53.4, y = 12.6, giver = "Quinn Yorick", faction = "Horde", pre = { 430 }, turnin = { 1421, 42.8, 40.9 } }
 Q[91921] = { name = "Return to Quinn (Again)", level = 11, minLevel = 10, map = 1421, x = 42.8, y = 40.9, giver = "Apothecary Renferrel", faction = "Horde", pre = { 91920 }, turnin = { 1421, 53.4, 12.6 } }
 Q[91923] = { name = "Celastrus the Bitter", level = 57, minLevel = 54, map = 2482, x = 54.8, y = 84.6, giver = "Thylaen", group = true, turnin = { 2482, 54.8, 84.6 } }
-Q[91952] = { name = "The Source of the Corruption", level = 55, minLevel = 55, map = 1448, x = 51.2, y = 82.1, giver = "Greta Mosshoof" }
-Q[92008] = { name = "Premiere Parts", level = 56, minLevel = 54, map = 2482, x = 60.1, y = 61.2, giver = "Kaylaena Springwhisper", turnin = { 2482, 60.1, 61.2 } }
-Q[92009] = { name = "Crate Expectations", level = 56, minLevel = 54, map = 2482, x = 60.1, y = 61.2, giver = "Nami", pre = { 92008 }, turnin = { 2482, 60.1, 61.2 } }
+Q[91952] = { name = "The Source of the Corruption", level = 55, minLevel = 55, map = 1448, x = 51.2, y = 82.1, giver = "Greta Mosshoof", turnin = { 2482, 73.3, 81.9 } }
+Q[92008] = { name = "Premiere Parts", level = 56, minLevel = 54, map = 2482, x = 60.1, y = 61.2, giver = "Kaylaena Springwhisper", turnin = { 1452, 61.3, 36.9 } }
+Q[92009] = { name = "Crate Expectations", level = 56, minLevel = 54, map = 1452, x = 61.3, y = 36.9, giver = "Nami", pre = { 92008 }, turnin = { 2482, 60.1, 61.2 } }
 Q[92011] = { name = "Rubble Rummage", level = 58, minLevel = 54, map = 2482, x = 60.1, y = 61.2, giver = "Kaylaena Springwhisper", pre = { 92009 }, turnin = { 2482, 60.1, 61.2 } }
 Q[92014] = { name = "Fox Hole", level = 57, minLevel = 54, map = 2482, x = 43.9, y = 37.8, giver = "Johun \"Punchy\" Dillas", faction = "Alliance", pre = { 92015 }, turnin = { 2482, 43.9, 37.8 } }
 Q[92015] = { name = "Area Denial Skunks", level = 56, minLevel = 54, map = 2482, x = 43.9, y = 37.8, giver = "Johun \"Punchy\" Dillas", faction = "Alliance", turnin = { 2482, 43.9, 37.8 } }
@@ -3080,21 +3080,20 @@ Q[92017] = { name = "Cleansing Winds", level = 59, minLevel = 56, map = 2482, x 
 Q[92020] = { name = "Hol'anyee's Big Book of Big Lizards", level = 55, minLevel = 55, map = 1449, x = 43.9, y = 7.2, giver = "Hol'anyee Marshal", turnin = { 2482, 68.8, 50.6 } }
 Q[92064] = { name = "Tree Free", level = 56, minLevel = 54, map = 2482, x = 25.3, y = 75.9, giver = "Fenwick Togglespring", faction = "Alliance", pre = { 92702 }, turnin = { 2482, 25.3, 75.9 } }
 Q[92066] = { name = "The Twin Bears", level = 55, minLevel = 47, map = 1447, x = 41.3, y = 20.1, giver = "Lorekeeper Nok", dungeon = "Blackmaw Hold", turnin = { 1447, 41.3, 20.1 } }
-Q[92070] = { name = "A Lost Memento", level = 55, minLevel = 47, map = 1447, x = 35.1, y = 24.1, giver = "Drop: Feathered Charm Necklace", start = "drop", item = "Feathered Charm Necklace", from = { "Swarming Imp" }, dungeon = "Blackmaw Hold", turnin = { 1447, 43.2, 18.1 } }
-Q[92094] = { name = "Rocket Gnomes", level = 57, minLevel = 52, map = 1452, x = 27.7, y = 44.0, giver = "Wennzut Togglespring", faction = "Alliance" }
+Q[92070] = { name = "A Lost Memento", level = 55, minLevel = 47, map = 1447, x = 35.9, y = 26.5, giver = "Drop: Feathered Charm Necklace", start = "drop", item = "Feathered Charm Necklace", from = { "Swarming Imp" }, dungeon = "Blackmaw Hold", turnin = { 1447, 43.2, 18.1 } }
+Q[92094] = { name = "Rocket Gnomes", level = 57, minLevel = 52, map = 1452, x = 27.7, y = 44.1, giver = "Wennzut Togglespring", faction = "Alliance", turnin = { 2482, 25.3, 75.9 } }
 Q[92100] = { name = "Anywhere But Here", level = 58, minLevel = 54, map = 2482, x = 20.4, y = 59.3, giver = "Veteran of the Third War", turnin = { 2482, 8.8, 46.5 } }
 Q[92101] = { name = "Lifted by Legacy", level = 58, minLevel = 54, map = 2482, x = 8.8, y = 46.5, giver = "Veteran of the Third War", pre = { 96550 }, race = { ORC = true, NIGHTELF = true, TAUREN = true, TROLL = true, SKYBORNE_H = true }, turnin = { 1441, 31.9, 24.1 } }
-Q[92102] = { name = "Praise", level = 58, minLevel = 54, map = 1441, x = 31.9, y = 24.5, giver = "Veteran of the Third War", race = { ORC = true, NIGHTELF = true, TAUREN = true, TROLL = true, SKYBORNE_H = true }, turnin = { 2482, 27.5, 50.9 } }
+Q[92102] = { name = "Praise", level = 58, minLevel = 54, map = 1441, x = 31.9, y = 24.5, giver = "Veteran of the Third War", pre = { 92101 }, race = { ORC = true, NIGHTELF = true, TAUREN = true, TROLL = true, SKYBORNE_H = true }, turnin = { 2482, 27.5, 50.9 } }
 Q[92111] = { name = "Of Friend and Fur", level = 57, minLevel = 54, map = 2482, x = 20.6, y = 71.7, giver = "Brerufa", pre = { 93952 }, turnin = { 2482, 21.1, 80.2 } }
 Q[92124] = { name = "Book Inventory", level = 2, minLevel = 1, map = 1429, x = 49.6, y = 40.4, giver = "Brother Paxton", faction = "Alliance", pre = { 91741 }, turnin = { 1429, 49.5, 40.7 } }
 Q[92147] = { name = "Highfeather Helper", level = 58, minLevel = 55, map = 2482, x = 54.5, y = 63.9, giver = "Phoebe Highfeather", turnin = { 2482, 54.5, 63.9 } }
 Q[92169] = { name = "Paying Back the Pact", level = 59, minLevel = 54, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", pre = { 90647 }, turnin = { 2482, 68.8, 50.6 } }
-Q[92171] = { name = "Taking to New Heights", level = 58, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 93773 }, turnin = { 2482, 54.3, 64.0 } }
-Q[92189] = { name = "Back to the Grind", level = 57, minLevel = 54, map = 2482, x = 15.8, y = 50.7, giver = "Trigg Ironhand", faction = "Alliance", turnin = { 2482, 15.8, 50.7 } }
-Q[92317] = { name = "Stolen Life", level = 58, minLevel = 54, map = 2482, x = 27.1, y = 50.0, giver = "Marrosis", pre = { 96939 } }
+Q[92171] = { name = "Taking to New Heights", level = 58, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 93773 }, turnin = { 2482, 54.3, 64.0 } }
+Q[92317] = { name = "Stolen Life", level = 58, minLevel = 54, map = 2482, x = 27.1, y = 50.0, giver = "Marrosis", pre = { 96939 }, turnin = { 2482, 73.3, 81.9 } }
 Q[92328] = { name = "Siegecraft", level = 56, minLevel = 54, map = 2482, x = 60.1, y = 61.2, giver = "Kaylaena Springwhisper", pre = { 92011 }, turnin = { 2482, 60.1, 61.2 } }
 Q[92329] = { name = "Drum Up Trouble", level = 60, minLevel = 54, map = 2482, x = 60.1, y = 61.2, giver = "Kaylaena Springwhisper", pre = { 92328 }, group = true, turnin = { 2482, 60.1, 61.2 } }
-Q[92335] = { name = "Ashes of the Legion Ascent", level = 59, minLevel = 54, map = 2482, x = 60.0, y = 49.4, giver = "Renalard", pre = { 96964 } }
+Q[92335] = { name = "Ashes of the Legion Ascent", level = 59, minLevel = 54, map = 2482, x = 60.0, y = 49.4, giver = "Renalard", pre = { 96964 }, turnin = { 2482, 73.3, 81.9 } }
 Q[92343] = { name = "Get to the Roots of It", level = 55, minLevel = 45, map = 1456, x = 75.7, y = 31.6, giver = "Nara Wildmane", faction = "Horde", dungeon = "Blackmaw Hold", turnin = { 1456, 75.7, 31.6 } }
 Q[92344] = { name = "Get to the Roots of It", level = 55, minLevel = 45, map = 1457, x = 35.4, y = 8.4, giver = "Mathrengyl Bearwalker", faction = "Alliance", dungeon = "Blackmaw Hold", turnin = { 1457, 35.4, 8.4 } }
 Q[92345] = { name = "Beneath Nordrassil", level = 55, minLevel = 45, map = 1447, x = 11.8, y = 78.4, giver = "Commander Truesong", faction = "Alliance", turnin = { 1457, 35.4, 8.4 } }
@@ -3119,7 +3118,7 @@ Q[92464] = { name = "Elemental Unrest", level = 3, minLevel = 2, map = 2521, x =
 Q[92465] = { name = "Agitators", level = 3, minLevel = 2, map = 2521, x = 47.2, y = 22.0, giver = "Yala Windwatcher", turnin = { 2521, 47.2, 22.0 } }
 Q[92466] = { name = "Call of Earth", level = 4, minLevel = 3, map = 2521, x = 42.8, y = 23.6, giver = "Windshaper Boro", faction = "Horde", class = { SHAMAN = true }, turnin = { 2521, 42.8, 23.6 } }
 Q[92467] = { name = "Call of Earth", level = 4, minLevel = 3, map = 2521, x = 42.8, y = 23.6, giver = "Windshaper Boro", faction = "Horde", class = { SHAMAN = true }, turnin = { 2521, 49.7, 23.8 } }
-Q[92468] = { name = "Call of Earth", level = 4, minLevel = 3, map = 2521, x = 49.7, y = 23.8, giver = "Minor Manifestation of Earth", faction = "Horde", pre = { 92467 }, class = { SHAMAN = true }, turnin = { 2521, 42.8, 23.6 } }
+Q[92468] = { name = "Call of Earth", level = 4, minLevel = 3, map = 2521, x = 49.7, y = 23.8, giver = "Minor Manifestation of Earth", faction = "Horde", class = { SHAMAN = true }, turnin = { 2521, 42.8, 23.6 } }
 Q[92469] = { name = "Return to Rorian", level = 4, minLevel = 3, map = 2521, x = 47.2, y = 22.0, giver = "Yala Windwatcher", pre = { 92465 }, turnin = { 2521, 42.0, 23.5 } }
 Q[92470] = { name = "Foul Matriarch", level = 5, minLevel = 2, map = 2521, x = 42.8, y = 23.7, giver = "Aetheen of the Gales", pre = { 92471 }, turnin = { 2521, 42.8, 23.7 } }
 Q[92471] = { name = "Aetheen of the Gales", level = 4, minLevel = 4, map = 2521, x = 42.0, y = 23.5, giver = "Rorian the Dayseeker", turnin = { 2521, 42.8, 23.7 } }
@@ -3127,13 +3126,13 @@ Q[92472] = { name = "The Next Step", level = 5, minLevel = 3, map = 2521, x = 42
 Q[92473] = { name = "Aggressive Encroachment", level = 4, minLevel = 3, map = 2521, x = 42.4, y = 25.2, giver = "Valreaa Valewind", pre = { 92471 }, turnin = { 2521, 42.4, 25.2 } }
 Q[92474] = { name = "Falling With Style", level = 2, minLevel = 2, map = 2521, x = 43.7, y = 24.1, giver = "Myriaal Mistwake", race = { SKYBORNE_A = true, SKYBORNE_H = true }, turnin = { 2521, 42.0, 23.5 } }
 Q[92479] = { name = "A Scribbled Letter", level = 1, minLevel = 1, map = 1429, x = 48.9, y = 41.6, giver = "Marshal McBride", faction = "Alliance", pre = { 7 }, race = { HUMAN = true }, class = { HUNTER = true }, turnin = { 1429, 51.2, 40.8 } }
-Q[92481] = { name = "A Student of the Arcane", level = 2, minLevel = 2, map = 2521, x = 42.0, y = 23.5, giver = "Rorian the Dayseeker", faction = "Alliance", pre = { 92461 }, class = { MAGE = true }, turnin = { 2521, 41.5, 23.7 } }
+Q[92481] = { name = "A Student of the Arcane", level = 2, minLevel = 2, map = 2521, x = 42.0, y = 23.5, giver = "Rorian the Dayseeker", pre = { 92461 }, class = { MAGE = true } }
 Q[92482] = { name = "The Way of the Hunter", level = 2, minLevel = 2, map = 2521, x = 42.0, y = 23.5, giver = "Rorian the Dayseeker", pre = { 92461 }, class = { HUNTER = true }, turnin = { 2521, 42.5, 23.8 } }
 Q[92483] = { name = "At Home in the Shadows", level = 2, minLevel = 2, map = 2521, x = 42.0, y = 23.5, giver = "Rorian the Dayseeker", pre = { 92461 }, class = { ROGUE = true }, turnin = { 2521, 43.7, 24.4 } }
-Q[92484] = { name = "Embracing the Elements", level = 2, minLevel = 2, map = 2521, x = 42.0, y = 23.5, giver = "Rorian the Dayseeker", faction = "Horde", pre = { 92461 }, class = { SHAMAN = true }, turnin = { 2521, 42.8, 23.6 } }
+Q[92484] = { name = "Embracing the Elements", level = 2, minLevel = 2, map = 2521, x = 42.0, y = 23.5, giver = "Rorian the Dayseeker", pre = { 92461 }, class = { SHAMAN = true }, turnin = { 2521, 42.8, 23.6 } }
 Q[92485] = { name = "A Student of Nature", level = 2, minLevel = 2, map = 2521, x = 42.0, y = 23.5, giver = "Rorian the Dayseeker", pre = { 92461 }, class = { DRUID = true }, turnin = { 2521, 41.7, 23.3 } }
 Q[92489] = { name = "Power Overwhelming", level = 33, minLevel = 24, map = 1453, x = 48.7, y = 87.6, giver = "High Sorcerer Andromath", faction = "Alliance", dungeon = "City of Dalaran", turnin = { 1453, 48.7, 87.6 } }
-Q[92500] = { name = "A Bit of the Sky", level = 58, minLevel = 54, map = 2482, x = 54.3, y = 64.0, giver = "Skylord Omnuron", pre = { 92171 } }
+Q[92500] = { name = "A Bit of the Sky", level = 58, minLevel = 54, map = 2482, x = 54.3, y = 64.0, giver = "Skylord Omnuron", pre = { 92171 }, turnin = { 2482, 73.3, 81.9 } }
 Q[92514] = { name = "Welcome to Shen'dar Village", level = 6, minLevel = 4, map = 2521, x = 45.7, y = 45.5, giver = "Constable Aonda", faction = "Horde", turnin = { 2521, 45.7, 45.5 } }
 Q[92515] = { name = "The Problem With Prideclaws", level = 6, minLevel = 4, map = 2521, x = 44.7, y = 44.5, giver = "Indari Sunseam", turnin = { 2521, 44.7, 44.5 } }
 Q[92516] = { name = "Hippogryph Harassment", level = 7, minLevel = 4, map = 2521, x = 44.5, y = 45.0, giver = "Teeri Wellwind", turnin = { 2521, 44.5, 45.0 } }
@@ -3157,7 +3156,7 @@ Q[92596] = { name = "The High Order", level = 6, minLevel = 4, map = 2521, x = 4
 Q[92597] = { name = "Reading the Leylines", level = 4, minLevel = 2, map = 2521, x = 43.3, y = 24.9, giver = "Falorne Fallwind", faction = "Alliance", pre = { 92461 }, race = { SKYBORNE_A = true }, turnin = { 2521, 43.3, 24.9 } }
 Q[92598] = { name = "The Gift of Skysight", level = 4, minLevel = 2, map = 2521, x = 42.6, y = 24.4, giver = "Ventaari Brightwish", faction = "Horde", race = { SKYBORNE_H = true }, turnin = { 2521, 42.6, 24.4 } }
 Q[92609] = { name = "Feathers in Flight", level = 57, minLevel = 54, map = 2482, x = 13.8, y = 54.8, giver = "Zet'gan", faction = "Horde", turnin = { 2482, 13.8, 54.8 } }
-Q[92612] = { name = "Aid from Moonglade", level = 58, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 96131 }, turnin = { 1450, 56.2, 30.6 } }
+Q[92612] = { name = "Aid from Moonglade", level = 58, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 96131 }, turnin = { 1450, 56.2, 30.6 } }
 Q[92640] = { name = "Desperate Times", level = 11, minLevel = 6, map = 2521, x = 66.2, y = 76.5, giver = "Talaanis Shadowsong", pre = { 94568 }, group = true, turnin = { 2521, 66.1, 76.7 } }
 Q[92642] = { name = "Disrupting Logistics", level = 11, minLevel = 6, map = 2521, x = 69.7, y = 67.1, giver = "Yorana Windyreed", pre = { 93320 }, turnin = { 2521, 69.7, 67.1 } }
 Q[92643] = { name = "The Turncoat", level = 11, minLevel = 6, map = 2521, x = 66.2, y = 76.5, giver = "Talaanis Shadowsong", pre = { 92881 }, turnin = { 2521, 56.3, 59.2 } }
@@ -3179,8 +3178,8 @@ Q[92703] = { name = "Deliver the News", level = 9, minLevel = 5, map = 2521, x =
 Q[92706] = { name = "WANTED: Bruuz", level = 20, minLevel = 15, map = 1413, x = 62.6, y = 37.5, giver = "WANTED", start = "object", group = true, turnin = { 1413, 62.7, 36.2 } }
 Q[92707] = { name = "The Giant in the Den", level = 33, minLevel = 30, map = 1417, x = 69.6, y = 81.6, giver = "Drop: Goliath's Wristguards", start = "drop", item = "Goliath's Wristguards", from = { "Witherbark Goliath (elite)" }, faction = "Horde", group = true, turnin = { 1417, 74.2, 33.9 } }
 Q[92708] = { name = "A Grand Adventure", level = 12, minLevel = 7, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 92700 }, turnin = { 2521, 59.1, 79.8 } }
-Q[92709] = { name = "A Grand Adventure", level = 12, minLevel = 7, map = 2521, x = 66.6, y = 79.9, giver = "Elaadrin Evengale", faction = "Alliance", pre = { 92699 }, race = { SKYBORNE_A = true }, turnin = { 2521, 66.6, 79.9 } }
-Q[92727] = { name = "The Missing Scholar", level = 10, minLevel = 4, map = 2521, x = 66.3, y = 79.8, giver = "Dondallion Whisperwind", faction = "Alliance", pre = { 92699 }, race = { SKYBORNE_A = true }, turnin = { 2521, 53.3, 72.1 } }
+Q[92709] = { name = "A Grand Adventure", level = 12, minLevel = 7, map = 2521, x = 66.6, y = 79.9, giver = "Elaadrin Evengale", faction = "Alliance", pre = { 92699 }, turnin = { 2521, 66.6, 79.9 } }
+Q[92727] = { name = "The Missing Scholar", level = 10, minLevel = 4, map = 2521, x = 66.3, y = 79.8, giver = "Dondallion Whisperwind", faction = "Alliance", pre = { 92699 }, turnin = { 2521, 53.3, 72.1 } }
 Q[92741] = { name = "Unwelcome Visitors", level = 13, minLevel = 8, map = 2521, x = 66.3, y = 79.5, giver = "Iaadaria Bitterwind", faction = "Alliance", pre = { 92699 }, turnin = { 2521, 66.3, 79.5 } }
 Q[92742] = { name = "Testing the Wells", level = 12, minLevel = 9, map = 1436, x = 52.5, y = 53.0, giver = "Alba Fairmoon", faction = "Alliance", turnin = { 1436, 52.5, 53.0 } }
 Q[92743] = { name = "A Conqueror's Crown", level = 40, minLevel = 30, map = 1443, x = 75.0, y = 68.2, giver = "Warug", pre = { 1369 }, turnin = { 1443, 75.0, 68.2 } }
@@ -3200,31 +3199,31 @@ Q[92817] = { name = "Leather Technique", level = 35, minLevel = 30, map = 1443, 
 Q[92818] = { name = "Big, No, MASSIVE Iron Axes", level = 35, minLevel = 30, map = 1443, x = 69.8, y = 77.9, giver = "Grolkar", pre = { 1369 }, turnin = { 1443, 69.8, 77.9 } }
 Q[92819] = { name = "Destruction in Deadmines", level = 18, minLevel = 9, map = 1436, x = 38.7, y = 83.7, giver = "Alba Fairmoon", faction = "Alliance", pre = { 92753 }, turnin = { 1436, 38.7, 83.7 } }
 Q[92833] = { name = "Ve'han's Fall", level = 60, minLevel = 54, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", pre = { 92169 }, group = true, turnin = { 2482, 68.8, 50.6 } }
-Q[92834] = { name = "Avenged Tenfold", level = 11, minLevel = 6, map = 2521, x = 66.6, y = 79.9, giver = "Elaadrin Evengale", faction = "Alliance", pre = { 92840 }, race = { SKYBORNE_A = true }, turnin = { 2521, 66.6, 79.9 } }
-Q[92840] = { name = "Catching Wind", level = 11, minLevel = 5, map = 2521, x = 66.6, y = 79.9, giver = "Elaadrin Evengale", faction = "Alliance", pre = { 99260 }, race = { SKYBORNE_A = true }, turnin = { 2521, 66.6, 79.9 } }
+Q[92834] = { name = "Avenged Tenfold", level = 11, minLevel = 6, map = 2521, x = 66.6, y = 79.9, giver = "Elaadrin Evengale", faction = "Alliance", pre = { 92840 }, turnin = { 2521, 66.6, 79.9 } }
+Q[92840] = { name = "Catching Wind", level = 11, minLevel = 5, map = 2521, x = 66.6, y = 79.9, giver = "Elaadrin Evengale", faction = "Alliance", pre = { 99260 }, turnin = { 2521, 66.6, 79.9 } }
 Q[92841] = { name = "Valley of Bones", level = 40, minLevel = 30, map = 1443, x = 75.0, y = 68.2, giver = "Warug", pre = { 92743 }, turnin = { 1443, 65.4, 84.2 } }
-Q[92842] = { name = "A Cousin Abroad", level = 55, minLevel = 55, map = 1422, x = 43.0, y = 83.5, giver = "Argent Officer Pureheart", faction = "Alliance", turnin = { 2482, 79.8, 70.7 } }
-Q[92844] = { name = "Mountain of Bones", level = 42, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", faction = "Horde", pre = { 92841 }, turnin = { 1443, 65.4, 84.2 } }
-Q[92846] = { name = "Outcast Necromancers", level = 40, minLevel = 30, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", faction = "Horde", pre = { 92841 }, turnin = { 1443, 65.4, 84.2 } }
-Q[92847] = { name = "Corrupting Tears", level = 42, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", faction = "Horde", pre = { 92844, 92846 }, turnin = { 1443, 65.4, 84.2 } }
-Q[92849] = { name = "The Missing Scholar", level = 10, minLevel = 4, map = 2521, x = 53.3, y = 72.1, giver = "Bloodstained Satchel", start = "object", pre = { 92727 }, race = { SKYBORNE_A = true, SKYBORNE_H = true } }
-Q[92850] = { name = "The Missing Scholar", level = 10, minLevel = 4, map = 2521, x = 52.1, y = 69.4, giver = "Fillion Flamebreeze", faction = "Alliance", pre = { 92849 }, race = { SKYBORNE_A = true }, turnin = { 2521, 66.2, 79.9 } }
+Q[92842] = { name = "A Cousin Abroad", level = 55, minLevel = 55, map = 1422, x = 43.0, y = 83.5, giver = "Argent Officer Pureheart" }
+Q[92844] = { name = "Mountain of Bones", level = 42, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", pre = { 92841 }, turnin = { 1443, 65.4, 84.2 } }
+Q[92846] = { name = "Outcast Necromancers", level = 40, minLevel = 30, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", pre = { 92841 }, turnin = { 1443, 65.4, 84.2 } }
+Q[92847] = { name = "Corrupting Tears", level = 42, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", pre = { 92844, 92846 }, turnin = { 1443, 65.4, 84.2 } }
+Q[92849] = { name = "The Missing Scholar", level = 10, minLevel = 4, map = 2521, x = 53.3, y = 72.1, giver = "Bloodstained Satchel", start = "object", faction = "Alliance", pre = { 92727 }, turnin = { 2521, 52.1, 69.4 } }
+Q[92850] = { name = "The Missing Scholar", level = 10, minLevel = 4, map = 2521, x = 52.1, y = 69.4, giver = "Fillion Flamebreeze", faction = "Alliance", pre = { 92849 }, turnin = { 2521, 66.2, 79.9 } }
 Q[92858] = { name = "WANTED: Ohk'zi", level = 43, minLevel = 39, map = 1444, x = 31.1, y = 43.8, giver = "WANTED!", start = "object", faction = "Alliance", group = true, turnin = { 1444, 30.4, 46.2 } }
 Q[92859] = { name = "Shroud of the Winter Wilds", level = 60, minLevel = 55, map = 1452, x = 60.8, y = 37.8, giver = "Evie Whirlbrew", turnin = { 1452, 60.8, 37.8 } }
 Q[92860] = { name = "In Service of Zephras", level = 12, minLevel = 6, map = 2521, x = 66.6, y = 79.9, giver = "Elaadrin Evengale", faction = "Alliance", pre = { 92840 }, turnin = { 2521, 66.1, 76.7 } }
 Q[92867] = { name = "Ground to Keep", level = 39, minLevel = 32, map = 1417, x = 27, y = 57.2, giver = "Groundskeeper Lomar", faction = "Alliance", group = true, turnin = { 1417, 27, 57.2 } }
 Q[92871] = { name = "In Service of Zephras", level = 11, minLevel = 6, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 93746 }, turnin = { 2521, 66.1, 76.7 } }
 Q[92872] = { name = "Dutiful Steps", level = 38, minLevel = 32, map = 1417, x = 29.0, y = 59.7, giver = "Caretaker Alaric", faction = "Alliance", turnin = { 1417, 29.0, 59.7 } }
-Q[92873] = { name = "Proof of Concept", level = 41, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", faction = "Horde", pre = { 92847 }, turnin = { 1443, 65.4, 84.2 } }
+Q[92873] = { name = "Proof of Concept", level = 41, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", pre = { 92847 }, turnin = { 1443, 65.4, 84.2 } }
 Q[92878] = { name = "Lost for Words", level = 43, minLevel = 36, map = 1444, x = 74.9, y = 44.0, giver = "Blaise Montgomery", faction = "Horde", group = true, turnin = { 1444, 74.9, 44.0 } }
 Q[92880] = { name = "Return to Valanaar", level = 11, minLevel = 6, map = 2521, x = 69.7, y = 67.1, giver = "Yorana Windyreed", pre = { 92642, 92645 }, turnin = { 2521, 66.1, 76.7 } }
 Q[92881] = { name = "The High Elder's Request", level = 11, minLevel = 6, map = 2521, x = 66.1, y = 76.7, giver = "Valennia Stormfist", pre = { 92880 }, turnin = { 2521, 66.2, 76.5 } }
-Q[92893] = { name = "No Mercy for the Weak", level = 42, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", faction = "Horde", pre = { 92873 }, turnin = { 1443, 65.4, 84.2 } }
-Q[92894] = { name = "Bone Raising", level = 40, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", faction = "Horde", pre = { 92873 }, turnin = { 1443, 65.4, 84.2 } }
+Q[92893] = { name = "No Mercy for the Weak", level = 42, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", pre = { 92873 }, turnin = { 1443, 65.4, 84.2 } }
+Q[92894] = { name = "Bone Raising", level = 40, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", pre = { 92873 }, turnin = { 1443, 65.4, 84.2 } }
 Q[92909] = { name = "Harvesting the Harvesters", level = 15, minLevel = 8, map = 1436, x = 51.5, y = 32.3, giver = "Ozwin Ironsprocket", faction = "Alliance", turnin = { 1436, 51.5, 32.3 } }
 Q[92914] = { name = "Strange Pylons", level = 43, minLevel = 35, map = 2652, x = 43.7, y = 34.7, giver = "Shen'dralar Pylon", start = "object", turnin = { 2652, 35.2, 46.6 } }
 Q[92947] = { name = "Making Our Move", level = 12, minLevel = 7, map = 2521, x = 61.1, y = 70.9, giver = "Valennia Stormfist", pre = { 93065 }, turnin = { 2521, 63.8, 50.5 } }
-Q[92959] = { name = "The Dying Ancients", level = 56, minLevel = 55, map = 2482, x = 53.3, y = 84.3, giver = "Fraxinus", pre = { 91770 }, turnin = { 2482, 53.3, 84.3 } }
+Q[92959] = { name = "The Dying Ancients", level = 56, minLevel = 55, map = 2482, x = 53.3, y = 84.3, giver = "Fraxinus", pre = { 91770 }, group = true, turnin = { 2482, 53.3, 84.3 } }
 Q[92960] = { name = "Siphoned Ephemeral Essence", level = 59, minLevel = 54, map = 2482, x = 43.8, y = 32.2, giver = "Elaena Moonwhisper", turnin = { 2482, 43.8, 32.2 } }
 Q[93016] = { name = "A Brief History Lesson", level = 43, minLevel = 35, map = 2652, x = 35.2, y = 46.6, giver = "Mordent Evenshade", pre = { 96018 }, turnin = { 2652, 35.2, 46.6 } }
 Q[93030] = { name = "The Knight of Mourning", level = 58, minLevel = 50, map = 1420, x = 17.6, y = 67.6, giver = "Knight of Mourning", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 17.6, 67.6 } }
@@ -3234,15 +3233,15 @@ Q[93036] = { name = "Infiltrating the Cult", level = 8, minLevel = 5, map = 2521
 Q[93037] = { name = "Outing Outcasts", level = 40, minLevel = 35, map = 2652, x = 20.9, y = 22.7, giver = "Nerlokh", pre = { 93034 }, turnin = { 2652, 20.9, 22.7 } }
 Q[93041] = { name = "Facing the Truth", level = 38, minLevel = 35, map = 2652, x = 20.9, y = 22.7, giver = "Nerlokh", pre = { 93035, 93037 }, turnin = { 1443, 36.2, 79.2 } }
 Q[93044] = { name = "A Cleansing Cry", level = 38, minLevel = 35, map = 1443, x = 36.2, y = 79.2, giver = "Uthek the Wise", pre = { 93041 }, turnin = { 1443, 36.2, 79.2 } }
-Q[93045] = { name = "Test Your Theory", level = 38, minLevel = 35, map = 1443, x = 36.2, y = 79.2, giver = "Uthek the Wise", faction = "Horde", pre = { 93044 }, turnin = { 2652, 20.9, 22.7 } }
+Q[93045] = { name = "Test Your Theory", level = 38, minLevel = 35, map = 1443, x = 36.2, y = 79.2, giver = "Uthek the Wise", pre = { 93044 }, turnin = { 2652, 20.9, 22.7 } }
 Q[93058] = { name = "Saving Our Own", level = 42, minLevel = 35, map = 2652, x = 20.9, y = 22.7, giver = "Nerlokh", pre = { 93045 }, turnin = { 2652, 20.9, 22.7 } }
 Q[93062] = { name = "Bone Burying", level = 42, minLevel = 35, map = 2652, x = 20.9, y = 22.7, giver = "Nerlokh", pre = { 93045 }, turnin = { 2652, 20.9, 22.7 } }
 Q[93065] = { name = "Prepare for Battle", level = 12, minLevel = 7, map = 2521, x = 66.1, y = 76.7, giver = "Valennia Stormfist", pre = { 92640 }, turnin = { 2521, 61.1, 70.9 } }
-Q[93066] = { name = "Bristleback Retreat", level = 43, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", faction = "Horde", pre = { 92893, 92894 }, turnin = { 2652, 59.3, 53.9 } }
+Q[93066] = { name = "Bristleback Retreat", level = 43, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", pre = { 92893, 92894 }, turnin = { 2652, 59.3, 53.9 } }
 Q[93089] = { name = "What Comes Next", level = 13, minLevel = 7, map = 2521, x = 66.2, y = 76.5, giver = "Talaanis Shadowsong", faction = "Alliance", pre = { 94369 }, turnin = { 2521, 66.6, 79.9 } }
 Q[93090] = { name = "What Comes Next", level = 13, minLevel = 7, map = 2521, x = 66.2, y = 76.5, giver = "Talaanis Shadowsong", faction = "Horde", pre = { 93836 }, turnin = { 2521, 59.1, 79.8 } }
 Q[93122] = { name = "Checking Things Out", level = 43, minLevel = 35, map = 2652, x = 20.9, y = 22.7, giver = "Nerlokh", pre = { 93058, 93062 }, turnin = { 2652, 20.9, 22.7 } }
-Q[93125] = { name = "Going Home", level = 43, minLevel = 35, map = 2652, x = 34.1, y = 77.9, giver = "Rokren", turnin = { 2652, 20.9, 22.7 } }
+Q[93125] = { name = "Going Home", level = 43, minLevel = 35, map = 2652, x = 34.1, y = 77.9, giver = "Rokren", pre = { 93058, 93062 }, turnin = { 2652, 20.9, 22.7 } }
 Q[93127] = { name = "Summit Sentries", level = 60, minLevel = 54, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", pre = { 93407 }, turnin = { 2482, 68.8, 50.6 } }
 Q[93128] = { name = "Khan Jehn", level = 42, minLevel = 35, map = 2652, x = 20.9, y = 22.7, giver = "Nerlokh", pre = { 93122 }, turnin = { 1443, 36.2, 79.2 } }
 Q[93159] = { name = "The Strange Hermit", level = 13, minLevel = 8, map = 2521, x = 54.0, y = 38.9, giver = "Strange Hermit", turnin = { 2521, 54.0, 38.9 } }
@@ -3251,7 +3250,7 @@ Q[93161] = { name = "The Ancient Hilt", level = 1, minLevel = 1, map = 2521, x =
 Q[93165] = { name = "Mercy Falls on Deaf Ears", level = 13, minLevel = 8, map = 2521, x = 63.8, y = 36.0, giver = "Vayn Moongaze", turnin = { 2521, 63.8, 36.0 } }
 Q[93172] = { name = "Free the Hollows", level = 13, minLevel = 8, map = 2521, x = 54.0, y = 38.9, giver = "Strange Hermit", pre = { 93159 }, turnin = { 2521, 54.0, 38.9 } }
 Q[93176] = { name = "My Little Friends", level = 35, minLevel = 25, map = 1435, x = 25.2, y = 54.0, giver = "Amaryllis Webb", turnin = { 1435, 25.2, 54.0 } }
-Q[93196] = { name = "Khan Jehn", level = 42, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", faction = "Horde", pre = { 93188 }, turnin = { 1443, 73.8, 73.9 } }
+Q[93196] = { name = "Khan Jehn", level = 42, minLevel = 35, map = 1443, x = 65.4, y = 84.2, giver = "Orgrul", pre = { 93188 }, turnin = { 1443, 73.8, 73.9 } }
 Q[93197] = { name = "Mending Communications", level = 58, minLevel = 56, map = 2482, x = 70.9, y = 51.5, giver = "Sebelia", turnin = { 1452, 61.4, 38.8 } }
 Q[93224] = { name = "Carved Centaur Totems", level = 40, minLevel = 30, map = 1443, x = 66.7, y = 10.9, giver = "Captain Pentigast", faction = "Alliance", turnin = { 1443, 66.7, 10.9 } }
 Q[93225] = { name = "Carved Centaur Totems", level = 40, minLevel = 30, map = 1443, x = 56.3, y = 59.7, giver = "Gurda Wildmane", faction = "Horde", turnin = { 1443, 56.3, 59.7 } }
@@ -3266,7 +3265,7 @@ Q[93383] = { name = "Contents Under Pressure", level = 57, minLevel = 54, map = 
 Q[93394] = { name = "Meeting the Magister", level = 43, minLevel = 35, map = 2652, x = 35.2, y = 46.6, giver = "Mordent Evenshade", pre = { 93016 }, turnin = { 2652, 47.4, 76.5 } }
 Q[93406] = { name = "Unfrozen Deliveries", level = 56, minLevel = 56, map = 1452, x = 61.4, y = 38.8, giver = "Innkeeper Vizzie", pre = { 93197 }, turnin = { 1452, 61.4, 38.8 } }
 Q[93407] = { name = "A Thorn in the Paw", level = 60, minLevel = 57, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", turnin = { 2482, 68.8, 50.6 } }
-Q[93422] = { name = "Blackthorne Blackout", level = 60, minLevel = 54, map = 2482, x = 70.7, y = 51.2, giver = "Rhylin Stonethorn", faction = "Alliance", group = true, turnin = { 2482, 70.7, 51.2 } }
+Q[93422] = { name = "Blackthorne Blackout", level = 60, minLevel = 54, map = 2482, x = 70.7, y = 51.2, giver = "Rhylin Stonethorn", group = true, turnin = { 2482, 70.7, 51.2 } }
 Q[93429] = { name = "Blood of My Blood", level = 35, minLevel = 30, map = 1435, x = 24.7, y = 32.6, giver = "Karana", turnin = { 1435, 24.7, 32.6 } }
 Q[93430] = { name = "Taking the Bait Back", level = 35, minLevel = 30, map = 1435, x = 26.5, y = 30.4, giver = "Pelluk", turnin = { 1435, 26.5, 30.4 } }
 Q[93443] = { name = "Lost Shipping Crate", level = 36, minLevel = 36, map = 1434, x = 38, y = 3, giver = "Lost Shipping Crate", start = "object", faction = "Alliance", turnin = { 2548, 77.1, 52.9 } }
@@ -3276,13 +3275,13 @@ Q[93461] = { name = "Welcome to Shen'dar Village", level = 6, minLevel = 4, map 
 Q[93464] = { name = "The Visiting Mage", level = 38, minLevel = 30, map = 1435, x = 26.0, y = 31.4, giver = "Magtoor", pre = { 1389 }, turnin = { 1443, 38.9, 27.2 } }
 Q[93465] = { name = "Notes on Draenethyst", level = 40, minLevel = 30, map = 1443, x = 38.9, y = 27.2, giver = "Azore Aldamort", pre = { 93464 }, turnin = { 1443, 38.9, 27.2 } }
 Q[93510] = { name = "Wake Memories", level = 58, minLevel = 54, map = 2482, x = 8.8, y = 46.5, giver = "Veteran of the Third War", pre = { 96550 }, race = { HUMAN = true, DWARF = true, SCOURGE = true, GNOME = true, SKYBORNE_A = true }, turnin = { 1433, 30.4, 57.0 } }
-Q[93521] = { name = "Challenger of the Gods", level = 60, minLevel = 57, map = 2482, x = 76.9, y = 35.4, giver = "Bookshelf", start = "object", turnin = { 2482, 68.8, 50.6 } }
+Q[93521] = { name = "Challenger of the Gods", level = 60, minLevel = 57, map = 2482, x = 76.9, y = 35.5, giver = "Bookshelf", start = "object", pre = { 92169 }, turnin = { 2482, 68.8, 50.6 } }
 Q[93546] = { name = "Spectral Iron Ore", level = 42, minLevel = 35, map = 2652, x = 42, y = 79.0, giver = "Vindael", pre = { 93450 }, turnin = { 2652, 42, 79.0 } }
 Q[93547] = { name = "A Thorny Solution", level = 60, minLevel = 57, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", pre = { 93407 }, turnin = { 2482, 68.8, 50.6 } }
-Q[93551] = { name = "Praise", level = 58, minLevel = 54, map = 1433, x = 30.5, y = 57.0, giver = "Veteran of the Third War", race = { HUMAN = true, DWARF = true, SCOURGE = true, GNOME = true, SKYBORNE_A = true }, turnin = { 2482, 27.5, 50.9 } }
+Q[93551] = { name = "Praise", level = 58, minLevel = 54, map = 1433, x = 30.5, y = 57.0, giver = "Veteran of the Third War", pre = { 93510 }, race = { HUMAN = true, DWARF = true, SCOURGE = true, GNOME = true, SKYBORNE_A = true }, turnin = { 2482, 27.5, 50.9 } }
 Q[93552] = { name = "Harvesting Windstones", level = 4, minLevel = 2, map = 2521, x = 43.4, y = 24.0, giver = "Dalia the Collector", pre = { 92461 }, turnin = { 2521, 43.4, 24.0 } }
 Q[93567] = { name = "Ends Meet", level = 58, minLevel = 56, map = 2482, x = 27.5, y = 50.9, giver = "Veteran of the Third War", pre = { 92102 }, turnin = { 2482, 27.5, 50.9 } }
-Q[93568] = { name = "Partially Digested Collar", level = 45, minLevel = 35, map = 2652, x = 46.6, y = 52.1, giver = "Drop: Partially Digested Collar", start = "drop", item = "Partially Digested Collar", from = { "Prowler" }, turnin = { 2652, 47.5, 65.6 } }
+Q[93568] = { name = "Partially Digested Collar", level = 45, minLevel = 35, map = 2652, x = 45.5, y = 50.2, giver = "Drop: Partially Digested Collar", start = "drop", item = "Partially Digested Collar", from = { "Prowler" }, turnin = { 2652, 47.5, 65.6 } }
 Q[93572] = { name = "To Serve The Draenei", level = 55, minLevel = 45, map = 1419, x = 52.0, y = 35.6, giver = "Kum'isha the Collector", pre = { 93685 }, turnin = { 1419, 52.0, 35.6 } }
 Q[93574] = { name = "Corpsefeeder's Carapace", level = 45, minLevel = 35, map = 2652, x = 46.6, y = 32.8, giver = "Drop: Corpsefeeder's Carapace", start = "drop", item = "Corpsefeeder's Carapace", from = { "Corpsefeeder (elite)" }, group = true, turnin = { 2652, 72.7, 31.2 } }
 Q[93584] = { name = "Cult Closure", level = 60, minLevel = 56, map = 2482, x = 69.0, y = 50.0, giver = "Thisalee Crow", turnin = { 2482, 69.0, 50.0 } }
@@ -3293,23 +3292,23 @@ Q[93604] = { name = "Agamaggan's Blood", level = 45, minLevel = 35, map = 2652, 
 Q[93606] = { name = "Not on Squealing Terms", level = 45, minLevel = 35, map = 2652, x = 72.7, y = 31.2, giver = "Kog'thug the Brave", pre = { 93604 }, turnin = { 2652, 58.1, 14.8 } }
 Q[93615] = { name = "Kits and Cats", level = 57, minLevel = 54, map = 2482, x = 31.3, y = 50.3, giver = "Shalla'kal", turnin = { 2482, 31.3, 50.3 } }
 Q[93617] = { name = "Prey and Predator", level = 57, minLevel = 54, map = 2482, x = 28.7, y = 43.0, giver = "Kala'th", pre = { 96978 }, turnin = { 2482, 28.7, 43.0 } }
-Q[93644] = { name = "Tattered Journal", level = 45, minLevel = 35, map = 1443, x = 63.4, y = 89.4, giver = "Drop: Tattered Journal", start = "drop", item = "Tattered Journal", from = { "Outcast Necromancer", "Magram Necromancer" }, turnin = { 2652, 35.2, 46.6 } }
+Q[93644] = { name = "Tattered Journal", level = 45, minLevel = 35, map = 2652, x = 34.2, y = 26.9, giver = "Drop: Tattered Journal", start = "drop", item = "Tattered Journal", from = { "Outcast Necromancer", "Magram Necromancer" }, turnin = { 2652, 35.2, 46.6 } }
 Q[93663] = { name = "Lost in Transit", level = 35, minLevel = 30, map = 1435, x = 44.7, y = 57.2, giver = "Dar", faction = "Horde", turnin = { 1435, 26.0, 31.4 } }
 Q[93678] = { name = "Abridged Notes on Draenethyst", level = 40, minLevel = 30, map = 1443, x = 38.9, y = 27.2, giver = "Azore Aldamort", pre = { 93465 }, turnin = { 1435, 26.0, 31.4 } }
 Q[93679] = { name = "Visions of Another", level = 55, minLevel = 45, map = 1435, x = 26.0, y = 31.4, giver = "Magtoor", pre = { 93678 }, turnin = { 1435, 26.0, 31.4 } }
 Q[93680] = { name = "Key to the City", level = 33, minLevel = 30, map = 1424, x = 61.6, y = 20.9, giver = "Magus Wordeen Voidglare", faction = "Horde", turnin = { 1424, 61.6, 20.9 } }
 Q[93684] = { name = "The Found One", level = 55, minLevel = 45, map = 1435, x = 26.0, y = 31.4, giver = "Magtoor", pre = { 93679 }, turnin = { 1419, 52.0, 35.6 } }
 Q[93685] = { name = "To Serve Kum'isha", level = 55, minLevel = 45, map = 1419, x = 52.0, y = 35.6, giver = "Kum'isha the Collector", pre = { 93684 }, turnin = { 1419, 52.0, 35.6 } }
-Q[93735] = { name = "The Broken Construct", level = 9, minLevel = 4, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 92700 }, race = { TAUREN = true, SKYBORNE_H = true }, turnin = { 2521, 59.1, 73.0 } }
+Q[93735] = { name = "The Broken Construct", level = 9, minLevel = 4, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 92700 }, turnin = { 2521, 59.1, 73.0 } }
 Q[93736] = { name = "Unwelcome Spirits", level = 9, minLevel = 4, map = 2521, x = 58.1, y = 78.3, giver = "Endaria Mistgaze", faction = "Horde", pre = { 92700 }, turnin = { 2521, 58.1, 78.3 } }
 Q[93737] = { name = "The Broken Construct", level = 9, minLevel = 4, map = 2521, x = 59.1, y = 73.0, giver = "Riaani Nightwind", faction = "Horde", pre = { 93735 }, turnin = { 2521, 59.1, 73.0 } }
 Q[93738] = { name = "The Broken Construct", level = 9, minLevel = 4, map = 2521, x = 59.1, y = 73.0, giver = "Riaani Nightwind", faction = "Horde", pre = { 93737 }, turnin = { 2521, 59.1, 79.8 } }
 Q[93739] = { name = "Exploring the Horde", level = 13, minLevel = 7, map = 1454, x = 31.7, y = 37.8, giver = "Thrall", faction = "Horde", pre = { 95350 }, race = { SKYBORNE_H = true }, turnin = { 1454, 31.7, 37.8 } }
 Q[93740] = { name = "Blood for Blood", level = 11, minLevel = 6, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 93746 }, turnin = { 2521, 59.1, 79.8 } }
 Q[93746] = { name = "A Firm Response", level = 9, minLevel = 4, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 93738 }, turnin = { 2521, 59.1, 79.8 } }
-Q[93747] = { name = "Violence Into Verdure", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 95568 }, turnin = { 2482, 73.3, 81.9 } }
-Q[93759] = { name = "The Bounty of Nature", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 94479, 95568, 95569 }, turnin = { 2482, 73.3, 81.9 } }
-Q[93773] = { name = "The Pact", level = 58, minLevel = 54, map = 1450, x = 56.2, y = 30.6, giver = "Dendrite Starblaze", pre = { 95006 } }
+Q[93747] = { name = "Violence Into Verdure", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 95568 }, turnin = { 2482, 73.3, 81.9 } }
+Q[93759] = { name = "The Bounty of Nature", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 94479, 95568, 95569 }, turnin = { 2482, 73.3, 81.9 } }
+Q[93773] = { name = "The Pact", level = 58, minLevel = 54, map = 1450, x = 56.2, y = 30.6, giver = "Dendrite Starblaze", pre = { 95006 }, turnin = { 2482, 73.3, 81.9 } }
 Q[93786] = { name = "A Message in Blood", level = 36, minLevel = 35, map = 2548, x = 59.4, y = 45.6, giver = "Krom'rosh", faction = "Horde", turnin = { 2548, 59.4, 45.6 } }
 Q[93787] = { name = "Food for the Taking", level = 36, minLevel = 36, map = 2548, x = 59.4, y = 45.6, giver = "Krom'rosh", faction = "Horde", turnin = { 2548, 59.4, 45.6 } }
 Q[93788] = { name = "Borrowed Blades", level = 38, minLevel = 36, map = 2548, x = 59.9, y = 46.0, giver = "Kreza Darkthorn", faction = "Horde", turnin = { 2548, 59.9, 46.0 } }
@@ -3326,10 +3325,10 @@ Q[93833] = { name = "Wicked Wisdom", level = 57, minLevel = 54, map = 2482, x = 
 Q[93834] = { name = "Burrow Beetles", level = 57, minLevel = 54, map = 2482, x = 21.1, y = 78.5, giver = "Dala Fairmaw", turnin = { 2482, 21.1, 78.5 } }
 Q[93835] = { name = "Confront Lorthuna", level = 12, minLevel = 7, map = 2521, x = 65.2, y = 50.4, giver = "Valennia Stormfist", faction = "Alliance", pre = { 93958 }, turnin = { 2521, 66.6, 79.9 } }
 Q[93836] = { name = "The Fate of Zephras", level = 12, minLevel = 7, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 92646 }, turnin = { 2521, 66.2, 76.5 } }
-Q[93848] = { name = "Work Well Done", level = 60, minLevel = 54, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", pre = { 92833 } }
+Q[93848] = { name = "Work Well Done", level = 60, minLevel = 54, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", pre = { 92833 }, turnin = { 2482, 73.3, 81.9 } }
 Q[93926] = { name = "The Western Watch", level = 8, minLevel = 5, map = 2521, x = 45.7, y = 45.5, giver = "Constable Aonda", pre = { 92528 }, turnin = { 2521, 42.3, 62.0 } }
 Q[93927] = { name = "A Last Request", level = 8, minLevel = 5, map = 2521, x = 42.3, y = 62.0, giver = "Peacekeeper Vaaniel", pre = { 93926 }, turnin = { 2521, 45.7, 45.5 } }
-Q[93928] = { name = "Of Mice and Milk", level = 15, minLevel = 15, map = 1436, x = 32.5, y = 71.8, giver = "Mouse", faction = "Alliance", class = { PRIEST = true, SHAMAN = true }, turnin = { 1434, 35.7, 10.8 } }
+Q[93928] = { name = "Of Mice and Milk", level = 15, minLevel = 15, map = 1436, x = 32.5, y = 71.8, giver = "Mouse", faction = "Alliance", turnin = { 1434, 35.7, 10.8 } }
 Q[93948] = { name = "Deliver the Signet", level = 9, minLevel = 6, map = 2521, x = 45.7, y = 45.5, giver = "Constable Aonda", pre = { 92550, 93927 }, turnin = { 2521, 66.2, 76.5 } }
 Q[93949] = { name = "Bugged", level = 8, minLevel = 6, map = 2521, x = 66.1, y = 76.7, giver = "Valennia Stormfist", pre = { 93948 }, turnin = { 2521, 66.1, 76.7 } }
 Q[93951] = { name = "A Little Beauty", level = 7, minLevel = 4, map = 2521, x = 44.9, y = 44.2, giver = "Taleen Shimmerthread", turnin = { 2521, 44.9, 44.2 } }
@@ -3343,25 +3342,28 @@ Q[94007] = { name = "Taming the Beast", level = 10, minLevel = 10, map = 2521, x
 Q[94013] = { name = "Taming the Beast", level = 10, minLevel = 10, map = 2521, x = 59.6, y = 72.6, giver = "Quel'ana Quickgale", pre = { 94979 }, race = { SKYBORNE_A = true, SKYBORNE_H = true }, class = { HUNTER = true }, turnin = { 2521, 59.6, 72.6 } }
 Q[94050] = { name = "Training the Beast", level = 10, minLevel = 10, map = 2521, x = 59.6, y = 72.6, giver = "Quel'ana Quickgale", pre = { 94013 }, race = { SKYBORNE_A = true, SKYBORNE_H = true }, class = { HUNTER = true }, turnin = { 2521, 59.9, 72.9 } }
 Q[94369] = { name = "The Fate of Zephras", level = 12, minLevel = 7, map = 2521, x = 66.6, y = 79.9, giver = "Elaadrin Evengale", faction = "Alliance", pre = { 93835 }, turnin = { 2521, 66.2, 76.5 } }
-Q[94373] = { name = "Call of Earth", level = 4, minLevel = 4, map = 1426, x = 28.8, y = 66.2, giver = "Teo Hammerstorm", faction = "Alliance", race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1426, 28.8, 66.2 } }
-Q[94374] = { name = "Call of Earth", level = 4, minLevel = 4, map = 1426, x = 28.8, y = 66.2, giver = "Teo Hammerstorm", faction = "Alliance", pre = { 94373 }, class = { SHAMAN = true }, turnin = { 1426, 24.8, 61.9 } }
-Q[94375] = { name = "Call of Earth", level = 4, minLevel = 4, map = 1426, x = 24.8, y = 61.9, giver = "Minor Manifestation of Earth", faction = "Alliance", pre = { 94374 }, class = { SHAMAN = true }, turnin = { 1426, 28.8, 66.2 } }
+Q[94373] = { name = "Call of Earth", level = 4, minLevel = 4, map = 1426, x = 28.8, y = 66.2, giver = "Teo Hammerstorm", faction = "Alliance", class = { SHAMAN = true }, turnin = { 1426, 28.8, 66.2 } }
+Q[94374] = { name = "Call of Earth", level = 4, minLevel = 4, map = 1426, x = 28.8, y = 66.2, giver = "Teo Hammerstorm", faction = "Alliance", class = { SHAMAN = true }, turnin = { 1426, 24.8, 61.9 } }
+Q[94375] = { name = "Call of Earth", level = 4, minLevel = 4, map = 1426, x = 24.8, y = 61.9, giver = "Minor Manifestation of Earth", faction = "Alliance", class = { SHAMAN = true }, turnin = { 1426, 28.8, 66.2 } }
+Q[94399] = { name = "Ravasaur Provisions", level = 60, minLevel = 58, map = 1449, x = 71.6, y = 73.9, giver = "Mor'vek", faction = "Horde", turnin = { 1449, 71.6, 73.9 } }
+Q[94400] = { name = "Silithid Intrusion", level = 60, minLevel = 58, map = 1449, x = 71.6, y = 73.9, giver = "Mor'vek", faction = "Horde", turnin = { 1449, 71.6, 73.9 } }
+Q[94401] = { name = "Stomping Giants", level = 60, minLevel = 58, map = 1449, x = 71.6, y = 73.9, giver = "Mor'vek", faction = "Horde", group = true, turnin = { 1449, 71.6, 73.9 } }
 Q[94411] = { name = "Meddlesome Mages", level = 6, minLevel = 4, map = 2521, x = 43.5, y = 44.8, giver = "Illaya Amberwind", faction = "Horde", pre = { 92595 }, turnin = { 2521, 43.5, 44.8 } }
 Q[94413] = { name = "A Magical Affront", level = 6, minLevel = 4, map = 2521, x = 45.0, y = 46.4, giver = "Rathiril Sunlance", faction = "Alliance", pre = { 92596 }, turnin = { 2521, 45.0, 46.4 } }
 Q[94414] = { name = "The Anchors of Zephras", level = 2, minLevel = 2, map = 2521, x = 43.8, y = 24.1, giver = "Halaan Hawk-Eye", turnin = { 2521, 43.8, 24.1 } }
-Q[94427] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1458, 65.5, 37.5 } }
-Q[94434] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1458, x = 65.5, y = 37.5, giver = "Tanis Alderwood", faction = "Horde", pre = { 94427 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1458, 65.5, 37.5 } }
-Q[94435] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1458, x = 65.5, y = 37.5, giver = "Tanis Alderwood", faction = "Horde", pre = { 94434 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
-Q[94436] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 94435 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 21.9, 44.5 } }
-Q[94438] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 21.9, y = 44.5, giver = "Deathguard Billmuth", faction = "Horde", pre = { 94436 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 86.7, 47.7 } }
-Q[94440] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 86.7, y = 47.7, giver = "Deathguard Falgan", faction = "Horde", pre = { 94438 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 21.9, 44.5 } }
-Q[94441] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 21.9, y = 44.5, giver = "Deathguard Billmuth", faction = "Horde", pre = { 94440 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
-Q[94449] = { name = "Call of Fire", level = 10, minLevel = 10, map = 1455, x = 47.1, y = 13.8, giver = "Eldrun Stormbreaker", faction = "Alliance", race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1426, 87.9, 44.8 } }
+Q[94427] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", class = { PALADIN = true }, turnin = { 1458, 65.5, 37.5 } }
+Q[94434] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1458, x = 65.5, y = 37.5, giver = "Tanis Alderwood", faction = "Horde", pre = { 94427 }, class = { PALADIN = true }, turnin = { 1458, 65.5, 37.5 } }
+Q[94435] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1458, x = 65.5, y = 37.5, giver = "Tanis Alderwood", faction = "Horde", pre = { 94434 }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
+Q[94436] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 94435 }, class = { PALADIN = true }, turnin = { 1420, 21.9, 44.5 } }
+Q[94438] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 21.9, y = 44.5, giver = "Deathguard Billmuth", faction = "Horde", pre = { 94436 }, class = { PALADIN = true }, turnin = { 1420, 86.7, 47.7 } }
+Q[94440] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 86.7, y = 47.7, giver = "Deathguard Falgan", faction = "Horde", pre = { 94438 }, class = { PALADIN = true }, turnin = { 1420, 21.9, 44.5 } }
+Q[94441] = { name = "A Lesson in Divinity", level = 12, minLevel = 12, map = 1420, x = 21.9, y = 44.5, giver = "Deathguard Billmuth", faction = "Horde", pre = { 94440 }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
+Q[94449] = { name = "Call of Fire", level = 10, minLevel = 10, map = 1455, x = 47.1, y = 13.8, giver = "Eldrun Stormbreaker", faction = "Alliance", class = { SHAMAN = true }, turnin = { 1426, 87.9, 44.8 } }
 Q[94465] = { name = "Call of Fire", level = 11, minLevel = 10, map = 1426, x = 87.9, y = 44.8, giver = "Bruegs Kindleborn", faction = "Alliance", class = { SHAMAN = true }, turnin = { 1432, 32.2, 66.0 } }
-Q[94466] = { name = "Call of Fire", level = 14, minLevel = 10, map = 1432, x = 32.2, y = 66.0, giver = "Braldir Ashmantle", faction = "Alliance", pre = { 94465 }, race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1432, 32.2, 66.0 } }
-Q[94467] = { name = "Call of Fire", level = 14, minLevel = 10, map = 1432, x = 32.2, y = 66.0, giver = "Braldir Ashmantle", faction = "Alliance", pre = { 94466 }, race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1432, 31.8, 64.5 } }
-Q[94468] = { name = "Call of Fire", level = 14, minLevel = 10, map = 1432, x = 31.8, y = 64.5, giver = "Brazier of the Dormant Flame", start = "object", faction = "Alliance", pre = { 94467 }, race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1426, 87.9, 44.8 } }
-Q[94479] = { name = "One Person's Trash", level = 56, minLevel = 54, map = 2482, x = 75.3, y = 77.4, giver = "Loose Cog", start = "object" }
+Q[94466] = { name = "Call of Fire", level = 14, minLevel = 10, map = 1432, x = 32.2, y = 66.0, giver = "Braldir Ashmantle", faction = "Alliance", pre = { 94465 }, class = { SHAMAN = true }, turnin = { 1432, 32.2, 66.0 } }
+Q[94467] = { name = "Call of Fire", level = 14, minLevel = 10, map = 1432, x = 32.2, y = 66.0, giver = "Braldir Ashmantle", faction = "Alliance", pre = { 94466 }, class = { SHAMAN = true }, turnin = { 1432, 31.8, 64.5 } }
+Q[94468] = { name = "Call of Fire", level = 14, minLevel = 10, map = 1432, x = 31.8, y = 64.5, giver = "Brazier of the Dormant Flame", start = "object", faction = "Alliance", pre = { 94467 }, class = { SHAMAN = true }, turnin = { 1426, 87.9, 44.8 } }
+Q[94479] = { name = "One Person's Trash", level = 56, minLevel = 54, map = 2482, x = 75.3, y = 77.4, giver = "Loose Cog", start = "object", turnin = { 2482, 73.3, 81.9 } }
 Q[94480] = { name = "A Gift From Our Enemies", level = 36, minLevel = 36, map = 2548, x = 59.4, y = 45.6, giver = "Krom'rosh", faction = "Horde", pre = { 93787 }, turnin = { 2548, 58.6, 44.6 } }
 Q[94481] = { name = "A Serving of Strength", level = 38, minLevel = 36, map = 2548, x = 58.6, y = 44.6, giver = "Gorg", faction = "Horde", pre = { 94480 }, turnin = { 2548, 58.6, 44.6 } }
 Q[94483] = { name = "Show Them How It's Done", level = 39, minLevel = 36, map = 2548, x = 59.4, y = 45.6, giver = "Krom'rosh", faction = "Horde", pre = { 93786, 93787 }, turnin = { 2548, 59.4, 45.6 } }
@@ -3375,15 +3377,15 @@ Q[94490] = { name = "Ripped Missive", level = 12, minLevel = 9, map = 2521, x = 
 Q[94491] = { name = "The Fate of the Den", level = 12, minLevel = 8, map = 2521, x = 61.8, y = 39.1, giver = "Elegael Thornpaw", pre = { 94490 }, turnin = { 2521, 64.0, 75.1 } }
 Q[94493] = { name = "A Sacrifice in Vain", level = 11, minLevel = 8, map = 2521, x = 61.8, y = 39.1, giver = "Elegael Thornpaw", turnin = { 2521, 61.8, 39.1 } }
 Q[94494] = { name = "Call of Water", level = 20, minLevel = 20, map = 1455, x = 47.1, y = 13.8, giver = "Eldrun Stormbreaker", faction = "Alliance", class = { SHAMAN = true }, turnin = { 1432, 41.8, 19.1 } }
-Q[94495] = { name = "Call of Water", level = 22, minLevel = 20, map = 1432, x = 41.8, y = 19.1, giver = "Norric Lochthane", faction = "Alliance", pre = { 94494 }, race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1437, 65.8, 76.5 } }
-Q[94497] = { name = "Call of Water", level = 22, minLevel = 20, map = 1437, x = 65.8, y = 76.5, giver = "Hervdana Saegrund", faction = "Alliance", pre = { 94495 }, race = { DWARF = true, GNOME = true }, class = { SHAMAN = true }, turnin = { 1437, 65.8, 76.5 } }
-Q[94499] = { name = "Call of Water", level = 22, minLevel = 20, map = 1437, x = 65.8, y = 76.5, giver = "Hervdana Saegrund", faction = "Alliance", pre = { 94497 }, race = { DWARF = true, GNOME = true }, class = { SHAMAN = true }, turnin = { 1437, 65.8, 76.5 } }
-Q[94500] = { name = "Call of Water", level = 23, minLevel = 20, map = 1437, x = 65.8, y = 76.5, giver = "Hervdana Saegrund", faction = "Alliance", pre = { 94499 }, race = { DWARF = true, GNOME = true }, class = { SHAMAN = true }, turnin = { 1437, 65.8, 76.5 } }
-Q[94501] = { name = "Call of Water", level = 23, minLevel = 20, map = 1437, x = 65.8, y = 76.5, giver = "Hervdana Saegrund", faction = "Alliance", pre = { 94500 }, race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1432, 41.8, 19.1 } }
-Q[94502] = { name = "Call of Water", level = 23, minLevel = 20, map = 1432, x = 41.8, y = 19.1, giver = "Norric Lochthane", faction = "Alliance", pre = { 94501 }, race = { DWARF = true, GNOME = true }, class = { SHAMAN = true }, turnin = { 1436, 45.6, 59.9 } }
-Q[94503] = { name = "Call of Water", level = 23, minLevel = 20, map = 1436, x = 45.6, y = 59.9, giver = "Forgotten Shrine", start = "object", faction = "Alliance", pre = { 94502 }, race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1421, 38.6, 44.6 } }
-Q[94504] = { name = "Barkskin Beginnings", level = 57, minLevel = 54, map = 2482, x = 21.8, y = 79.0, giver = "Elder Mistpaw", turnin = { 2482, 21.8, 79.0 } }
-Q[94505] = { name = "Call of Water", level = 23, minLevel = 20, map = 1421, x = 38.6, y = 44.6, giver = "Minor Manifestation of Water", faction = "Alliance", pre = { 94503 }, race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1432, 41.8, 19.1 } }
+Q[94495] = { name = "Call of Water", level = 22, minLevel = 20, map = 1432, x = 41.8, y = 19.1, giver = "Norric Lochthane", faction = "Alliance", pre = { 94494 }, class = { SHAMAN = true }, turnin = { 1437, 65.8, 76.5 } }
+Q[94497] = { name = "Call of Water", level = 22, minLevel = 20, map = 1437, x = 65.8, y = 76.5, giver = "Hervdana Saegrund", faction = "Alliance", pre = { 94495 }, class = { SHAMAN = true }, turnin = { 1437, 65.8, 76.5 } }
+Q[94499] = { name = "Call of Water", level = 22, minLevel = 20, map = 1437, x = 65.8, y = 76.5, giver = "Hervdana Saegrund", faction = "Alliance", pre = { 94497 }, class = { SHAMAN = true }, turnin = { 1437, 65.8, 76.5 } }
+Q[94500] = { name = "Call of Water", level = 23, minLevel = 20, map = 1437, x = 65.8, y = 76.5, giver = "Hervdana Saegrund", faction = "Alliance", pre = { 94499 }, class = { SHAMAN = true }, turnin = { 1437, 65.8, 76.5 } }
+Q[94501] = { name = "Call of Water", level = 23, minLevel = 20, map = 1437, x = 65.8, y = 76.5, giver = "Hervdana Saegrund", faction = "Alliance", pre = { 94500 }, class = { SHAMAN = true }, turnin = { 1432, 41.8, 19.1 } }
+Q[94502] = { name = "Call of Water", level = 23, minLevel = 20, map = 1432, x = 41.8, y = 19.1, giver = "Norric Lochthane", faction = "Alliance", pre = { 94501 }, class = { SHAMAN = true }, turnin = { 1436, 45.6, 59.9 } }
+Q[94503] = { name = "Call of Water", level = 23, minLevel = 20, map = 1436, x = 45.6, y = 59.9, giver = "Forgotten Shrine", start = "object", faction = "Alliance", pre = { 94502 }, class = { SHAMAN = true }, turnin = { 1421, 38.6, 44.6 } }
+Q[94504] = { name = "Barkskin Beginnings", level = 57, minLevel = 54, map = 2482, x = 21.8, y = 79.0, giver = "Elder Mistpaw", pre = { 92111 }, turnin = { 2482, 21.8, 79.0 } }
+Q[94505] = { name = "Call of Water", level = 23, minLevel = 20, map = 1421, x = 38.6, y = 44.6, giver = "Minor Manifestation of Water", faction = "Alliance", pre = { 94503 }, class = { SHAMAN = true }, turnin = { 1432, 41.8, 19.1 } }
 Q[94532] = { name = "Gnoll Infestation", level = 38, minLevel = 36, map = 2548, x = 60.5, y = 47.9, giver = "Neza Bloodsnout", faction = "Horde", pre = { 96109 }, turnin = { 2548, 60.5, 47.9 } }
 Q[94533] = { name = "Snargl's Snout", level = 40, minLevel = 36, map = 2548, x = 60.5, y = 47.9, giver = "Neza Bloodsnout", faction = "Horde", pre = { 96109 }, group = true, turnin = { 2548, 60.5, 47.9 } }
 Q[94535] = { name = "Bristle Hills Bandits", level = 38, minLevel = 36, map = 2548, x = 59.9, y = 46.0, giver = "Kreza Darkthorn", faction = "Horde", pre = { 96109 }, turnin = { 2548, 59.9, 46.0 } }
@@ -3393,7 +3395,7 @@ Q[94613] = { name = "My Kingdom for a Horse", level = 38, minLevel = 36, map = 2
 Q[94614] = { name = "Freshwater Fiends", level = 38, minLevel = 36, map = 2548, x = 54.9, y = 73, giver = "Benjy Wheeler", faction = "Alliance", turnin = { 2548, 54.9, 73 } }
 Q[94615] = { name = "Foal Play", level = 38, minLevel = 36, map = 2548, x = 54.9, y = 73, giver = "Benjy Wheeler", faction = "Alliance", pre = { 94613 }, turnin = { 2548, 54.9, 73 } }
 Q[94617] = { name = "Coyote Huntin'", level = 38, minLevel = 36, map = 2548, x = 54.9, y = 73, giver = "Benjy Wheeler", faction = "Alliance", pre = { 94615 }, turnin = { 2548, 54.9, 73 } }
-Q[94618] = { name = "Wheeler's Fleeing Steeds", level = 38, minLevel = 36, map = 2548, x = 54.9, y = 73, giver = "Benjy Wheeler", faction = "Alliance", pre = { 94615 }, turnin = { 2548, 54.9, 73 } }
+Q[94618] = { name = "Wheeler's Fleeing Steeds", level = 38, minLevel = 36, map = 2548, x = 54.9, y = 73, giver = "Benjy Wheeler", faction = "Alliance", pre = { 94615 }, turnin = { 2548, 53.7, 66.3 } }
 Q[94638] = { name = "Strength and Mercy", level = 10, minLevel = 10, map = 2521, x = 69.8, y = 61.7, giver = "Urs'endris", pre = { 94006 }, race = { SKYBORNE_A = true, SKYBORNE_H = true }, class = { DRUID = true }, turnin = { 2521, 69.8, 61.7 } }
 Q[94668] = { name = "Bloodmaster's Ring", level = 41, minLevel = 36, map = 2548, x = 64.5, y = 14.7, giver = "Clugfist", faction = "Horde", pre = { 95424, 95425, 95420 }, turnin = { 2548, 65.6, 21.3 } }
 Q[94669] = { name = "Pay to Play", level = 41, minLevel = 36, map = 2548, x = 65.6, y = 21.3, giver = "Jezap Jinglesprocket", faction = "Horde", pre = { 94668, 94668 }, turnin = { 2548, 65.6, 21.3 } }
@@ -3420,7 +3422,7 @@ Q[94778] = { name = "Divine Grace", level = 10, minLevel = 10, map = 1455, x = 2
 Q[94782] = { name = "The Western Post", level = 57, minLevel = 54, map = 2482, x = 48.3, y = 85.7, giver = "Curious Crow", faction = "Horde", pre = { 95316 }, turnin = { 2482, 13.8, 54.8 } }
 Q[94789] = { name = "Call of Air", level = 30, minLevel = 30, map = 1455, x = 47.1, y = 13.8, giver = "Eldrun Stormbreaker", faction = "Alliance", class = { SHAMAN = true }, turnin = { 1417, 59.8, 27.6 } }
 Q[94792] = { name = "Taming the Beast", level = 10, minLevel = 10, map = 1429, x = 41.1, y = 66.2, giver = "Josephine Carson", faction = "Alliance", class = { HUNTER = true }, turnin = { 1429, 41.1, 66.2 } }
-Q[94793] = { name = "Training the Beast", level = 10, minLevel = 10, map = 1429, x = 41.1, y = 66.2, giver = "Josephine Carson", faction = "Alliance", pre = { 94864 }, race = { DWARF = true, NIGHTELF = true }, class = { HUNTER = true }, turnin = { 1429, 41.8, 66.4 } }
+Q[94793] = { name = "Training the Beast", level = 10, minLevel = 10, map = 1429, x = 41.1, y = 66.2, giver = "Josephine Carson", faction = "Alliance", pre = { 94864 }, class = { HUNTER = true }, turnin = { 1429, 41.8, 66.4 } }
 Q[94817] = { name = "Confounding Flash", level = 10, minLevel = 10, map = 1426, x = 55.0, y = 22.4, giver = "High Priestess Mims", faction = "Alliance", race = { GNOME = true }, class = { PRIEST = true }, turnin = { 1426, 55.0, 22.4 } }
 Q[94818] = { name = "Contingency Plan", level = 20, minLevel = 20, map = 1426, x = 55.0, y = 22.4, giver = "High Priestess Mims", faction = "Alliance", race = { GNOME = true }, class = { PRIEST = true }, turnin = { 1426, 55.0, 22.4 } }
 Q[94819] = { name = "Contingency Plan", level = 20, minLevel = 20, map = 1453, x = 49.5, y = 44.6, giver = "High Priestess Laurena", faction = "Alliance", race = { GNOME = true }, class = { PRIEST = true }, turnin = { 1426, 55.0, 22.4 } }
@@ -3438,7 +3440,7 @@ Q[94857] = { name = "If a Tree Falls, and No One Hears...", level = 39, minLevel
 Q[94858] = { name = "All That's Left", level = 40, minLevel = 36, map = 2548, x = 52.8, y = 42.4, giver = "Farmer Elbrim", faction = "Alliance", pre = { 94829 }, turnin = { 2548, 52.8, 42.4 } }
 Q[94861] = { name = "Helping Hands", level = 39, minLevel = 36, map = 2548, x = 41.4, y = 64.5, giver = "Hurley", faction = "Alliance", pre = { 94857 }, turnin = { 2548, 41.2, 62.9 } }
 Q[94863] = { name = "Taming the Beast", level = 10, minLevel = 10, map = 1429, x = 41.1, y = 66.2, giver = "Josephine Carson", faction = "Alliance", pre = { 94792 }, class = { HUNTER = true }, turnin = { 1429, 41.1, 66.2 } }
-Q[94864] = { name = "Taming the Beast", level = 10, minLevel = 10, map = 1429, x = 41.1, y = 66.2, giver = "Josephine Carson", faction = "Alliance", pre = { 94863 }, race = { DWARF = true, NIGHTELF = true }, class = { HUNTER = true }, turnin = { 1429, 41.1, 66.2 } }
+Q[94864] = { name = "Taming the Beast", level = 10, minLevel = 10, map = 1429, x = 41.1, y = 66.2, giver = "Josephine Carson", faction = "Alliance", pre = { 94863 }, class = { HUNTER = true }, turnin = { 1429, 41.1, 66.2 } }
 Q[94877] = { name = "Saving Sunnyglade", level = 40, minLevel = 36, map = 2548, x = 66.7, y = 81.0, giver = "Demar Brant", faction = "Alliance", turnin = { 2548, 66.7, 81.0 } }
 Q[94879] = { name = "Scraps of Knowledge", level = 40, minLevel = 36, map = 2548, x = 66.8, y = 81.1, giver = "Ashe Amberhall", faction = "Alliance", turnin = { 2548, 66.8, 81.1 } }
 Q[94881] = { name = "Curious Trinkets", level = 38, minLevel = 36, map = 2548, x = 66.8, y = 81.1, giver = "Ashe Amberhall", faction = "Alliance", turnin = { 2548, 66.8, 81.1 } }
@@ -3464,7 +3466,7 @@ Q[94914] = { name = "Moonglade", level = 10, minLevel = 10, map = 1453, x = 35.8
 Q[94923] = { name = "Hats Off", level = 38, minLevel = 36, map = 2548, x = 43.3, y = 82.7, giver = "Robbie Holmsby", faction = "Alliance", turnin = { 2548, 43.3, 82.7 } }
 Q[94924] = { name = "Hunting the Hunters", level = 39, minLevel = 36, map = 2548, x = 59.5, y = 64.0, giver = "Watcher Cornelius", faction = "Alliance", turnin = { 2548, 59.5, 64.0 } }
 Q[94925] = { name = "A Fur Trade", level = 39, minLevel = 36, map = 2548, x = 59.5, y = 64.0, giver = "Watcher Cornelius", faction = "Alliance", turnin = { 2548, 59.5, 64.0 } }
-Q[94926] = { name = "Drop the Hammer", level = 45, minLevel = 38, map = 2548, x = 68.9, y = 32.9, giver = "Drop: Komuk's Warmaul", start = "drop", item = "Komuk's Warmaul", from = { "Komuk (elite)" }, faction = "Alliance", group = true, turnin = { 2548, 66.7, 81.0 } }
+Q[94926] = { name = "Drop the Hammer", level = 45, minLevel = 38, map = 2548, x = 68.5, y = 32.8, giver = "Drop: Komuk's Warmaul", start = "drop", item = "Komuk's Warmaul", from = { "Komuk (elite)" }, faction = "Alliance", group = true, turnin = { 2548, 66.7, 81.0 } }
 Q[94927] = { name = "Dunston Checks Out", level = 44, minLevel = 38, map = 2548, x = 68.5, y = 12.8, giver = "Dunston Willis", faction = "Alliance", pre = { 96126 }, turnin = { 2548, 59.5, 64.0 } }
 Q[94928] = { name = "A Few Furs for Friz", level = 39, minLevel = 36, map = 2548, x = 59.5, y = 64.0, giver = "Watcher Cornelius", faction = "Alliance", pre = { 94925 }, turnin = { 2548, 77.1, 52.9 } }
 Q[94929] = { name = "Deliver the Second Shipment", level = 38, minLevel = 36, map = 1435, x = 26.7, y = 59.8, giver = "Watcher Biggs", faction = "Alliance", pre = { 1398 }, turnin = { 2548, 66.7, 81.0 } }
@@ -3490,7 +3492,7 @@ Q[94981] = { name = "Key Ingredients", level = 41, minLevel = 38, map = 2548, x 
 Q[94982] = { name = "Eye of Mugg", level = 45, minLevel = 40, map = 2548, x = 66.7, y = 81.0, giver = "Demar Brant", faction = "Alliance", pre = { 94890 }, dungeon = "Krol'dok Stronghold", turnin = { 2548, 66.7, 81.0 } }
 Q[94983] = { name = "Twilight Mementos", level = 42, minLevel = 38, map = 2548, x = 30.7, y = 49.1, giver = "Sergeant Riftan", faction = "Alliance", pre = { 94890 }, dungeon = "Krol'dok Stronghold", turnin = { 2548, 30.7, 49.1 } }
 Q[94984] = { name = "Tome of Twilight", level = 44, minLevel = 39, map = 2548, x = 66.8, y = 81.1, giver = "Ashe Amberhall", faction = "Alliance", pre = { 94907 }, dungeon = "Krol'dok Stronghold", turnin = { 2548, 66.8, 81.1 } }
-Q[94992] = { name = "Rescue Roundup", level = 38, minLevel = 36, map = 2548, x = 54.9, y = 73, giver = "Lost Horse", faction = "Alliance", pre = { 94618 }, turnin = { 2548, 54.9, 73 } }
+Q[94992] = { name = "Rescue Roundup", level = 38, minLevel = 36, map = 2548, x = 53.7, y = 66.3, giver = "Lost Horse", faction = "Alliance", pre = { 94618 }, turnin = { 2548, 54.9, 73 } }
 Q[94997] = { name = "Lingering Essence", level = 42, minLevel = 38, map = 2548, x = 30.7, y = 49.1, giver = "Sergeant Riftan", faction = "Alliance", pre = { 94983 }, dungeon = "Krol'dok Stronghold", turnin = { 2548, 66.8, 81.1 } }
 Q[94998] = { name = "Curios of Curiosity", level = 42, minLevel = 38, map = 2548, x = 66.8, y = 81.1, giver = "Ashe Amberhall", faction = "Alliance", pre = { 94997 }, dungeon = "Krol'dok Stronghold", turnin = { 2548, 66.2, 83.4 } }
 Q[94999] = { name = "Eyes for the Watchman", level = 36, minLevel = 36, map = 2548, x = 43.4, y = 82.4, giver = "Eleanor Holmsby", faction = "Alliance", turnin = { 2548, 36.4, 75.8 } }
@@ -3498,7 +3500,7 @@ Q[95006] = { name = "Stolen Power", level = 58, minLevel = 54, map = 1450, x = 4
 Q[95026] = { name = "Blight No More", level = 58, minLevel = 54, map = 2482, x = 13.8, y = 54.8, giver = "Zet'gan", faction = "Horde", turnin = { 2482, 13.8, 54.8 } }
 Q[95027] = { name = "Feathers in Flight", level = 57, minLevel = 54, map = 2482, x = 15.6, y = 50.0, giver = "Hnaz Blunderflame", faction = "Alliance", turnin = { 2482, 15.6, 50.0 } }
 Q[95033] = { name = "On the Other Side", level = 41, minLevel = 40, map = 2548, x = 58.1, y = 45.3, giver = "Tan'jani", faction = "Horde", turnin = { 1444, 74.4, 43.4 } }
-Q[95034] = { name = "The Debt", level = 24, minLevel = 18, map = 1421, x = 43.4, y = 41.0, giver = "Lumina Windsinger", faction = "Horde", pre = { 96204 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1421, 43.4, 41.0 } }
+Q[95034] = { name = "The Debt", level = 24, minLevel = 18, map = 1421, x = 43.4, y = 41.0, giver = "Lumina Windsinger", faction = "Horde", pre = { 96204 }, class = { PALADIN = true }, turnin = { 1421, 43.4, 41.0 } }
 Q[95036] = { name = "A Moon-Kissed Blade", level = 25, minLevel = 20, map = 1421, x = 43.4, y = 41.0, giver = "Lumina Windsinger", faction = "Horde", pre = { 95034 }, race = { SCOURGE = true }, class = { PALADIN = true }, group = true, turnin = { 1421, 43.4, 41.1 } }
 Q[95041] = { name = "Data Hoarders", level = 10, minLevel = 7, map = 1455, x = 67.7, y = 44.2, giver = "Jemma Quikswitch", faction = "Alliance", turnin = { 1455, 67.7, 44.2 } }
 Q[95059] = { name = "Frazzlespark's Crate", level = 36, minLevel = 36, map = 2548, x = 77.1, y = 52.9, giver = "Friz Frazzlespark", faction = "Alliance", turnin = { 2548, 66.7, 81.0 } }
@@ -3509,7 +3511,7 @@ Q[95065] = { name = "Fishin' Time", level = 12, minLevel = 7, map = 1453, x = 26
 Q[95066] = { name = "The Rog'mar Situation", level = 39, minLevel = 36, map = 2548, x = 59.5, y = 64.0, giver = "Watcher Cornelius", faction = "Alliance", pre = { 95064, 95426 }, turnin = { 2548, 66.7, 81.0 } }
 Q[95107] = { name = "Deeproar Down", level = 58, minLevel = 54, map = 2482, x = 21.8, y = 79.0, giver = "Elder Mistpaw", turnin = { 2482, 21.8, 79.4 } }
 Q[95108] = { name = "Mystic Mix", level = 58, minLevel = 54, map = 2482, x = 21.8, y = 79.4, giver = "Elder Pinespeaker", turnin = { 2482, 21.8, 79.0 } }
-Q[95111] = { name = "An Underrated Talent", level = 25, minLevel = 20, map = 1421, x = 43.4, y = 41.1, giver = "Trevan Rol", faction = "Horde", pre = { 95036 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1424, 60.4, 26.2 } }
+Q[95111] = { name = "An Underrated Talent", level = 25, minLevel = 20, map = 1421, x = 43.4, y = 41.1, giver = "Trevan Rol", faction = "Horde", pre = { 95036 }, class = { PALADIN = true }, turnin = { 1424, 60.4, 26.2 } }
 Q[95118] = { name = "Saltwater Savages", level = 41, minLevel = 36, map = 2548, x = 79.5, y = 52.7, giver = "Wharfmaster Whizzbuzz", turnin = { 2548, 79.5, 52.7 } }
 Q[95119] = { name = "Unfriendly Competition", level = 43, minLevel = 38, map = 2548, x = 79.5, y = 52.7, giver = "Wharfmaster Whizzbuzz", turnin = { 2548, 79.5, 52.7 } }
 Q[95120] = { name = "WANTED: Old Rot-Chum", level = 42, minLevel = 36, map = 2548, x = 78.5, y = 53.9, giver = "WANTED!", start = "object", group = true, turnin = { 2548, 79.5, 52.7 } }
@@ -3517,9 +3519,9 @@ Q[95121] = { name = "A Taste of the Sea", level = 40, minLevel = 36, map = 2548,
 Q[95122] = { name = "Unchecked Expansion", level = 44, minLevel = 38, map = 2548, x = 79.5, y = 52.7, giver = "Wharfmaster Whizzbuzz", pre = { 95119 }, turnin = { 2548, 79.5, 52.7 } }
 Q[95123] = { name = "A Blast Ye Scurvy Dogs!", level = 44, minLevel = 38, map = 2548, x = 79.5, y = 52.7, giver = "Wharfmaster Whizzbuzz", pre = { 95119 }, turnin = { 2548, 79.5, 52.7 } }
 Q[95124] = { name = "Admiral Lamora", level = 45, minLevel = 38, map = 2548, x = 79.5, y = 52.7, giver = "Wharfmaster Whizzbuzz", pre = { 95123 }, turnin = { 2548, 79.5, 52.7 } }
-Q[95125] = { name = "Ott's Masterwork", level = 25, minLevel = 20, map = 1424, x = 60.4, y = 26.2, giver = "Ott", faction = "Horde", pre = { 95111 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1424, 60.4, 26.2 } }
-Q[95126] = { name = "The Moonsilver Blade", level = 25, minLevel = 20, map = 1424, x = 60.4, y = 26.2, giver = "Ott", faction = "Horde", pre = { 95125 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1424, 60.4, 26.3 } }
-Q[95140] = { name = "Old Fire-Eye", level = 26, minLevel = 20, map = 1421, x = 43.4, y = 41.0, giver = "Lumina Windsinger", faction = "Horde", pre = { 95126 }, race = { SCOURGE = true }, class = { PALADIN = true }, group = true, turnin = { 1421, 43.4, 41.0 } }
+Q[95125] = { name = "Ott's Masterwork", level = 25, minLevel = 20, map = 1424, x = 60.4, y = 26.2, giver = "Ott", faction = "Horde", pre = { 95111 }, class = { PALADIN = true }, turnin = { 1424, 60.4, 26.2 } }
+Q[95126] = { name = "The Moonsilver Blade", level = 25, minLevel = 20, map = 1424, x = 60.4, y = 26.2, giver = "Ott", faction = "Horde", pre = { 95125 }, class = { PALADIN = true }, turnin = { 1421, 43.4, 41.1 } }
+Q[95140] = { name = "Old Fire-Eye", level = 26, minLevel = 20, map = 1421, x = 43.4, y = 41.0, giver = "Lumina Windsinger", faction = "Horde", pre = { 95126 }, class = { PALADIN = true }, group = true, turnin = { 1421, 43.4, 41.0 } }
 Q[95141] = { name = "Report to Rog'mar", level = 38, minLevel = 36, map = 1434, x = 32.2, y = 28.9, giver = "Commander Aggro'gosh", faction = "Horde", turnin = { 2548, 59.4, 45.6 } }
 Q[95143] = { name = "Finding Tan'jani", level = 38, minLevel = 36, map = 1417, x = 74.7, y = 36.3, giver = "Tor'gan", faction = "Horde", turnin = { 2548, 58.1, 45.3 } }
 Q[95144] = { name = "Overseas Delivery", level = 38, minLevel = 36, map = 1446, x = 52.5, y = 27.9, giver = "Innkeeper Fizzgrimble", turnin = { 2548, 77.1, 52.9 } }
@@ -3552,7 +3554,7 @@ Q[95262] = { name = "The Secret Prison", level = 53, minLevel = 48, map = 1445, 
 Q[95263] = { name = "Somber News", level = 53, minLevel = 48, map = 1445, x = 75.27, y = 14.09, giver = "Perfumed Note", start = "inside", faction = "Alliance", pre = { 95262 }, dungeon = "Alcaz Prison", turnin = { 1445, 63.5, 42.3 } }
 Q[95264] = { name = "Shaw Needs To Know", level = 53, minLevel = 48, map = 1445, x = 63.5, y = 42.3, giver = "Sully McCleary", faction = "Alliance", pre = { 95263 }, turnin = { 1453, 78.3, 70.7 } }
 Q[95267] = { name = "The Monster Surfaces", level = 42, minLevel = 38, map = 2548, x = 80.0, y = 52.5, giver = "Argo Brinewhistle", pre = { 95261 }, turnin = { 2548, 80.0, 52.5 } }
-Q[95273] = { name = "Water of Hyjal", level = 59, minLevel = 54, map = 2482, x = 20.2, y = 78.0, giver = "Fennar Mossmane", turnin = { 2482, 20.2, 78.0 } }
+Q[95273] = { name = "Water of Hyjal", level = 59, minLevel = 54, map = 2482, x = 20.2, y = 78.0, giver = "Fennar Mossmane", pre = { 93830 }, group = true, turnin = { 2482, 20.2, 78.0 } }
 Q[95278] = { name = "It Is Time, Brother...", level = 45, minLevel = 38, map = 2548, x = 33.5, y = 37.9, giver = "Da'grosh", faction = "Horde", pre = { 94768 }, turnin = { 2548, 59.4, 45.6 } }
 Q[95283] = { name = "The Missing Kor'kron", level = 53, minLevel = 48, map = 1454, x = 34.3, y = 39.4, giver = "Eitrigg", faction = "Horde", turnin = { 1445, 35.2, 30.7 } }
 Q[95284] = { name = "The Elite of the Elite", level = 53, minLevel = 48, map = 1445, x = 35.2, y = 30.7, giver = "Nazeer Bloodpike", faction = "Horde", turnin = { 1445, 70.3, 18.9 } }
@@ -3576,17 +3578,17 @@ Q[95322] = { name = "Get the Goods", level = 40, minLevel = 36, map = 1434, x = 
 Q[95325] = { name = "We've Been Robbed!", level = 40, minLevel = 36, map = 1434, x = 27.4, y = 74.1, giver = "Caravaneer Ruzzgot", pre = { 95322 }, turnin = { 1434, 42.8, 18.5 } }
 Q[95326] = { name = "The Big Payback", level = 39, minLevel = 36, map = 1434, x = 42.8, y = 18.5, giver = "Venture Co. Ledger", start = "object", pre = { 95325 }, turnin = { 1434, 27.4, 74.1 } }
 Q[95327] = { name = "All's Well That Ends Well", level = 40, minLevel = 36, map = 1434, x = 27.4, y = 74.1, giver = "Caravaneer Ruzzgot", pre = { 95326 }, turnin = { 2548, 77.1, 52.9 } }
-Q[95328] = { name = "Whispering Horror Residue", level = 13, minLevel = 7, map = 1420, x = 8.7, y = 60.1, giver = "Drop: Whispering Horror Residue", start = "drop", item = "Whispering Horror Residue", from = { "Whispering Horror (elite)" }, faction = "Horde", group = true, turnin = { 1458, 49.1, 14.6 } }
+Q[95328] = { name = "Whispering Horror Residue", level = 13, minLevel = 7, map = 1420, x = 8.7, y = 60.1, giver = "Drop: Whispering Horror Residue", start = "drop", item = "Whispering Horror Residue", from = { "Whispering Horror (elite)" }, faction = "Horde", group = true, turnin = { 1458, 49.4, 15.9 } }
 Q[95329] = { name = "Out in the Field", level = 38, minLevel = 36, map = 2548, x = 66.7, y = 81.0, giver = "Demar Brant", faction = "Alliance", pre = { 94877 }, turnin = { 2548, 59.5, 64.0 } }
 Q[95330] = { name = "Love Thy Neighbor", level = 37, minLevel = 36, map = 2548, x = 64.6, y = 82.9, giver = "Cassandra Wheeler", faction = "Alliance", turnin = { 2548, 41.2, 62.9 } }
-Q[95349] = { name = "The Earthen Ring", level = 13, minLevel = 7, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 93090 }, turnin = { 1412, 33.4, 22.6 } }
-Q[95350] = { name = "Welcome to Azeroth", level = 13, minLevel = 7, map = 1412, x = 33.4, y = 22.6, giver = "Alaana Stormwalker", faction = "Horde", race = { SKYBORNE_H = true }, turnin = { 1454, 31.7, 37.8 } }
+Q[95349] = { name = "The Earthen Ring", level = 13, minLevel = 7, map = 2521, x = 59.1, y = 79.8, giver = "Ayessa Dawnsinger", faction = "Horde", pre = { 93090 }, turnin = { 1412, 33.4, 22.5 } }
+Q[95350] = { name = "Welcome to Azeroth", level = 13, minLevel = 7, map = 1412, x = 33.4, y = 22.5, giver = "Alaana Stormwalker", faction = "Horde", race = { SKYBORNE_H = true }, turnin = { 1454, 31.7, 37.8 } }
 Q[95378] = { name = "The Hydra's Head", level = 58, minLevel = 54, map = 2482, x = 48.6, y = 73.5, giver = "Felflick", pre = { 95319 }, turnin = { 2482, 48.6, 73.5 } }
 Q[95379] = { name = "A Revenge So Sweet", level = 58, minLevel = 54, map = 2482, x = 48.6, y = 73.5, giver = "Felflick", pre = { 95319 }, turnin = { 2482, 48.6, 73.5 } }
 Q[95380] = { name = "A Prolific Source", level = 57, minLevel = 54, map = 2482, x = 48.3, y = 85.7, giver = "Curious Crow", pre = { 95317 }, turnin = { 2482, 48.3, 85.7 } }
 Q[95383] = { name = "Shipping and Handling", level = 40, minLevel = 36, map = 1446, x = 67.6, y = 23.1, giver = "Wharfmaster Steamfizzle", pre = { 95296 }, turnin = { 1446, 67.3, 24.0 } }
-Q[95384] = { name = "Partial Mystical Notes", level = 40, minLevel = 32, map = 1434, x = 45, y = 38.1, giver = "Drop: Partial Mystical Notes", start = "drop", item = "Partial Mystical Notes", from = { "Skullsplitter Mystic" }, turnin = { 1434, 28.3, 76.3 } }
-Q[95385] = { name = "Torn Mystical Scroll", level = 43, minLevel = 35, map = 1434, x = 45, y = 38.1, giver = "Drop: Torn Mystical Scroll", start = "drop", item = "Torn Mystical Scroll", from = { "Skullsplitter Mystic", "Bloodsail Warlock" }, turnin = { 1434, 28.3, 76.3 } }
+Q[95384] = { name = "Partial Mystical Notes", level = 40, minLevel = 32, map = 1434, x = 45, y = 38.1, giver = "Drop: Partial Mystical Notes", start = "drop", item = "Partial Mystical Notes", from = { "Skullsplitter Mystic" }, turnin = { 1434, 28.4, 76.2 } }
+Q[95385] = { name = "Torn Mystical Scroll", level = 43, minLevel = 35, map = 1434, x = 45, y = 38.1, giver = "Drop: Torn Mystical Scroll", start = "drop", item = "Torn Mystical Scroll", from = { "Skullsplitter Mystic", "Bloodsail Warlock" }, turnin = { 1434, 28.4, 76.2 } }
 Q[95417] = { name = "The Purple Ones", level = 40, minLevel = 36, map = 2548, x = 50.0, y = 47.0, giver = "Clubtoe", faction = "Horde", pre = { 94727, 94727 }, turnin = { 2548, 47.2, 49.2 } }
 Q[95418] = { name = "Spread the Word", level = 40, minLevel = 36, map = 2548, x = 50.0, y = 47.0, giver = "Clubtoe", faction = "Horde", pre = { 95427, 95427 }, turnin = { 2548, 59.5, 44.0 } }
 Q[95420] = { name = "Land of Giants", level = 40, minLevel = 36, map = 2548, x = 59.5, y = 44.0, giver = "Tran'gul", faction = "Horde", pre = { 95418, 95418 }, turnin = { 2548, 64.5, 14.7 } }
@@ -3600,7 +3602,7 @@ Q[95432] = { name = "Rise Up!", level = 43, minLevel = 36, map = 2548, x = 27.3,
 Q[95433] = { name = "Death to the Executioner", level = 46, minLevel = 36, map = 2548, x = 27.3, y = 37.0, giver = "Crag'rog", faction = "Horde", pre = { 95432 }, group = true, turnin = { 2548, 64.5, 14.7 } }
 Q[95454] = { name = "The Honor of the Kor'kron", level = 53, minLevel = 48, map = 1445, x = 75.27, y = 14.09, giver = "Commander Folkar", start = "inside", faction = "Horde", pre = { 95309 }, dungeon = "Alcaz Prison", turnin = { 1445, 75.27, 14.09 } }
 Q[95472] = { name = "Consolation Prize", level = 40, minLevel = 36, map = 1446, x = 67.3, y = 24.0, giver = "Tazzik", pre = { 95321 }, turnin = { 2548, 77.1, 52.9 } }
-Q[95483] = { name = "Thrall Needs to Know", level = 53, minLevel = 48, map = 1445, x = 75.27, y = 14.09, giver = "Commander Folkar", start = "inside", faction = "Horde", pre = { 96369 }, dungeon = "Alcaz Prison", turnin = { 1454, 31.7, 37.8 } }
+Q[95483] = { name = "Thrall Needs to Know", level = 53, minLevel = 48, map = 1445, x = 70.4, y = 19.1, giver = "Dead Orc", faction = "Horde", pre = { 96369 }, dungeon = "Alcaz Prison", turnin = { 1454, 31.7, 37.8 } }
 Q[95494] = { name = "Bruised Pride and Lion Hides", level = 18, minLevel = 14, map = 1413, x = 43.8, y = 12.2, giver = "Vrang Wildgore", faction = "Horde", turnin = { 1413, 43.8, 12.2 } }
 Q[95495] = { name = "The Hermit Tanner", level = 18, minLevel = 14, map = 1413, x = 43.8, y = 12.2, giver = "Vrang Wildgore", faction = "Horde", pre = { 95494, 95507 }, turnin = { 1413, 42.0, 11.4 } }
 Q[95507] = { name = "Vrang's Game", level = 18, minLevel = 14, map = 1413, x = 43.8, y = 12.2, giver = "Vrang Wildgore", faction = "Horde", turnin = { 1413, 43.8, 12.2 } }
@@ -3609,12 +3611,12 @@ Q[95511] = { name = "Your First Feline Friend", level = 40, minLevel = 40, map =
 Q[95534] = { name = "Strahnbrad Mystery", level = 36, minLevel = 25, map = 1416, x = 61.3, y = 44.0, giver = "Drop: Singed Note", start = "drop", item = "Singed Note", from = { "Argus Shadow Mage", "Syndicate Wizard" }, turnin = { 1424, 63.7, 21.2 } }
 Q[95561] = { name = "Apple of My Eye", level = 38, minLevel = 36, map = 2548, x = 63.8, y = 82.2, giver = "Tessa Dawnbright", faction = "Alliance", pre = { 94877 }, turnin = { 2548, 63.8, 82.2 } }
 Q[95562] = { name = "Cut Off the Heads", level = 41, minLevel = 36, map = 2548, x = 47.7, y = 47.3, giver = "Apprentice Claire", faction = "Alliance", pre = { 95642, 95643 }, group = true, turnin = { 2548, 47.7, 47.3 } }
-Q[95568] = { name = "Seeds for a New Season", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", turnin = { 2482, 73.3, 81.9 } }
-Q[95569] = { name = "Hope for Hatchlings", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", turnin = { 2482, 73.3, 81.9 } }
+Q[95568] = { name = "Seeds for a New Season", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", turnin = { 2482, 73.3, 81.9 } }
+Q[95569] = { name = "Hope for Hatchlings", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", turnin = { 2482, 73.3, 81.9 } }
 Q[95601] = { name = "The Purple Ones", level = 40, minLevel = 36, map = 2548, x = 47.2, y = 49.2, giver = "Twilight Brute", faction = "Horde", pre = { 95417, 95417 }, turnin = { 2548, 50.0, 47.0 } }
 Q[95602] = { name = "Sickening Lights", level = 40, minLevel = 36, map = 2548, x = 50.0, y = 47.0, giver = "Clubtoe", faction = "Horde", pre = { 94727, 94727 }, turnin = { 2548, 50.0, 47.0 } }
 Q[95603] = { name = "Bats in the Belfry", level = 38, minLevel = 36, map = 2548, x = 61.8, y = 83.1, giver = "Sister Rowland", faction = "Alliance", turnin = { 2548, 61.8, 83.1 } }
-Q[95611] = { name = "Rites of Respect", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 93759 }, turnin = { 2482, 73.3, 81.9 } }
+Q[95611] = { name = "Rites of Respect", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 93759 }, turnin = { 2482, 73.3, 81.9 } }
 Q[95613] = { name = "Keeping the Light On", level = 38, minLevel = 36, map = 2548, x = 61.8, y = 83.1, giver = "Sister Rowland", faction = "Alliance", pre = { 95603 }, turnin = { 2548, 61.8, 83.1 } }
 Q[95615] = { name = "In Memoriam", level = 38, minLevel = 36, map = 2548, x = 61.8, y = 83.1, giver = "Sister Rowland", faction = "Alliance", pre = { 95613 }, turnin = { 2548, 61.8, 83.1 } }
 Q[95621] = { name = "Trouble in the Valley", level = 18, minLevel = 14, map = 1413, x = 42.0, y = 11.4, giver = "Walton", faction = "Horde", pre = { 95495 }, turnin = { 1413, 42.0, 11.4 } }
@@ -3643,12 +3645,12 @@ Q[95788] = { name = "Magics of the Drowned City", level = 40, minLevel = 30, map
 Q[95789] = { name = "Shady Saltseers", level = 40, minLevel = 34, map = 1434, x = 26.9, y = 77.2, giver = "Krazek", dungeon = "The Drowned City", turnin = { 1434, 26.9, 77.2 } }
 Q[95791] = { name = "The Saltseer Captain", level = 40, minLevel = 34, map = 1434, x = 26.9, y = 77.2, giver = "Krazek", dungeon = "The Drowned City", turnin = { 1434, 26.9, 77.2 } }
 Q[95792] = { name = "Clear 'em Out", level = 42, minLevel = 36, map = 2548, x = 30.2, y = 69.1, giver = "Gelinda Coppergleam", turnin = { 2548, 30.2, 69.1 } }
-Q[95793] = { name = "Stemming the Demon Tide", level = 59, minLevel = 54, map = 2482, x = 43.7, y = 31.9, giver = "Witherbeard", faction = "Alliance", turnin = { 2482, 43.7, 31.9 } }
+Q[95793] = { name = "Stemming the Demon Tide", level = 59, minLevel = 54, map = 2482, x = 43.7, y = 31.9, giver = "Witherbeard", turnin = { 2482, 43.7, 31.9 } }
 Q[95795] = { name = "Fallen in the Fen", level = 31, minLevel = 24, map = 1437, x = 47.79, y = 56.16, giver = "Daewyn Songblade", start = "inside", faction = "Alliance", pre = { 95772 }, dungeon = "Excavation Site: Wetlands", turnin = { 1433, 25.8, 46.4 } }
 Q[95798] = { name = "The Web of Magic", level = 40, minLevel = 30, map = 1424, x = 50.6, y = 57.1, giver = "Loremaster Dibbs", faction = "Alliance", pre = { 95788 }, turnin = { 1416, 12.0, 70.5 } }
 Q[95799] = { name = "Findings for the Explorer's League", level = 40, minLevel = 30, map = 1424, x = 50.6, y = 57.1, giver = "Loremaster Dibbs", faction = "Alliance", pre = { 95787 }, turnin = { 1455, 77.5, 11.8 } }
-Q[95803] = { name = "A Token of Good Faith", level = 12, minLevel = 9, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 91317 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1458, 58.0, 91.8 } }
-Q[95805] = { name = "Grace of An'she and Mu'sha", level = 4, minLevel = 1, map = 1412, x = 42.5, y = 90.1, giver = "Seer Graytongue", faction = "Horde", pre = { 755 }, race = { SCOURGE = true, TAUREN = true }, turnin = { 1412, 56.6, 88.7 } }
+Q[95803] = { name = "A Token of Good Faith", level = 12, minLevel = 9, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 91317 }, class = { PALADIN = true }, turnin = { 1458, 58.0, 91.8 } }
+Q[95805] = { name = "Grace of An'she and Mu'sha", level = 4, minLevel = 1, map = 1412, x = 42.5, y = 90.1, giver = "Seer Graytongue", faction = "Horde", pre = { 755 }, turnin = { 1412, 56.6, 88.7 } }
 Q[95809] = { name = "Heartwoven", level = 31, minLevel = 24, map = 1437, x = 47.79, y = 56.16, giver = "Ardin Grassman", start = "inside", faction = "Alliance", pre = { 95647 }, dungeon = "Excavation Site: Wetlands", turnin = { 1437, 11.9, 58.8 } }
 Q[95810] = { name = "Lost Relic Carry", level = 31, minLevel = 24, map = 1437, x = 47.79, y = 56.16, giver = "Titan Relic, which Relic Guardian drops", start = "inside", faction = "Alliance", dungeon = "Excavation Site: Wetlands", turnin = { 1437, 38.8, 52.4 } }
 Q[95882] = { name = "WANTED: Scoutmaster Vargas", level = 43, minLevel = 38, map = 2548, x = 59.6, y = 47.0, giver = "Wanted", start = "object", faction = "Horde", turnin = { 2548, 60.5, 47.9 } }
@@ -3657,11 +3659,12 @@ Q[95884] = { name = "The Offering Stone", level = 23, minLevel = 20, map = 1421,
 Q[95885] = { name = "The Offering of Blood", level = 23, minLevel = 20, map = 1421, x = 58.1, y = 69.8, giver = "Offering Stone", start = "object", pre = { 95883 }, group = true, turnin = { 1421, 58.1, 69.8 } }
 Q[95912] = { name = "WANTED: Blademaster Kaijo", level = 42, minLevel = 38, map = 2548, x = 65.9, y = 81.1, giver = "Wanted", start = "object", faction = "Alliance", group = true, turnin = { 2548, 66.2, 79.6 } }
 Q[95913] = { name = "Fit for a Princess", level = 38, minLevel = 36, map = 2548, x = 63.8, y = 82.2, giver = "Tessa Dawnbright", faction = "Alliance", pre = { 95561 }, turnin = { 2548, 63.8, 82.2 } }
-Q[95924] = { name = "Panic at the Digsite", level = 60, minLevel = 55, map = 1455, x = 71.5, y = 15.7, giver = "Curator Thorius", path = 8256, faction = "Alliance", group = true, turnin = { 1455, 71.5, 15.7 } }
-Q[95925] = { name = "Mapping the Way Forward", level = 60, minLevel = 55, map = 1455, x = 71.5, y = 15.7, giver = "Curator Thorius", path = 8256, faction = "Alliance", turnin = { 1455, 71.5, 15.7 } }
-Q[95926] = { name = "The Dark Crystal", level = 60, minLevel = 55, map = 1458, x = 48.8, y = 69.3, giver = "Master Apothecary Faranell", faction = "Horde", turnin = { 1458, 48.8, 69.3 } }
-Q[95928] = { name = "Crystalline Elements", level = 60, minLevel = 55, map = 1412, x = 35.0, y = 22.1, giver = "Mayena Earthseeker", faction = "Horde", turnin = { 1412, 35.0, 22.1 } }
+Q[95924] = { name = "Panic at the Digsite", level = 60, minLevel = 55, map = 1455, x = 71.5, y = 15.7, giver = "Curator Thorius", path = 8256, faction = "Alliance", dungeon = "The Shaper's Terrace", turnin = { 1455, 71.5, 15.7 } }
+Q[95925] = { name = "Mapping the Way Forward", level = 60, minLevel = 55, map = 1455, x = 71.5, y = 15.7, giver = "Curator Thorius", path = 8256, faction = "Alliance", dungeon = "The Shaper's Terrace", turnin = { 1455, 71.5, 15.7 } }
+Q[95926] = { name = "The Dark Crystal", level = 60, minLevel = 55, map = 1458, x = 48.8, y = 69.3, giver = "Master Apothecary Faranell", faction = "Horde", dungeon = "The Shaper's Terrace", turnin = { 1458, 48.8, 69.3 } }
+Q[95928] = { name = "Crystalline Elements", level = 60, minLevel = 55, map = 1412, x = 35.0, y = 22.1, giver = "Mayena Earthseeker", faction = "Horde", dungeon = "The Shaper's Terrace", turnin = { 1412, 35.0, 22.1 } }
 Q[95934] = { name = "Proof of Profit", level = 42, minLevel = 36, map = 2548, x = 30.2, y = 69.1, giver = "Gelinda Coppergleam", turnin = { 2548, 30.2, 69.1 } }
+Q[95935] = { name = "Hail the Dragonslayer", level = 43, minLevel = 36, map = 2548, x = 31.5, y = 73.2, giver = "Drop: Head of Scaldaron", start = "drop", item = "Head of Scaldaron", from = { "Scaldaron (rare elite)" }, faction = "Alliance", group = true, turnin = { 2548, 39.6, 74.7 } }
 Q[95936] = { name = "Hail the Dragonslayer", level = 43, minLevel = 36, map = 2548, x = 31.5, y = 73.2, giver = "Drop: Head of Scaldaron", start = "drop", item = "Head of Scaldaron", from = { "Scaldaron (rare elite)" }, faction = "Horde", group = true, turnin = { 2548, 59.4, 45.6 } }
 Q[95943] = { name = "Foreman's Plight", level = 38, minLevel = 36, map = 2548, x = 63.4, y = 80.6, giver = "Bertrand Ironbrow", faction = "Alliance", turnin = { 2548, 63.4, 80.6 } }
 Q[95951] = { name = "Fetch 'n' Fletch", level = 38, minLevel = 36, map = 2548, x = 58.1, y = 45.3, giver = "Tan'jani", faction = "Horde", turnin = { 2548, 58.1, 45.3 } }
@@ -3689,16 +3692,13 @@ Q[96026] = { name = "Step Two: More Rock", level = 41, minLevel = 38, map = 2548
 Q[96060] = { name = "Tempered Expectations", level = 42, minLevel = 35, map = 2652, x = 42, y = 79.0, giver = "Vindael", pre = { 93546 }, turnin = { 2652, 42, 79.0 } }
 Q[96063] = { name = "Gaseous Gold", level = 38, minLevel = 36, map = 2548, x = 68.2, y = 48.6, giver = "Sleebo Fizzlespout", turnin = { 2548, 68.2, 48.6 } }
 Q[96067] = { name = "Rock 'em and Sock 'em", level = 40, minLevel = 36, map = 2548, x = 68.2, y = 48.6, giver = "Sleebo Fizzlespout", pre = { 96063 }, turnin = { 2548, 68.2, 48.6 } }
-Q[96075] = { name = "In Demand - Blackrock Legal Records", level = 60, minLevel = 60, map = 1434, x = 28.5, y = 75.9, giver = "Pix Xizzix", group = true, turnin = { 1434, 28.5, 75.9 } }
-Q[96076] = { name = "In Demand - Ancient Elven Curiosities", level = 60, minLevel = 60, map = 1434, x = 28.5, y = 75.9, giver = "Pix Xizzix", group = true, turnin = { 1434, 28.5, 75.9 } }
 Q[96077] = { name = "Belle's Ring", level = 58, minLevel = 54, map = 2482, x = 15.6, y = 52.1, giver = "Daythor Brellan", faction = "Alliance", pre = { 94832 }, turnin = { 1429, 43.4, 65.5 } }
 Q[96078] = { name = "A Tale Spun Around the Fire", level = 40, minLevel = 30, map = 1434, x = 32.3, y = 27.7, giver = "Kin'weelay", faction = "Horde", pre = { 95775 }, turnin = { 1411, 56.0, 74.7 } }
 Q[96081] = { name = "Wound Dressings", level = 40, minLevel = 36, map = 2548, x = 65.5, y = 79.0, giver = "Brother Lowley", faction = "Alliance", pre = { 94877 }, turnin = { 2548, 65.5, 79.0 } }
 Q[96082] = { name = "Doctor's Orderly", level = 40, minLevel = 36, map = 2548, x = 65.5, y = 79.0, giver = "Brother Lowley", faction = "Alliance", pre = { 96081 }, turnin = { 2548, 65.5, 79.0 } }
 Q[96083] = { name = "Clerical Quarantine", level = 40, minLevel = 36, map = 2548, x = 65.5, y = 79.0, giver = "Brother Lowley", faction = "Alliance", pre = { 96082 }, turnin = { 2548, 61.8, 83.1 } }
 Q[96084] = { name = "Something's in the Water", level = 40, minLevel = 36, map = 2548, x = 61.8, y = 83.1, giver = "Sister Rowland", faction = "Alliance", pre = { 96083 }, turnin = { 2548, 61.8, 83.1 } }
-Q[96085] = { name = "Upstream Contamination", level = 42, minLevel = 36, map = 2548, x = 61.8, y = 83.1, giver = "Sister Rowland", faction = "Alliance", pre = { 96084 }, turnin = { 2548, 61.8, 83.1 } }
-Q[96088] = { name = "In Demand - Titan Relics", level = 60, minLevel = 60, map = 1434, x = 28.5, y = 75.9, giver = "Pix Xizzix", group = true, turnin = { 1434, 28.5, 75.9 } }
+Q[96085] = { name = "Upstream Contamination", level = 42, minLevel = 36, map = 2548, x = 61.8, y = 83.1, giver = "Sister Rowland", faction = "Alliance", pre = { 96084 }, group = true, turnin = { 2548, 61.8, 83.1 } }
 Q[96103] = { name = "A Feast for Buzzards", level = 38, minLevel = 36, map = 2548, x = 61.6, y = 58.8, giver = "Picked Carcass", faction = "Horde", turnin = { 2548, 60.5, 47.9 } }
 Q[96104] = { name = "Song of the Strider", level = 39, minLevel = 36, map = 2548, x = 60.5, y = 47.9, giver = "Neza Bloodsnout", faction = "Horde", pre = { 96103 }, turnin = { 2548, 60.5, 47.9 } }
 Q[96105] = { name = "King of the Wild Plains", level = 41, minLevel = 36, map = 2548, x = 60.5, y = 47.9, giver = "Neza Bloodsnout", faction = "Horde", pre = { 96104 }, group = true, turnin = { 2548, 60.5, 47.9 } }
@@ -3708,19 +3708,18 @@ Q[96109] = { name = "A Hunter's Quiver", level = 40, minLevel = 36, map = 2548, 
 Q[96125] = { name = "In Need of Relief", level = 43, minLevel = 38, map = 2548, x = 59.5, y = 64.0, giver = "Watcher Cornelius", faction = "Alliance", pre = { 94924, 94925 }, turnin = { 2548, 68.5, 12.8 } }
 Q[96126] = { name = "An Ogre's Captive", level = 44, minLevel = 38, map = 2548, x = 68.5, y = 12.8, giver = "Dunston Willis", faction = "Alliance", pre = { 96125 }, turnin = { 2548, 68.5, 12.8 } }
 Q[96130] = { name = "Chakuyak", level = 5, minLevel = 4, map = 1412, x = 46.9, y = 59.6, giver = "Yaw Sharpmane", faction = "Horde", pre = { 757 }, turnin = { 1412, 46.9, 59.6 } }
-Q[96131] = { name = "An Oldstone But An Old Friend", level = 58, minLevel = 54, map = 2482, x = 48.3, y = 85.7, giver = "Curious Crow", pre = { 96321 } }
-Q[96135] = { name = "Heed My Call", level = 40, minLevel = 30, map = 1417, x = 59.8, y = 27.6, giver = "Veyric Thunderhame", faction = "Alliance", pre = { 79358 }, race = { DWARF = true }, class = { SHAMAN = true }, group = true, turnin = { 1417, 59.8, 27.6 } }
-Q[96136] = { name = "Call of Air", level = 35, minLevel = 30, map = 1412, x = 33.4, y = 22.6, giver = "Alaana Stormwalker", faction = "Horde", race = { SKYBORNE_H = true }, class = { SHAMAN = true }, turnin = { 1441, 53.5, 42.6 } }
+Q[96131] = { name = "An Oldstone But An Old Friend", level = 58, minLevel = 54, map = 2482, x = 48.3, y = 85.7, giver = "Curious Crow", pre = { 96321 }, turnin = { 2482, 73.3, 81.9 } }
+Q[96135] = { name = "Heed My Call", level = 40, minLevel = 30, map = 1417, x = 59.8, y = 27.6, giver = "Veyric Thunderhame", faction = "Alliance", pre = { 79358 }, class = { SHAMAN = true }, group = true, turnin = { 1417, 59.8, 27.6 } }
+Q[96136] = { name = "Call of Air", level = 35, minLevel = 30, map = 1412, x = 33.4, y = 22.5, giver = "Alaana Stormwalker", faction = "Horde", class = { SHAMAN = true }, turnin = { 1441, 53.5, 42.6 } }
 Q[96137] = { name = "Ira's Dagger", level = 25, minLevel = 18, map = 1431, x = 10.9, y = 38.4, giver = "Drop: Ira's Dagger", start = "drop", item = "Ira's Dagger", from = { "Lost Stalker" }, faction = "Alliance", turnin = { 1431, 72.6, 47.6 } }
-Q[96138] = { name = "Merrick's Bow", level = 30, minLevel = 18, map = 1431, x = 43.1, y = 67.7, giver = "Drop: Merrick's Bow", start = "drop", item = "Merrick's Bow", from = { "Lost Watcher" }, faction = "Alliance", turnin = { 1431, 72.6, 47.6 } }
+Q[96138] = { name = "Merrick's Bow", level = 30, minLevel = 18, map = 1431, x = 43.0, y = 67.7, giver = "Drop: Merrick's Bow", start = "drop", item = "Merrick's Bow", from = { "Lost Watcher" }, faction = "Alliance", turnin = { 1431, 72.6, 47.6 } }
 Q[96139] = { name = "The Valor Family", level = 23, minLevel = 18, map = 1431, x = 72.6, y = 47.6, giver = "Sirra Von'Indi", faction = "Alliance", turnin = { 1431, 72.6, 47.6 } }
 Q[96145] = { name = "Past Wing and Claw", level = 58, minLevel = 55, map = 2482, x = 42.1, y = 52.1, giver = "Lisbael Highfeather", turnin = { 2482, 54.5, 63.9 } }
-Q[96204] = { name = "The Windshaper's Wrath", level = 22, minLevel = 18, map = 1421, x = 65.5, y = 23.3, giver = "Lumina Windsinger", faction = "Horde", pre = { 91862 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1421, 43.4, 41.0 } }
+Q[96204] = { name = "The Windshaper's Wrath", level = 22, minLevel = 18, map = 1421, x = 65.5, y = 23.3, giver = "Lumina Windsinger", faction = "Horde", pre = { 91862 }, class = { PALADIN = true }, turnin = { 1421, 43.4, 41.0 } }
 Q[96209] = { name = "The Ancient, Orokai", level = 58, minLevel = 54, map = 1450, x = 56.2, y = 30.6, giver = "Dendrite Starblaze", pre = { 92612 }, turnin = { 1450, 41.5, 43.6 } }
 Q[96222] = { name = "Khan Hratha", level = 42, minLevel = 35, map = 1443, x = 43.5, y = 78.9, giver = "Umarak", group = true, turnin = { 1443, 43.5, 78.9 } }
 Q[96241] = { name = "Talkin' bout Toxins, Mon", level = 29, minLevel = 23, map = 1412, x = 32.5, y = 20.7, giver = "Mazu'kon", faction = "Horde", turnin = { 1412, 32.5, 20.7 } }
 Q[96243] = { name = "Call of Earth", level = 4, minLevel = 4, map = 1455, x = 47.1, y = 13.8, giver = "Eldrun Stormbreaker", faction = "Alliance", race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1426, 28.8, 66.2 } }
-Q[96246] = { name = "Blackmaw Pouches", level = 60, minLevel = 55, map = 1447, x = 42, y = 38.9, giver = "Ekkal", pre = { 97327 }, dungeon = "Blackmaw Hold", turnin = { 1447, 42, 38.9 } }
 Q[96252] = { name = "Tarnished Treasures", level = 58, minLevel = 55, map = 2482, x = 54.5, y = 63.9, giver = "Phoebe Highfeather", turnin = { 2482, 54.5, 63.9 } }
 Q[96255] = { name = "Amalgamated Marrow", level = 58, minLevel = 54, map = 2482, x = 40.8, y = 80.3, giver = "Bone Pile", start = "object", pre = { 96435 }, group = true, turnin = { 2482, 48.6, 73.5 } }
 Q[96259] = { name = "Defending the Dead", level = 29, minLevel = 23, map = 1412, x = 33.4, y = 22.6, giver = "Muln Earthfury", faction = "Horde", turnin = { 1412, 33.4, 22.6 } }
@@ -3730,15 +3729,15 @@ Q[96262] = { name = "Prickly Pinecones", level = 57, minLevel = 54, map = 2482, 
 Q[96264] = { name = "Elemental Aid", level = 33, minLevel = 30, map = 1417, x = 59.8, y = 27.6, giver = "Veyric Thunderhame", faction = "Alliance", pre = { 94789 }, class = { SHAMAN = true }, group = true, turnin = { 1417, 59.8, 27.6 } }
 Q[96294] = { name = "A Darker Truth", level = 30, minLevel = 23, map = 1412, x = 33.7, y = 6.8, giver = "Drop: Bloody Parchment", start = "drop", item = "Bloody Parchment", from = { "Broodmother Valraxx (elite)" }, faction = "Horde", group = true, turnin = { 1412, 33.4, 22.6 } }
 Q[96296] = { name = "Fetid Corruption", level = 58, minLevel = 55, map = 2482, x = 48.5, y = 56.3, giver = "Corrupted Growth", start = "object", turnin = { 2482, 54.5, 63.9 } }
-Q[96301] = { name = "Power Wash", level = 60, minLevel = 54, map = 2482, x = 68.3, y = 46.7, giver = "Marn Euhorn", turnin = { 2482, 68.3, 46.7 } }
+Q[96301] = { name = "Power Wash", level = 60, minLevel = 54, map = 2482, x = 68.3, y = 46.7, giver = "Marn Euhorn", pre = { 93444 }, turnin = { 2482, 68.3, 46.7 } }
 Q[96302] = { name = "Arch Absolution", level = 60, minLevel = 56, map = 2482, x = 68.3, y = 46.7, giver = "Marn Euhorn", pre = { 92017 }, turnin = { 2482, 68.3, 46.7 } }
 Q[96303] = { name = "Memory Mist", level = 60, minLevel = 54, map = 2482, x = 69.0, y = 50.0, giver = "Thisalee Crow", pre = { 93584 }, turnin = { 2482, 69.0, 50.0 } }
 Q[96321] = { name = "The Dying God", level = 58, minLevel = 54, map = 2482, x = 36.7, y = 78.2, giver = "Velician", turnin = { 2482, 48.3, 85.7 } }
-Q[96322] = { name = "A Revenge Now Bitter", level = 58, minLevel = 54, map = 2482, x = 48.6, y = 73.5, giver = "Felflick", pre = { 96255 }, turnin = { 2482, 48.3, 85.7 } }
+Q[96322] = { name = "A Revenge Now Bitter", level = 58, minLevel = 54, map = 2482, x = 48.6, y = 73.5, giver = "Felflick", pre = { 96255, 95379 }, turnin = { 2482, 48.3, 85.7 } }
 Q[96332] = { name = "A Little Payback", level = 53, minLevel = 48, map = 1445, x = 70.3, y = 18.9, giver = "Sergeant Ulka", faction = "Horde", pre = { 95285 }, dungeon = "Alcaz Prison", turnin = { 1445, 70.3, 18.9 } }
 Q[96334] = { name = "Blood Red Bandanas", level = 53, minLevel = 48, map = 1445, x = 70.3, y = 18.9, giver = "Sergeant Ulka", faction = "Horde", pre = { 95285 }, dungeon = "Alcaz Prison", turnin = { 1454, 34.3, 39.4 } }
-Q[96335] = { name = "The Man in the Iron Chains", level = 53, minLevel = 48, map = 1434, x = 21.24, y = 27.81, giver = "Mason Connery", start = "inside", dungeon = "Alcaz Prison", turnin = { 1434, 21.24, 27.81 } }
-Q[96337] = { name = "More Valuable Than Gold", level = 53, minLevel = 48, map = 1434, x = 21.24, y = 27.81, giver = "Mason Connery", start = "inside", pre = { 96335 }, dungeon = "Alcaz Prison", turnin = { 1436, 43.4, 67.9 } }
+Q[96335] = { name = "The Man in the Iron Chains", level = 53, minLevel = 48, map = 1445, x = 75.27, y = 14.09, giver = "Mason Connery", start = "inside", dungeon = "Alcaz Prison", turnin = { 1445, 75.27, 14.09 } }
+Q[96337] = { name = "More Valuable Than Gold", level = 53, minLevel = 48, map = 1445, x = 75.27, y = 14.09, giver = "Mason Connery", start = "inside", pre = { 96335 }, dungeon = "Alcaz Prison", turnin = { 1436, 43.4, 67.9 } }
 Q[96369] = { name = "Bad News for Folkar", level = 53, minLevel = 48, map = 1445, x = 75.27, y = 14.09, giver = "Perfumed Note", start = "inside", faction = "Horde", pre = { 95454 }, dungeon = "Alcaz Prison", turnin = { 1445, 75.27, 14.09 } }
 Q[96376] = { name = "State Secrets", level = 53, minLevel = 48, map = 1454, x = 32.3, y = 35.8, giver = "Nazgrel", faction = "Horde", pre = { 96337 }, dungeon = "Alcaz Prison", turnin = { 1454, 32.3, 35.8 } }
 Q[96377] = { name = "State Secrets", level = 53, minLevel = 48, map = 1453, x = 78.3, y = 71.1, giver = "Renzik \"The Shiv\"", faction = "Alliance", pre = { 96337 }, dungeon = "Alcaz Prison", turnin = { 1453, 78.3, 71.1 } }
@@ -3755,14 +3754,13 @@ Q[96408] = { name = "A Visitor to Dun Morogh", level = 13, minLevel = 9, map = 1
 Q[96435] = { name = "A Fitting End", level = 58, minLevel = 54, map = 2482, x = 48.6, y = 73.5, giver = "Felflick", pre = { 95378 }, turnin = { 2482, 40.8, 80.3 } }
 Q[96438] = { name = "Battle at the Mannoroc Coven", level = 40, minLevel = 35, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", class = { PALADIN = true }, turnin = { 1443, 52.7, 84.8 } }
 Q[96449] = { name = "Aeonas's Secret Refuge", level = 40, minLevel = 35, map = 1437, x = 8.1, y = 58.6, giver = "Harold Riggs", faction = "Alliance", class = { PALADIN = true }, turnin = { 1426, 11.4, 75.7 } }
-Q[96476] = { name = "In Search of Aeonas", level = 53, minLevel = 45, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", class = { PALADIN = true }, turnin = { 1448, 45.1, 52.1 } }
+Q[96476] = { name = "In Search of Aeonas", level = 53, minLevel = 45, map = 1453, x = 48.5, y = 49.1, giver = "Katherine the Pure", faction = "Alliance", pre = { 81766 }, class = { PALADIN = true }, turnin = { 1448, 45.1, 52.1 } }
 Q[96494] = { name = "Gathering Storm", level = 59, minLevel = 54, map = 2482, x = 43.9, y = 37.8, giver = "Johun \"Punchy\" Dillas", faction = "Alliance", pre = { 92593 }, turnin = { 2482, 43.9, 37.8 } }
 Q[96529] = { name = "A Shaw Deal", level = 59, minLevel = 54, map = 2482, x = 43.9, y = 37.8, giver = "Johun \"Punchy\" Dillas", faction = "Alliance", pre = { 96494 }, turnin = { 1453, 78.3, 70.7 } }
 Q[96550] = { name = "Battle Recall", level = 58, minLevel = 54, map = 2482, x = 8.8, y = 46.5, giver = "Embroidered Scabbard", start = "object", pre = { 92100 }, turnin = { 2482, 8.8, 46.5 } }
-Q[96558] = { name = "Soldier's Solace", level = 60, minLevel = 56, map = 2482, x = 27.5, y = 50.9, giver = "Veteran of the Third War", pre = { 93567 }, turnin = { 2482, 29, 52.8 } }
+Q[96558] = { name = "Soldier's Solace", level = 60, minLevel = 56, map = 2482, x = 27.5, y = 50.9, giver = "Veteran of the Third War", pre = { 93567 }, group = true, turnin = { 2482, 29, 52.8 } }
 Q[96559] = { name = "Supply Drop", level = 57, minLevel = 54, map = 2482, x = 25.3, y = 75.9, giver = "Fenwick Togglespring", faction = "Alliance", pre = { 92064 }, turnin = { 2482, 25.5, 74.6 } }
-Q[96601] = { name = "CLUCK! CLUCK!", level = 54, minLevel = 54, map = 2482, x = 14.4, y = 47.3, giver = "Wild Chicken", turnin = { 2482, 14.4, 47.3 } }
-Q[96602] = { name = "More Unstable Magic", level = 58, minLevel = 48, map = 1416, x = 14.2, y = 60.0, giver = "Archmage Celindra", faction = "Alliance", pre = { 96603 }, turnin = { 1416, 14.2, 60.0 } }
+Q[96601] = { name = "CLUCK! CLUCK!", level = 54, minLevel = 54, map = 2482, x = 14.4, y = 47.1, giver = "Wild Chicken", turnin = { 2482, 14.4, 47.1 } }
 Q[96603] = { name = "Unstable Magic", level = 60, minLevel = 48, map = 1416, x = 14.2, y = 60.0, giver = "Archmage Celindra", faction = "Alliance", turnin = { 1416, 14.2, 60.0 } }
 Q[96609] = { name = "A Taste of Home", level = 52, minLevel = 44, map = 1416, x = 18.5, y = 65.7, giver = "Arille Azuregaze", faction = "Alliance", turnin = { 1416, 18.5, 65.7 } }
 Q[96616] = { name = "Herbs for the Bruised and Weary", level = 57, minLevel = 54, map = 2482, x = 12.9, y = 52.9, giver = "Ortak Lomgok", faction = "Horde", turnin = { 2482, 12.9, 52.9 } }
@@ -3784,7 +3782,7 @@ Q[96783] = { name = "A Way In", level = 36, minLevel = 24, map = 1416, x = 84.9,
 Q[96784] = { name = "Master of Disguise", level = 36, minLevel = 24, map = 1417, x = 32.3, y = 26.6, giver = "Syndicate Footlocker", start = "object", pre = { 96783 }, class = { ROGUE = true }, turnin = { 1417, 26.8, 64.4 } }
 Q[96785] = { name = "Ain't No Telling", level = 36, minLevel = 24, map = 1417, x = 26.8, y = 64.4, giver = "Anastasia Miller", pre = { 96784 }, class = { ROGUE = true }, turnin = { 1417, 26.8, 64.4 } }
 Q[96786] = { name = "The Syndicate Sting", level = 36, minLevel = 24, map = 1417, x = 26.8, y = 64.4, giver = "Anastasia Miller", pre = { 96785 }, class = { ROGUE = true }, turnin = { 1416, 84.9, 80.4 } }
-Q[96796] = { name = "Woods Workshop", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 94479 }, turnin = { 2482, 60.1, 61.2 } }
+Q[96796] = { name = "Woods Workshop", level = 56, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 94479 }, turnin = { 2482, 60.1, 61.2 } }
 Q[96797] = { name = "The Orphan", level = 54, minLevel = 45, map = 1416, x = 21.6, y = 73.2, giver = "Orphan Matron Aria", faction = "Alliance", turnin = { 1419, 66.1, 19.4 } }
 Q[96798] = { name = "Into the Darkness", level = 54, minLevel = 45, map = 1419, x = 66.1, y = 19.4, giver = "Lieutenant Connar", faction = "Alliance", pre = { 96797 }, turnin = { 1419, 66.7, 31.7 } }
 Q[96799] = { name = "A Heavy Responsibility", level = 54, minLevel = 45, map = 1419, x = 66.1, y = 19.4, giver = "Lieutenant Connar", faction = "Alliance", pre = { 96811 }, turnin = { 1419, 65.2, 15.3 } }
@@ -3804,7 +3802,7 @@ Q[96897] = { name = "The Cult of the Damned", level = 12, minLevel = 10, map = 1
 Q[96898] = { name = "Remnants of War", level = 12, minLevel = 10, map = 1420, x = 65.9, y = 61.1, giver = "Hadric Harlson", faction = "Horde", pre = { 96895 }, turnin = { 1420, 65.9, 61.1 } }
 Q[96899] = { name = "Bandarion Keep", level = 12, minLevel = 10, map = 1420, x = 65.9, y = 61.1, giver = "Hadric Harlson", faction = "Horde", pre = { 96897, 96898 }, turnin = { 1420, 22.0, 44.7 } }
 Q[96912] = { name = "Field of Honor: Week 1", level = 60, minLevel = 60, map = 1446, x = 51.9, y = 27.2, giver = "Wizzik Dustfizz", turnin = { 1446, 51.9, 27.2 } }
-Q[96930] = { name = "The Capricious Corvid", level = 58, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", faction = "Alliance", pre = { 93773 }, turnin = { 2482, 48.3, 85.7 } }
+Q[96930] = { name = "The Capricious Corvid", level = 58, minLevel = 54, map = 2482, x = 73.3, y = 81.9, giver = "Ketharas", pre = { 93773 }, turnin = { 2482, 48.3, 85.7 } }
 Q[96931] = { name = "Heading Up the Mountain", level = 58, minLevel = 54, map = 2482, x = 48.3, y = 85.7, giver = "Curious Crow", pre = { 96930 }, turnin = { 2482, 41.1, 45.2 } }
 Q[96939] = { name = "The Balance of Life and Death", level = 58, minLevel = 54, map = 2482, x = 41.1, y = 45.2, giver = "Jereman", pre = { 96931 }, turnin = { 2482, 27.1, 50.0 } }
 Q[96957] = { name = "Bone Sweet Bone", level = 58, minLevel = 54, map = 2482, x = 27.1, y = 50.0, giver = "Marrosis", pre = { 96939 }, turnin = { 2482, 27.1, 50.0 } }
@@ -3828,45 +3826,45 @@ Q[96997] = { name = "A Steed in Death as They Were in Life", level = 40, minLeve
 Q[96998] = { name = "Tribal Colors", level = 58, minLevel = 54, map = 2482, x = 61.6, y = 41.5, giver = "Troll Remains", start = "object", faction = "Horde", turnin = { 2482, 13.8, 54.8 } }
 Q[96999] = { name = "Wrap Return", level = 58, minLevel = 54, map = 2482, x = 13.8, y = 54.8, giver = "Zet'gan", faction = "Horde", pre = { 96998 }, turnin = { 1411, 56.4, 73.8 } }
 Q[97000] = { name = "Grain of Memory", level = 57, minLevel = 54, map = 1458, x = 54.7, y = 38.8, giver = "Abigail Sawyer", faction = "Horde", turnin = { 2482, 33.3, 41.0 } }
-Q[97001] = { name = "Sawyer's Legacy", level = 57, minLevel = 54, map = 2482, x = 33.3, y = 41.0, giver = "Old Wardrobe", start = "object", faction = "Horde", turnin = { 1458, 54.7, 38.8 } }
+Q[97001] = { name = "Sawyer's Legacy", level = 57, minLevel = 54, map = 2482, x = 33.3, y = 41.0, giver = "Old Wardrobe", start = "object", faction = "Horde", pre = { 97000 }, turnin = { 1458, 54.7, 38.8 } }
 Q[97003] = { name = "Chol'aruk the Ravener", level = 21, minLevel = 15, map = 1413, x = 52.6, y = 29.1, giver = "Gur'ak", faction = "Horde", group = true, turnin = { 1413, 52.6, 29.1 } }
 Q[97005] = { name = "Chol'aruk the Ravener", level = 21, minLevel = 15, map = 1413, x = 61.9, y = 39.4, giver = "Bainham", faction = "Alliance", group = true, turnin = { 1413, 61.9, 39.4 } }
-Q[97006] = { name = "Notarized Claim", level = 60, minLevel = 54, map = 1458, x = 54.7, y = 38.8, giver = "Abigail Sawyer", faction = "Horde", turnin = { 1458, 69.8, 43.2 } }
-Q[97007] = { name = "Wood Remains", level = 57, minLevel = 54, map = 1458, x = 69.8, y = 43.2, giver = "Royal Overseer Bauhaus", faction = "Horde", turnin = { 1458, 54.7, 38.8 } }
+Q[97006] = { name = "Notarized Claim", level = 60, minLevel = 54, map = 1458, x = 54.7, y = 38.8, giver = "Abigail Sawyer", faction = "Horde", pre = { 97001 }, turnin = { 1458, 69.8, 43.2 } }
+Q[97007] = { name = "Wood Remains", level = 57, minLevel = 54, map = 1458, x = 69.8, y = 43.2, giver = "Royal Overseer Bauhaus", faction = "Horde", pre = { 97006 }, turnin = { 1458, 54.7, 38.8 } }
 Q[97009] = { name = "Maerion's Misery", level = 59, minLevel = 56, map = 2482, x = 63.4, y = 26.1, giver = "Maerion Thaelemaches", turnin = { 2482, 63.4, 26.1 } }
 Q[97010] = { name = "Blind Vengeance", level = 59, minLevel = 56, map = 2482, x = 63.4, y = 26.1, giver = "Maerion Thaelemaches", pre = { 97009 }, turnin = { 2482, 63.4, 26.1 } }
 Q[97017] = { name = "Your First Riding Ram", level = 40, minLevel = 40, map = 1426, x = 63.5, y = 50.6, giver = "Veron Amberstill", faction = "Alliance", race = { DWARF = true }, turnin = { 1426, 63.5, 50.6 } }
 Q[97018] = { name = "Learning to Ride", level = 40, minLevel = 40, map = 1426, x = 63.7, y = 50.1, giver = "Ultham Ironhorn", faction = "Alliance", race = { DWARF = true }, turnin = { 1426, 63.5, 50.6 } }
-Q[97022] = { name = "Report to Danitha", level = 40, minLevel = 40, map = 1458, x = 47.5, y = 15.0, giver = "Garen Largo", faction = "Horde", race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
+Q[97022] = { name = "Report to Danitha", level = 40, minLevel = 40, map = 1458, x = 47.5, y = 15.0, giver = "Garen Largo", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
 Q[97029] = { name = "Eluvi'ana", level = 1, minLevel = 1, map = 2521, x = 66.0, y = 74.3, giver = "Ealaane Nimbuswalker", pre = { 93161 }, turnin = { 2521, 66.0, 74.3 } }
 Q[97045] = { name = "Your First Horse", level = 40, minLevel = 40, map = 1429, x = 84.2, y = 65.5, giver = "Katie Hunter", faction = "Alliance", race = { HUMAN = true }, turnin = { 1429, 84.2, 65.5 } }
 Q[97046] = { name = "Your First Mechanostrider", level = 40, minLevel = 40, map = 1426, x = 49.1, y = 48.0, giver = "Milli Featherwhistle", faction = "Alliance", race = { GNOME = true }, turnin = { 1426, 49.1, 48.0 } }
 Q[97047] = { name = "The Cook in the Cage", level = 38, minLevel = 30, map = 1434, x = 44.3, y = 7.9, giver = "Wendel Mathers", turnin = { 1434, 44.3, 7.9 } }
 Q[97048] = { name = "Returning to Port", level = 38, minLevel = 30, map = 1434, x = 44.3, y = 7.9, giver = "Wendel Mathers", pre = { 97047 }, turnin = { 1434, 27.7, 76.7 } }
-Q[97049] = { name = "Essence of Seeping Slimes", level = 60, minLevel = 55, map = 1458, x = 47.5, y = 73.3, giver = "Chemist Fuely", faction = "Horde", group = true, turnin = { 1458, 47.5, 73.3 } }
+Q[97049] = { name = "Essence of Seeping Slimes", level = 60, minLevel = 55, map = 1458, x = 47.5, y = 73.3, giver = "Chemist Fuely", faction = "Horde", dungeon = "The Shaper's Terrace", turnin = { 1458, 47.5, 73.3 } }
 Q[97074] = { name = "Learning to Ride", level = 40, minLevel = 40, map = 1457, x = 38.7, y = 15.8, giver = "Jartsam", faction = "Alliance", race = { NIGHTELF = true }, turnin = { 1457, 38.3, 15.4 } }
 Q[97119] = { name = "Now We're Cooking", level = 57, minLevel = 54, map = 2482, x = 12.9, y = 52.9, giver = "Ortak Lomgok", faction = "Horde", turnin = { 2482, 12.9, 52.9 } }
 Q[97130] = { name = "Ancient Gurubashi Secrets", level = 40, minLevel = 34, map = 1416, x = 15.4, y = 74.1, giver = "Archmage Timear", faction = "Alliance", dungeon = "The Drowned City", turnin = { 1416, 15.4, 74.1 } }
 Q[97168] = { name = "Material Assistance", level = 60, minLevel = 58, map = 1455, x = 47.1, y = 13.8, giver = "Eldrun Stormbreaker", faction = "Alliance", class = { SHAMAN = true }, turnin = { 1455, 47.1, 13.8 } }
-Q[97169] = { name = "The Darkreaver Menace", level = 60, minLevel = 58, map = 1455, x = 47.1, y = 13.8, giver = "Eldrun Stormbreaker", faction = "Alliance", class = { SHAMAN = true }, group = true, turnin = { 1455, 47.1, 13.8 } }
+Q[97169] = { name = "The Darkreaver Menace", level = 60, minLevel = 58, map = 1455, x = 47.1, y = 13.8, giver = "Eldrun Stormbreaker", faction = "Alliance", pre = { 97168 }, class = { SHAMAN = true }, group = true, turnin = { 1455, 47.1, 13.8 } }
 Q[97170] = { name = "Learning to Ride", level = 40, minLevel = 40, map = 1429, x = 84.3, y = 64.9, giver = "Randal Hunter", faction = "Alliance", race = { HUMAN = true }, turnin = { 1429, 84.2, 65.5 } }
 Q[97171] = { name = "Your First Horse", level = 40, minLevel = 40, map = 1437, x = 8.6, y = 54.3, giver = "Unger Statforth", faction = "Alliance", race = { HUMAN = true }, turnin = { 1437, 8.6, 54.3 } }
 Q[97173] = { name = "Blackmaw Magic", level = 59, minLevel = 52, map = 1416, x = 15.4, y = 74.1, giver = "Archmage Timear", faction = "Alliance", dungeon = "Blackmaw Hold", turnin = { 1416, 15.4, 74.1 } }
-Q[97174] = { name = "A Worthy Endeavor", level = 60, minLevel = 60, map = 1456, x = 25.4, y = 14.6, giver = "Alodan the Hopeful", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
-Q[97175] = { name = "Due Sacrifice", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", class = { PALADIN = true }, turnin = { 1454, 35.7, 86.9 } }
-Q[97176] = { name = "Exorcising Terrordale", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
-Q[97177] = { name = "Acts of Mercy", level = 60, minLevel = 60, map = 1454, x = 35.7, y = 86.9, giver = "Zayus", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
+Q[97174] = { name = "A Worthy Endeavor", level = 60, minLevel = 60, map = 1456, x = 25.4, y = 14.7, giver = "Alodan the Hopeful", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
+Q[97175] = { name = "Due Sacrifice", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 97174 }, class = { PALADIN = true }, turnin = { 1454, 35.7, 86.9 } }
+Q[97176] = { name = "Exorcising Terrordale", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 97177 }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
+Q[97177] = { name = "Acts of Mercy", level = 60, minLevel = 60, map = 1454, x = 35.7, y = 86.9, giver = "Zayus", faction = "Horde", pre = { 97175 }, class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
 Q[97178] = { name = "Ott of Tarren Mill", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", class = { PALADIN = true }, turnin = { 1424, 60.4, 26.2 } }
-Q[97179] = { name = "Collection of Goods", level = 60, minLevel = 60, map = 1424, x = 60.4, y = 26.2, giver = "Ott", faction = "Horde", class = { PALADIN = true }, turnin = { 1424, 60.4, 26.2 } }
+Q[97179] = { name = "Collection of Goods", level = 60, minLevel = 60, map = 1424, x = 60.4, y = 26.2, giver = "Ott", faction = "Horde", pre = { 97178 }, class = { PALADIN = true }, turnin = { 1424, 60.4, 26.2 } }
 Q[97180] = { name = "Ott's Finest Work", level = 60, minLevel = 60, map = 1424, x = 60.4, y = 26.2, giver = "Ott", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
-Q[97182] = { name = "An Offering of Vengeance", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", class = { PALADIN = true } }
+Q[97182] = { name = "An Offering of Vengeance", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", pre = { 97176, 97180 }, class = { PALADIN = true } }
 Q[97184] = { name = "The Divination Scryer", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", class = { PALADIN = true }, turnin = { 1420, 22.1, 44.7 } }
 Q[97185] = { name = "Justice and Retribution", level = 60, minLevel = 60, map = 1420, x = 22.1, y = 44.7, giver = "Danitha Morr", faction = "Horde", class = { PALADIN = true }, group = true }
 Q[97186] = { name = "Manna-Enriched Horse Feed", level = 60, minLevel = 60, map = 1423, x = 22.2, y = 63.5, giver = "Nathanos Blightcaller", faction = "Horde", class = { PALADIN = true }, turnin = { 1423, 22.2, 63.5 } }
 Q[97188] = { name = "Learning to Ride", level = 40, minLevel = 40, map = 1426, x = 49.1, y = 48.1, giver = "Binjy Featherwhistle", faction = "Alliance", race = { GNOME = true }, turnin = { 1426, 49.1, 48.0 } }
 Q[97194] = { name = "Learning to Ride", level = 40, minLevel = 40, map = 1454, x = 69.4, y = 13.1, giver = "Kildar", faction = "Horde", race = { ORC = true }, turnin = { 1454, 69.4, 12.2 } }
 Q[97196] = { name = "The Coldbringer's Eye", level = 41, minLevel = 34, map = 1412, x = 34.6, y = 23, giver = "Sutara Plainstalker", faction = "Horde", dungeon = "Razorfen Downs", turnin = { 1412, 34.6, 23 } }
-Q[97197] = { name = "Fragment of the Firelands", level = 55, minLevel = 46, map = 1412, x = 33.4, y = 22.6, giver = "Alaana Stormwalker", faction = "Horde", dungeon = "Blackrock Depths", turnin = { 1412, 33.4, 22.6 } }
+Q[97197] = { name = "Fragment of the Firelands", level = 55, minLevel = 46, map = 1412, x = 33.4, y = 22.5, giver = "Alaana Stormwalker", faction = "Horde", dungeon = "Blackrock Depths", turnin = { 1412, 33.4, 22.5 } }
 Q[97198] = { name = "Blackmaw Magic", level = 59, minLevel = 52, map = 1412, x = 33.4, y = 22.6, giver = "Muln Earthfury", faction = "Horde", dungeon = "Blackmaw Hold", turnin = { 1412, 33.4, 22.6 } }
 Q[97200] = { name = "Learning to Ride", level = 40, minLevel = 40, map = 1411, x = 55.3, y = 75.5, giver = "Xar'Ti", faction = "Horde", race = { TROLL = true }, turnin = { 1411, 55.2, 75.7 } }
 Q[97203] = { name = "Learning to Ride", level = 40, minLevel = 40, map = 1420, x = 60.1, y = 52.6, giver = "Velma Warnam", faction = "Horde", race = { SCOURGE = true }, turnin = { 1420, 59.9, 52.7 } }
@@ -3882,14 +3880,14 @@ Q[97237] = { name = "Shelf Picked", level = 18, minLevel = 13, map = 1453, x = 7
 Q[97242] = { name = "Yelmak's Medley", level = 15, minLevel = 9, map = 1454, x = 56.0, y = 34.1, giver = "Kor'geld", faction = "Horde", turnin = { 1454, 56.0, 34.1 } }
 Q[97243] = { name = "Call of Fire", level = 10, minLevel = 10, map = 2521, x = 58.3, y = 78.5, giver = "Sessaria Skystride", faction = "Horde", race = { SKYBORNE_H = true }, class = { SHAMAN = true }, turnin = { 2521, 51.2, 86.2 } }
 Q[97244] = { name = "Call of Fire", level = 10, minLevel = 10, map = 2521, x = 51.2, y = 86.2, giver = "Olariaan Swiftburn", faction = "Horde", pre = { 97243 }, race = { SKYBORNE_H = true }, class = { SHAMAN = true }, turnin = { 2521, 51.2, 86.2 } }
-Q[97245] = { name = "Call of Fire", level = 10, minLevel = 10, map = 2521, x = 51.2, y = 86.2, giver = "Olariaan Swiftburn", faction = "Horde", pre = { 97244 }, class = { SHAMAN = true }, turnin = { 2521, 51.2, 86.2 } }
+Q[97245] = { name = "Call of Fire", level = 10, minLevel = 10, map = 2521, x = 51.2, y = 86.2, giver = "Olariaan Swiftburn", faction = "Horde", pre = { 97244 }, race = { SKYBORNE_H = true }, class = { SHAMAN = true }, turnin = { 2521, 51.2, 86.2 } }
 Q[97246] = { name = "Meal Appeal", level = 15, minLevel = 5, map = 1454, x = 55.7, y = 72.1, giver = "Thatog", faction = "Horde", turnin = { 1454, 57.2, 53.3 } }
 Q[97249] = { name = "Favorite Food", level = 15, minLevel = 5, map = 1454, x = 57.2, y = 53.3, giver = "Borstan", faction = "Horde", pre = { 97246 }, turnin = { 1454, 36.5, 29.1 } }
 Q[97250] = { name = "Wrongly Blamed, Justly Corrected", level = 23, minLevel = 18, map = 1413, x = 44.6, y = 59.3, giver = "Grunt Logmar", faction = "Horde", group = true, turnin = { 1413, 44.6, 59.3 } }
 Q[97253] = { name = "Parts and Pieces", level = 15, minLevel = 9, map = 1413, x = 63.1, y = 36.3, giver = "Wrenix the Wretched", turnin = { 1413, 63.1, 36.3 } }
-Q[97257] = { name = "Call of Fire", level = 10, minLevel = 10, map = 2521, x = 51.2, y = 86.2, giver = "Olariaan Swiftburn", faction = "Horde", pre = { 97245 }, class = { SHAMAN = true }, turnin = { 2521, 58.3, 78.5 } }
+Q[97257] = { name = "Call of Fire", level = 10, minLevel = 10, map = 2521, x = 51.2, y = 86.2, giver = "Olariaan Swiftburn", faction = "Horde", pre = { 97245 }, race = { SKYBORNE_H = true }, class = { SHAMAN = true }, turnin = { 2521, 58.3, 78.5 } }
 Q[97263] = { name = "Your Package Has Arrived", level = 2, minLevel = 1, map = 1455, x = 72.3, y = 48.6, giver = "Misplaced Packages", start = "object", faction = "Alliance", turnin = { 1455, 47.1, 13.8 } }
-Q[97264] = { name = "Shardtooth Pulling", level = 58, minLevel = 55, map = 1452, x = 58.3, y = 12.8, giver = "Sar Browneye", faction = "Horde", turnin = { 1452, 58.3, 12.8 } }
+Q[97264] = { name = "Shardtooth Pulling", level = 58, minLevel = 55, map = 1452, x = 58.3, y = 12.8, giver = "Sarna Brownhorn", faction = "Horde", turnin = { 1452, 58.3, 12.8 } }
 Q[97265] = { name = "Hate the Hatefury", level = 33, minLevel = 28, map = 1443, x = 25.3, y = 67.0, giver = "Aka'rai", faction = "Horde", turnin = { 1443, 25.3, 67.0 } }
 Q[97275] = { name = "Whuut's the Rush", level = 15, minLevel = 9, map = 1454, x = 56.8, y = 33.0, giver = "Yelmak", faction = "Horde", pre = { 97242 }, turnin = { 1454, 55.8, 32.9 } }
 Q[97277] = { name = "Grund and Gozwin", level = 6, minLevel = 4, map = 1426, x = 28.7, y = 67.5, giver = "Grund Drokda", faction = "Alliance", turnin = { 1426, 28.7, 67.5 } }
@@ -3913,7 +3911,7 @@ Q[97332] = { name = "Twice Misplaced Trust", level = 41, minLevel = 36, map = 14
 Q[97378] = { name = "Mirrorscale", level = 50, minLevel = 45, map = 1456, x = 61.5, y = 80.9, giver = "Melor Stonehoof", faction = "Horde", pre = { 1205 }, turnin = { 1456, 61.5, 80.9 } }
 Q[97386] = { name = "The Offense of Grom'gol", level = 44, minLevel = 38, map = 1434, x = 32.2, y = 28.9, giver = "Commander Aggro'gosh", faction = "Horde", pre = { 569 }, group = true, turnin = { 1434, 32.2, 28.9 } }
 Q[97403] = { name = "Two-Headed Ravagers", level = 59, minLevel = 55, map = 1452, x = 58.3, y = 12.9, giver = "Rilan Howard", faction = "Horde", turnin = { 1452, 58.3, 12.9 } }
-Q[97404] = { name = "Too Bad to Bear", level = 59, minLevel = 55, map = 1452, x = 58.3, y = 12.8, giver = "Sar Browneye", faction = "Horde", pre = { 97264 }, turnin = { 1452, 58.3, 12.8 } }
+Q[97404] = { name = "Too Bad to Bear", level = 59, minLevel = 55, map = 1452, x = 58.3, y = 12.8, giver = "Sarna Brownhorn", faction = "Horde", pre = { 97264 }, turnin = { 1452, 58.3, 12.8 } }
 Q[97405] = { name = "Noise Complaints", level = 44, minLevel = 38, map = 1434, x = 51.0, y = 35.2, giver = "Knaz Blunderflame", faction = "Alliance", group = true, turnin = { 1434, 51.0, 35.2 } }
 Q[97411] = { name = "An Earnest Proposition", level = 60, minLevel = 58, map = 1454, x = 35.0, y = 38.3, giver = "Mokvar", faction = "Horde", class = { PALADIN = true }, group = true, turnin = { 1454, 35.0, 38.3 } }
 Q[97412] = { name = "Just Compensation", level = 60, minLevel = 58, map = 1454, x = 35.0, y = 38.3, giver = "Mokvar", faction = "Horde", pre = { 8978 }, class = { PALADIN = true }, group = true, turnin = { 1454, 35.0, 38.3 } }
@@ -3937,8 +3935,8 @@ Q[97540] = { name = "Oasis", level = 50, minLevel = 40, map = 1446, x = 29.5, y 
 Q[97558] = { name = "Hides for the Forsaken", level = 11, minLevel = 6, map = 1420, x = 65.4, y = 60.1, giver = "Shelene Rhobart", faction = "Horde", turnin = { 1420, 65.4, 60.1 } }
 Q[97617] = { name = "Safety Checks", level = 40, minLevel = 35, map = 1418, x = 54.6, y = 12.9, giver = "Dorgaron", faction = "Alliance", turnin = { 1418, 54.6, 12.9 } }
 Q[97663] = { name = "Supplies and Studies", level = 40, minLevel = 34, map = 1418, x = 4.1, y = 46.2, giver = "Mus'hale", faction = "Horde", turnin = { 1418, 4.1, 46.2 } }
-Q[97821] = { name = "Mirage Mirror", level = 42, minLevel = 37, map = 1418, x = 31.8, y = 72.2, giver = "Drop: Mirage Mirror", start = "drop", item = "Mirage Mirror", from = { "Malevolent Mirage (elite)" }, group = true, turnin = { 1418, 54.6, 12.9 } }
-Q[97883] = { name = "End of the Dark Horde", level = 60, minLevel = 60, map = 1453, x = 78.3, y = 70.7, giver = "Master Mathias Shaw", faction = "Alliance", turnin = { 1453, 67.2, 85.5 } }
+Q[97821] = { name = "Mirage Mirror", level = 42, minLevel = 37, map = 1418, x = 31.1, y = 72.5, giver = "Drop: Mirage Mirror", start = "drop", item = "Mirage Mirror", from = { "Malevolent Mirage (elite)" }, group = true, turnin = { 1418, 54.6, 12.9 } }
+Q[97883] = { name = "End of the Dark Horde", level = 60, minLevel = 60, map = 1453, x = 78.3, y = 70.7, giver = "Master Mathias Shaw", faction = "Alliance", pre = { 84377 }, turnin = { 1453, 67.2, 85.5 } }
 Q[97884] = { name = "Armory of Sunnyglade", level = 40, minLevel = 36, map = 1458, x = 61.6, y = 28.9, giver = "Mirelle Tremayne", faction = "Horde", turnin = { 1458, 61.6, 28.9 } }
 Q[97891] = { name = "Prompt Potion Runner", level = 16, minLevel = 9, map = 1458, x = 58.6, y = 54.7, giver = "Alessandro Luca", faction = "Horde", turnin = { 1458, 46.6, 74.1 } }
 Q[97894] = { name = "Business in Auberdine", level = 17, minLevel = 13, map = 1453, x = 59.4, y = 34.3, giver = "Borgus Steelhand", faction = "Alliance", turnin = { 1439, 38.1, 41.2 } }
@@ -3978,12 +3976,13 @@ Q[98192] = { name = "Skin Careful, Skin Sharp", level = 43, minLevel = 38, map =
 Q[98197] = { name = "Spoils of War", level = 22, minLevel = 18, map = 1437, x = 10.1, y = 56.9, giver = "Valstag Ironjaw", faction = "Alliance", turnin = { 1437, 10.1, 56.9 } }
 Q[98203] = { name = "Witch Doctor Ti'ik", level = 49, minLevel = 45, map = 1425, x = 78.0, y = 77.8, giver = "Qujo", faction = "Horde", turnin = { 1425, 78.0, 77.8 } }
 Q[98205] = { name = "Whelps are the Worst!", level = 44, minLevel = 39, map = 1445, x = 41.0, y = 75.7, giver = "Drazzit Dripvalve", turnin = { 1445, 41.0, 75.7 } }
+Q[98208] = { name = "Bloom of the Heavens", level = 29, minLevel = 22, map = 1437, x = 7.9, y = 55.8, giver = "Sylessa Duskwhisper", faction = "Alliance", turnin = { 1437, 7.9, 55.8 } }
 Q[98209] = { name = "Bloom of the Heavens", level = 29, minLevel = 22, map = 1437, x = 7.9, y = 55.8, giver = "Sylessa Duskwhisper", faction = "Alliance", pre = { 98208 }, turnin = { 1439, 37.4, 40.1 } }
 Q[98215] = { name = "Dragon Scales, Post Burnt Tails", level = 44, minLevel = 39, map = 1445, x = 41.0, y = 75.7, giver = "Drazzit Dripvalve", turnin = { 1445, 41.0, 75.7 } }
 Q[98216] = { name = "Understanding Our Present", level = 31, minLevel = 23, map = 1437, x = 38.8, y = 52.4, giver = "Prospector Whelgar", faction = "Alliance", pre = { 299 }, group = true, turnin = { 1437, 38.8, 52.4 } }
 Q[98219] = { name = "The Shamed Lieutenant", level = 30, minLevel = 20, map = 1453, x = 48.4, y = 50.2, giver = "Lord Grayson Shadowbreaker", faction = "Alliance", pre = { 98191 }, turnin = { 1424, 51.5, 58.4 } }
 Q[98221] = { name = "From the Ashes", level = 28, minLevel = 23, map = 1437, x = 9.9, y = 57.5, giver = "Captain Stoutfist", faction = "Alliance", turnin = { 1437, 9.9, 57.5 } }
-Q[98223] = { name = "Old Habits", level = 31, minLevel = 23, map = 1437, x = 53.5, y = 54.6, giver = "Tattered Spellbook", start = "object", faction = "Alliance", turnin = { 1437, 9.9, 57.5 } }
+Q[98223] = { name = "Old Habits", level = 31, minLevel = 23, map = 1437, x = 53.5, y = 54.6, giver = "Tattered Spellbook", start = "object", faction = "Alliance", pre = { 98221 }, turnin = { 1437, 9.9, 57.5 } }
 Q[98230] = { name = "This Land Was Their Land", level = 29, minLevel = 22, map = 1437, x = 9.9, y = 57.5, giver = "Captain Stoutfist", faction = "Alliance", pre = { 474, 98223 }, turnin = { 1437, 49.4, 42.1 } }
 Q[98231] = { name = "Active Ingredient", level = 44, minLevel = 39, map = 1445, x = 41.0, y = 75.7, giver = "Gizzix Grimegurgle", turnin = { 1445, 41.0, 75.7 } }
 Q[98233] = { name = "Sword in the Slime", level = 42, minLevel = 36, map = 1445, x = 65.5, y = 45.4, giver = "Guard Jameson", faction = "Alliance", turnin = { 1445, 65.5, 45.4 } }
@@ -4029,14 +4028,12 @@ Q[98417] = { name = "Vengeful Trail", level = 28, minLevel = 23, map = 1440, x =
 Q[98418] = { name = "Shared Fury", level = 30, minLevel = 23, map = 1440, x = 86.2, y = 45.9, giver = "Maseara Autumnmoon", faction = "Alliance", pre = { 98417 }, turnin = { 1440, 86.2, 45.9 } }
 Q[98423] = { name = "The Treaty of Understanding", level = 16, minLevel = 9, map = 1455, x = 27.63, y = 47.83, giver = "Treaty of Understanding from Treaty of Understanding", start = "inside", faction = "Alliance", turnin = { 1455, 39.1, 56.2 } }
 Q[98424] = { name = "Fizsprocket's Notes", level = 10, minLevel = 5, map = 1412, x = 61.2, y = 49.3, giver = "Drop: Mulgore Expansion Plans", start = "drop", item = "Mulgore Expansion Plans", from = { "Supervisor Fizsprocket" }, faction = "Horde", turnin = { 1412, 54.8, 64.3 } }
-Q[98427] = { name = "Ceasing Operations", level = 12, minLevel = 5, map = 1412, x = 54.8, y = 64.3, giver = "Morin Cloudstalker", path = 2988, faction = "Horde", pre = { 98424 }, race = { ORC = true, SCOURGE = true, TAUREN = true }, group = true, turnin = { 1412, 54.8, 64.3 } }
+Q[98427] = { name = "Ceasing Operations", level = 12, minLevel = 5, map = 1412, x = 54.8, y = 64.3, giver = "Morin Cloudstalker", path = 2988, faction = "Horde", pre = { 98424 }, group = true, turnin = { 1412, 54.8, 64.3 } }
 Q[98430] = { name = "The Longwalkers", level = 8, minLevel = 1, map = 1412, x = 33.1, y = 65.9, giver = "Perith Stormhoof", faction = "Horde", turnin = { 1456, 60.3, 51.7 } }
 Q[98435] = { name = "Thunderhorn's Report", level = 10, minLevel = 4, map = 1412, x = 47.5, y = 63.6, giver = "Mull Thunderhorn", faction = "Horde", pre = { 760 }, race = { TAUREN = true }, turnin = { 1456, 78.6, 28.6 } }
 Q[98459] = { name = "A Lack of Virtue", level = 21, minLevel = 18, map = 1424, x = 51.2, y = 66.5, giver = "Tom \"Half-fish\" Wilson", faction = "Alliance", turnin = { 1437, 8.7, 58.1 } }
 Q[98461] = { name = "Unrequited Love", level = 21, minLevel = 18, map = 1439, x = 37.4, y = 41.8, giver = "Archaeologist Hollee", faction = "Alliance", turnin = { 1437, 11.5, 52.2 } }
-Q[98462] = { name = "Shroud of the Winter Wilds", level = 60, minLevel = 55, map = 1452, x = 60.8, y = 37.8, giver = "Evie Whirlbrew", pre = { 92859 }, turnin = { 1452, 60.8, 37.8 } }
 Q[98463] = { name = "Talk of the Town", level = 33, minLevel = 28, map = 1424, x = 51.6, y = 58.6, giver = "Barkeep Kelly", faction = "Alliance", turnin = { 1434, 27.0, 77.2 } }
-Q[98476] = { name = "More Unstable Magic", level = 58, minLevel = 48, map = 1412, x = 33.5, y = 22.6, giver = "Nuara Tremorhoof", faction = "Horde", pre = { 98477 }, turnin = { 1412, 33.5, 22.6 } }
 Q[98477] = { name = "Unstable Magic", level = 60, minLevel = 48, map = 1412, x = 33.5, y = 22.6, giver = "Nuara Tremorhoof", faction = "Horde", turnin = { 1412, 33.5, 22.6 } }
 Q[98512] = { name = "Al'Aketh Assassins", level = 11, minLevel = 6, map = 2521, x = 56.8, y = 61.1, giver = "Fendaal Windstone", turnin = { 2521, 56.8, 61.1 } }
 Q[98517] = { name = "Call of Fire", level = 10, minLevel = 10, map = 1411, x = 54.4, y = 42.6, giver = "Swart", faction = "Horde", race = { SKYBORNE_H = true }, class = { SHAMAN = true }, turnin = { 2521, 58.3, 78.5 } }
@@ -4045,8 +4042,8 @@ Q[98545] = { name = "Leonid's Letter", level = 12, minLevel = 10, map = 1420, x 
 Q[98574] = { name = "Hallowed Memorandum", level = 1, minLevel = 1, map = 1426, x = 29.9, y = 71.2, giver = "Sten Stoutarm", faction = "Alliance", pre = { 179 }, race = { GNOME = true }, class = { PRIEST = true }, turnin = { 1426, 28.6, 66.4 } }
 Q[98575] = { name = "Tainted Tablet", level = 1, minLevel = 1, map = 1411, x = 42.1, y = 68.3, giver = "Gornek", faction = "Horde", pre = { 788 }, race = { TROLL = true }, class = { WARLOCK = true }, turnin = { 1411, 40.6, 68.5 } }
 Q[98576] = { name = "Glyphic Parchment", level = 1, minLevel = 1, map = 1411, x = 42.1, y = 68.3, giver = "Gornek", faction = "Horde", pre = { 788 }, race = { ORC = true }, class = { MAGE = true }, turnin = { 1411, 42.5, 69.0 } }
-Q[98581] = { name = "Archaic Rune", level = 1, minLevel = 1, map = 1426, x = 29.9, y = 71.2, giver = "Sten Stoutarm", faction = "Alliance", pre = { 179 }, race = { DWARF = true }, class = { SHAMAN = true }, turnin = { 1426, 28.8, 66.2 } }
-Q[98601] = { name = "A Difficult Path", level = 1, minLevel = 1, map = 1420, x = 30.8, y = 66.2, giver = "Shadow Priest Sarvis", faction = "Horde", pre = { 364 }, race = { SCOURGE = true }, class = { PALADIN = true }, turnin = { 1420, 31.1, 66.4 } }
+Q[98581] = { name = "Archaic Rune", level = 1, minLevel = 1, map = 1426, x = 29.9, y = 71.2, giver = "Sten Stoutarm", faction = "Alliance", pre = { 179 }, class = { SHAMAN = true }, turnin = { 1426, 28.8, 66.2 } }
+Q[98601] = { name = "A Difficult Path", level = 1, minLevel = 1, map = 1420, x = 30.8, y = 66.2, giver = "Shadow Priest Sarvis", faction = "Horde", pre = { 364 }, class = { PALADIN = true }, turnin = { 1420, 31.1, 66.4 } }
 Q[98731] = { name = "Blessings of the Great Cat Spirit", level = 20, minLevel = 20, map = 1450, x = 58.4, y = 73.5, giver = "Great Cat Spirit", faction = "Alliance", pre = { 98396 }, race = { NIGHTELF = true }, class = { DRUID = true }, turnin = { 1450, 56.2, 30.6 } }
 Q[98738] = { name = "Blessings of the Great Windborne Cat Spirit", level = 20, minLevel = 20, map = 1450, x = 43.9, y = 73.4, giver = "Avatar of Saeyleenan", pre = { 98404 }, race = { SKYBORNE_A = true, SKYBORNE_H = true }, class = { DRUID = true }, turnin = { 1450, 56.2, 30.6 } }
 Q[98739] = { name = "Blessings of the Great Cat Spirit", level = 20, minLevel = 20, map = 1450, x = 58.4, y = 73.5, giver = "Great Cat Spirit", faction = "Horde", pre = { 98342 }, race = { TAUREN = true }, class = { DRUID = true }, turnin = { 1450, 56.2, 30.6 } }
@@ -4079,8 +4076,8 @@ Q[99141] = { name = "Patience", level = 6, minLevel = 4, map = 1420, x = 60.6, y
 Q[99142] = { name = "Tomb Weed", level = 11, minLevel = 5, map = 1420, x = 57.4, y = 48.9, giver = "Junior Apothecary Holland", path = 10665, faction = "Horde", pre = { 5482 }, turnin = { 1420, 57.4, 48.9 } }
 Q[99143] = { name = "Bottles and Baubles", level = 7, minLevel = 4, map = 1429, x = 47.6, y = 62.3, giver = "Lee Brown", faction = "Alliance", turnin = { 1429, 47.6, 62.3 } }
 Q[99144] = { name = "Seeking Refuge", level = 7, minLevel = 5, map = 1420, x = 32.0, y = 46.3, giver = "Bareth Dawnstone", faction = "Horde", turnin = { 1420, 60.2, 52.7 } }
-Q[99152] = { name = "As Above, So Below", level = 12, minLevel = 10, map = 1420, x = 22.0, y = 47.2, giver = "Hilda the Breaker", faction = "Horde", pre = { 96896 }, race = { SCOURGE = true }, turnin = { 1420, 22.0, 47.2 } }
-Q[99153] = { name = "The One That Got Away", level = 12, minLevel = 10, map = 1420, x = 20.2, y = 46.5, giver = "Ephram Barbaro", faction = "Horde", pre = { 96896 }, race = { SCOURGE = true }, turnin = { 1420, 20.2, 46.5 } }
+Q[99152] = { name = "As Above, So Below", level = 12, minLevel = 10, map = 1420, x = 22.0, y = 47.2, giver = "Hilda the Breaker", faction = "Horde", pre = { 96896 }, turnin = { 1420, 22.0, 47.2 } }
+Q[99153] = { name = "The One That Got Away", level = 12, minLevel = 10, map = 1420, x = 20.2, y = 46.5, giver = "Ephram Barbaro", faction = "Horde", pre = { 96896 }, turnin = { 1420, 20.2, 46.5 } }
 Q[99156] = { name = "Rear Guard Patrol", level = 13, minLevel = 6, map = 1420, x = 65.5, y = 60.2, giver = "Deathguard Linnea", faction = "Horde", pre = { 356 }, group = true, turnin = { 1420, 65.5, 60.2 } }
 Q[99158] = { name = "Dawn in the Mountains", level = 8, minLevel = 5, map = 1426, x = 47.3, y = 52.2, giver = "Maxan Anvol", faction = "Alliance", turnin = { 1426, 57.7, 44.9 } }
 Q[99159] = { name = "Finding Warmth", level = 8, minLevel = 5, map = 1426, x = 57.7, y = 44.9, giver = "Father Gavin", faction = "Alliance", turnin = { 1426, 57.7, 44.9 } }
@@ -4089,6 +4086,7 @@ Q[99161] = { name = "Rime's Wrath", level = 8, minLevel = 5, map = 1426, x = 57.
 Q[99162] = { name = "Treacherous Cold", level = 8, minLevel = 5, map = 1426, x = 57.7, y = 44.9, giver = "Father Gavin", faction = "Alliance", pre = { 99159 }, turnin = { 1426, 57.7, 44.9 } }
 Q[99187] = { name = "The Reliquary of Tyr", level = 58, minLevel = 50, map = 1420, x = 17.6, y = 67.6, giver = "Knight of Mourning", faction = "Horde", class = { PALADIN = true }, group = true, turnin = { 1420, 17.6, 67.6 } }
 Q[99194] = { name = "A Donation of Runecloth", level = 60, minLevel = 50, map = 1416, x = 11.7, y = 57.8, giver = "Belanaa Windveil", faction = "Alliance", pre = { 99191, 99192, 99193 }, turnin = { 1416, 11.7, 57.8 } }
+Q[99199] = { name = "A Donation of Runecloth", level = 60, minLevel = 50, map = 1412, x = 34.2, y = 22.4, giver = "Oura Stormspinner", faction = "Horde", pre = { 99196, 99197, 99198 }, turnin = { 1412, 34.2, 22.4 } }
 Q[99201] = { name = "Swift as the Wind", level = 60, minLevel = 60, map = 1411, x = 55.3, y = 75.5, giver = "Xar'Ti", faction = "Horde", race = { TROLL = true }, turnin = { 1411, 55.2, 75.7 } }
 Q[99202] = { name = "Swift as the Wind", level = 60, minLevel = 60, map = 1412, x = 46.8, y = 62.0, giver = "Kar Stormsinger", faction = "Horde", race = { TAUREN = true }, turnin = { 1412, 46.6, 62.1 } }
 Q[99203] = { name = "Swift as the Wind", level = 60, minLevel = 60, map = 2521, x = 53.8, y = 81.3, giver = "Genn Fairweather", race = { SKYBORNE_A = true, SKYBORNE_H = true }, turnin = { 2521, 53.8, 81.3 } }
@@ -4111,9 +4109,11 @@ Q[99257] = { name = "A Heart of Crystal", level = 43, minLevel = 35, map = 2652,
 Q[99258] = { name = "Mana Mania", level = 43, minLevel = 35, map = 2652, x = 46, y = 78.2, giver = "Historian Biraxas", pre = { 99257 }, group = true, turnin = { 2652, 46, 78.2 } }
 Q[99260] = { name = "Fillion's Mission", level = 10, minLevel = 5, map = 2521, x = 66.2, y = 79.9, giver = "Fillion Flamebreeze", faction = "Alliance", pre = { 92850 }, turnin = { 2521, 66.6, 79.9 } }
 Q[99326] = { name = "Your First Horse", level = 40, minLevel = 40, map = 1424, x = 52.2, y = 55.5, giver = "Merideth Carlson", faction = "Alliance", race = { HUMAN = true } }
+Q[99366] = { name = "An Epic Ride", level = 60, minLevel = 60, map = 1445, x = 65.2, y = 51.5, giver = "Gregor MacVince", faction = "Alliance", race = { HUMAN = true }, turnin = { 1445, 65.2, 51.5 } }
+Q[99367] = { name = "An Epic Ride", level = 60, minLevel = 60, map = 1424, x = 52.2, y = 55.5, giver = "Merideth Carlson", faction = "Alliance", race = { HUMAN = true }, turnin = { 1424, 52.2, 55.5 } }
 Q[99411] = { name = "Kyle's Gone Missing!", level = 7, minLevel = 5, map = 1412, x = 47.3, y = 57.6, giver = "Ahab Wheathoof", faction = "Horde", turnin = { 1412, 47.3, 57.6 } }
 Q[99435] = { name = "The Great Masquerade", level = 60, minLevel = 50, map = 1453, x = 74.2, y = 90.3, giver = "Squire Rowe", faction = "Alliance", pre = { 6402 }, turnin = { 1453, 80.2, 38.4 } }
-Q[99670] = { name = "Return to Jereman", level = 60, minLevel = 54, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", turnin = { 2482, 41.1, 45.2 } }
+Q[99670] = { name = "Return to Jereman", level = 60, minLevel = 54, map = 2482, x = 68.8, y = 50.6, giver = "Tiala Whitemane", pre = { 92833 }, turnin = { 2482, 41.1, 45.2 } }
 
 P[576] = { map = 1431, { 74.3, 48.0, 74.6, 48.2, 74.8, 47.6, 75.3, 47.4, 75.5, 46.4, 75.0, 46.3, 75.0, 45.5, 74.5, 46.1, 73.6, 46.5, 73.6, 47.2, 74.0, 47.8 } }
 P[738] = { map = 1434, { 38.0, 3.4, 38.3, 3.8, 38.1, 4.4, 38.2, 4.8, 39.3, 5.3, 39.3, 6.3, 39.4, 7.2, 40.0, 8.4, 40.3, 8.4, 39.9, 8.2, 39.3, 7.2, 39.3, 6.2, 39.3, 5.3, 38.3, 5.0, 38.1, 4.7, 38.0, 3.4 } }
