@@ -253,8 +253,26 @@ Sethir the Ancient has only one spawn point. If others are waiting for it, group
 [R Shaman - Ironforge | at=47.1,13.79,1455; class=SHAMAN; xl=11.8]
 Time to train: head to Eldrun Stormbreaker in Ironforge for your new Shaman spells. The arrow takes you back to the route afterwards.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
+[A 94373 Call of Earth | at=28.8,66.2,1426; ex=1516,1519,92466; place=Dun Morogh; class=SHAMAN; xl=11.8]
+[C 94373 Call of Earth | at=26.8,79.9,1426; mob=Frostmane Troll Whelp; item=264356:2; class=SHAMAN; xl=11.8]
+[T 94373 Call of Earth | at=28.8,66.2,1426; place=Dun Morogh; class=SHAMAN; xl=11.8]
+[A 94374 Call of Earth | at=28.8,66.2,1426; pre=94373; ex=1517,1520,92467; place=Dun Morogh; class=SHAMAN; xl=11.8]
+[T 94374 Call of Earth | at=24.8,61.9,1426; place=Dun Morogh; class=SHAMAN; xl=11.8]
+[A 94375 Call of Earth | at=24.8,61.9,1426; pre=94374; ex=1518,1521,92468; place=Dun Morogh; class=SHAMAN; xl=11.8]
+[T 94375 Call of Earth | at=28.8,66.2,1426; place=Dun Morogh; class=SHAMAN; xl=11.8]
+[A 94449 Call of Fire | at=47.1,13.8,1455; place=Ironforge; class=SHAMAN; xl=11.8]
+[T 94449 Call of Fire | at=87.9,44.8,1426; place=Dun Morogh; class=SHAMAN; xl=11.8]
 [A 94465 Call of Fire | at=87.9,44.8,1426; place=Dun Morogh; class=SHAMAN; xl=11.8]
 [T 94465 Call of Fire | at=32.2,66.0,1432; place=Loch Modan; class=SHAMAN; xl=11.8]
+[A 94466 Call of Fire | at=32.2,66.0,1432; pre=94465; place=Loch Modan; class=SHAMAN; xl=11.8]
+[C 94466 Call of Fire | at=57.3,24.6,1413; mob=Razormane Geomancer / Burning Blade Cultist; item=5026:1,6652:1; drop=1; class=SHAMAN; xl=11.8]
+[T 94466 Call of Fire | at=32.2,66.0,1432; place=Loch Modan; class=SHAMAN; xl=11.8]
+[A 94467 Call of Fire | at=32.2,66.0,1432; pre=94466; place=Loch Modan; class=SHAMAN; xl=11.8]
+[C 94467 Call of Fire | at=38.7,58.3,1411; mob=Minor Manifestation of Fire; class=SHAMAN; xl=11.8]
+Minor Manifestation of Fire has only 2 spawn points. If others are waiting for it, group up to share it.
+[T 94467 Call of Fire | at=31.8,64.5,1432; place=Loch Modan; class=SHAMAN; xl=11.8]
+[A 94468 Call of Fire | at=31.8,64.5,1432; pre=94467; place=Loch Modan; class=SHAMAN; xl=11.8]
+[T 94468 Call of Fire | at=87.9,44.8,1426; place=Dun Morogh; class=SHAMAN; xl=11.8]
 [G 37.0,44.1 1439 Travel to Darkshore | xl=11.8]
 [A 983 Buzzbox 827 | at=37.0,44.1,1439; place=Auberdine; xl=11.8]
 [A 98025 WANTED: Jai'vhanel | at=37.2,44.2,1439; place=Auberdine; xl=11.8]
@@ -326,7 +344,7 @@ Time to train: head to Mathrengyl Bearwalker in Darnassus for your new Druid spe
 [T 6343 Return to Nessa | at=56.3,92.4,1438; place=Rut'theran Village; race=NightElf; xl=14.3]
 [A 98403 Twisted Hatred | at=55.6,57.0,1438; pre=932; opt; place=Teldrassil; xl=14.4]
 Group quest (elite enemies) - optional; the guide skips it if you don't take it.
-[C 98403 Twisted Hatred | at=49.5,45.6,1438; mob=Befouled Webwood / Xethorr the Wicked; ml=12; opt; xl=14.4]
+[C 98403 Twisted Hatred | at=49.7,44.6,1438; mob=Befouled Webwood / Xethorr the Wicked; ml=12; opt; xl=14.4]
 [T 98403 Twisted Hatred | at=55.6,57.0,1438; place=Teldrassil; opt; xl=14.4]
 [A 927 The Moss-twined Heart | at=42.8,28.4,1438; opt; place=Teldrassil; xl=14.5]
 Starts from Moss-twined Heart, which drops in this area.
@@ -534,7 +552,7 @@ Done near the quest giver: follow the quest text (summon, use the item or talk t
 [C 65602 What Is Love? | at=26.6,22.0,1440; class=WARLOCK; xl=20.5]
 [T 65602 What Is Love? | at=39.2,85.2,1453; place=Stormwind City; class=WARLOCK; xl=20.5]
 [A 65603 The Binding | at=39.2,85.2,1453; pre=65602; place=Stormwind City; class=WARLOCK; xl=20.5]
-[C 65603 The Binding | at=84.1,27.1,1458; mob=Summoned Incubus; class=WARLOCK; xl=20.5]
+[C 65603 The Binding | at=86.4,26.6,1458; mob=Summoned Incubus; class=WARLOCK; xl=20.5]
 [T 65603 The Binding | at=39.2,85.2,1453; place=Stormwind City; class=WARLOCK; xl=20.5]
 [R Warrior - Darnassus | at=58.94,35.35,1457; class=WARRIOR; xl=20.5]
 Time to train: head to Darnath Bladesinger in Darnassus for your new Warrior spells. The arrow takes you back to the route afterwards.
@@ -555,6 +573,30 @@ Time to train: head to Mathrengyl Bearwalker in Darnassus for your new Druid spe
 Time to train: head to Eldrun Stormbreaker in Ironforge for your new Shaman spells. The arrow takes you back to the route afterwards.
 [A 94494 Call of Water | at=47.1,13.8,1455; place=Ironforge; class=SHAMAN; xl=20.5]
 [T 94494 Call of Water | at=41.8,19.1,1432; place=Loch Modan; class=SHAMAN; xl=20.5]
+[A 94495 Call of Water | at=41.8,19.1,1432; pre=94494; place=Loch Modan; class=SHAMAN; xl=20.5]
+[T 94495 Call of Water | at=65.8,76.5,1437; place=Wetlands; class=SHAMAN; xl=20.5]
+[A 94497 Call of Water | at=65.8,76.5,1437; pre=94495; place=Wetlands; class=SHAMAN; xl=20.5]
+[C 94497 Call of Water | at=65.8,76.5,1437; class=SHAMAN; xl=20.5]
+Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
+[T 94497 Call of Water | at=65.8,76.5,1437; place=Wetlands; class=SHAMAN; xl=20.5]
+[A 94499 Call of Water | at=65.8,76.5,1437; pre=94497; place=Wetlands; class=SHAMAN; xl=20.5]
+[C 94499 Call of Water | at=65.8,76.5,1437; class=SHAMAN; xl=20.5]
+Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
+[T 94499 Call of Water | at=65.8,76.5,1437; place=Wetlands; class=SHAMAN; xl=20.5]
+[A 94500 Call of Water | at=65.8,76.5,1437; pre=94499; place=Wetlands; class=SHAMAN; xl=20.5]
+[C 94500 Call of Water | at=65.8,76.5,1437; class=SHAMAN; xl=20.5]
+Done near the quest giver: follow the quest text (summon, use the item or talk to the NPC).
+[T 94500 Call of Water | at=65.8,76.5,1437; place=Wetlands; class=SHAMAN; xl=20.5]
+[A 94501 Call of Water | at=65.8,76.5,1437; pre=94500; place=Wetlands; class=SHAMAN; xl=20.5]
+[T 94501 Call of Water | at=41.8,19.1,1432; place=Loch Modan; class=SHAMAN; xl=20.5]
+[A 94502 Call of Water | at=41.8,19.1,1432; pre=94501; place=Loch Modan; class=SHAMAN; xl=20.5]
+[C 94502 Call of Water | at=38.8,44.3,1421; mob=Corrupt Minor Manifestation of Water; class=SHAMAN; xl=20.5]
+Corrupt Minor Manifestation of Water has only one spawn point. If others are waiting for it, group up to share it.
+[T 94502 Call of Water | at=45.6,59.9,1436; place=Westfall; class=SHAMAN; xl=20.5]
+[A 94503 Call of Water | at=45.6,59.9,1436; pre=94502; place=Westfall; class=SHAMAN; xl=20.5]
+[T 94503 Call of Water | at=38.6,44.6,1421; place=Silverpine Forest; class=SHAMAN; xl=20.5]
+[A 94505 Call of Water | at=38.6,44.6,1421; pre=94503; place=Silverpine Forest; class=SHAMAN; xl=20.5]
+[T 94505 Call of Water | at=41.8,19.1,1432; place=Loch Modan; class=SHAMAN; xl=20.5]
 [G 55.2,24.0 1457 Travel to Darnassus | xl=20.5]
 [T 1200 Blackfathom Villainy | at=56.2,24.4,1457; place=Darnassus; xl=20.5]
 [A 1198 In Search of Thaelrid | at=55.4,25.0,1457; place=Darnassus; xl=20.5]

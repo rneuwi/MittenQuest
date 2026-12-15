@@ -34,14 +34,6 @@ Grind mobs around your level here; more quests open at the next level.
 [T 1093 Super Reaper 6000 | at=59.0,62.6,1442; place=Stonetalon Mountains; xl=20.0]
 [T 1071 A Gnome's Respite | at=59.5,67.2,1442; place=Stonetalon Mountains; opt; xl=20.2]
 [A 1075 A Scroll from Mauren | at=59.5,67.2,1442; pre=1071; opt; place=Stonetalon Mountains; xl=20.3]
-[R Hunter - Darnassus | at=39.72,5.39,1457; class=HUNTER; xl=20.3]
-Time to train: head to Jeen'ra Nightrunner in Darnassus for your new Hunter spells. The arrow takes you back to the route afterwards.
-You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
-[A 94864 Taming the Beast | at=41.1,66.2,1429; pre=94863; opt; place=Elwynn Forest; class=HUNTER; race=Dwarf,NightElf; xl=20.3]
-[C 94864 Taming the Beast | at=62.8,77.6,1429; mob=Young Forest Bear; opt; class=HUNTER; race=Dwarf,NightElf; xl=20.3]
-[T 94864 Taming the Beast | at=41.1,66.2,1429; opt; place=Elwynn Forest; class=HUNTER; race=Dwarf,NightElf; xl=20.3]
-[A 94793 Training the Beast | at=41.1,66.2,1429; pre=94864; place=Elwynn Forest; class=HUNTER; race=Dwarf,NightElf; xl=20.3]
-[T 94793 Training the Beast | at=41.8,66.4,1429; place=Elwynn Forest; class=HUNTER; race=Dwarf,NightElf; xl=20.3]
 [F Menethil Harbor | xl=20.3]
 [A 463 The Greenwarden | at=10.9,59.6,1437; opt; place=Menethil Harbor; xl=20.3]
 [A 98282 Alchemical Hazards | at=11.9,58.8,1437; place=Menethil Harbor; xl=20.3]
@@ -62,7 +54,7 @@ You have talent points from level 10 on: spend them (changing them later needs a
 [C 89 The Everstill Bridge | at=33.8,31.8,1433; mob=Redridge Brute; ml=18; item=2856:5,1013:5; drop=22; opt; xl=20.8]
 [T 89 The Everstill Bridge | at=27.1,48.6,1433; place=Redridge Mountains; opt; xl=20.8]
 [A 98386 Alther's Mill | at=27.1,48.6,1433; pre=89; opt; place=Redridge Mountains; xl=20.9]
-[C 98386 Alther's Mill | at=49.0,43.0,1433; mob=Greater Tarantula; ml=20; opt; xl=20.9]
+[C 98386 Alther's Mill | at=48.9,43.0,1433; mob=Greater Tarantula; ml=20; opt; xl=20.9]
 [C 20 Blackrock Menace | at=56.0,43.4,1433; mob=Blackrock Grunt; ml=20; item=3014:10; drop=46; xl=20.9]
 [T 20 Blackrock Menace | at=28.4,49.0,1433; place=Redridge Mountains; xl=20.9]
 [T 98386 Alther's Mill | at=27.1,48.6,1433; place=Redridge Mountains; opt; xl=21.1]
@@ -98,7 +90,7 @@ Bernard Gump has only one spawn point. If others are waiting for it, group up to
 [F Menethil Harbor | xl=21.5]
 [C 98197 Spoils of War | at=5.2,56.1,1437; item=279821:6,279822:30; xl=21.5]
 [T 98197 Spoils of War | at=10.1,56.9,1437; place=Menethil Harbor; xl=21.5]
-[A 305 In Search of The Excavation Team | at=11.5,52.2,1437; place=Wetlands; xl=21.6]
+[A 305 In Search of the Excavation Team | at=11.5,52.2,1437; place=Wetlands; xl=21.6]
 [C 279 Claws from the Deep | at=15.3,39.8,1437; mob=Bluegill Murloc / Gobbler; ml=22; xl=21.6]
 Gobbler has only 2 spawn points. If others are waiting for it, group up to share it, or skip this step and come back.
 [T 279 Claws from the Deep | at=8.3,58.6,1437; place=Menethil Harbor; xl=21.6]
@@ -114,18 +106,18 @@ Gobbler has only 2 spawn points. If others are waiting for it, group up to share
 [A 98189 Return the Statuette | at=8.3,58.6,1437; pre=286; place=Menethil Harbor; xl=22.1]
 [T 98189 Return the Statuette | at=9.9,57.5,1437; place=Menethil Harbor; xl=22.1]
 [A 98190 A Friend of the Family | at=9.9,57.5,1437; pre=98189; place=Menethil Harbor; xl=22.1]
-[T 305 In Search of The Excavation Team | at=38.9,52.3,1437; place=Wetlands; xl=22.1]
-[A 306 In Search of The Excavation Team | at=38.9,52.3,1437; pre=305; place=Wetlands; xl=22.2]
+[T 305 In Search of the Excavation Team | at=38.9,52.3,1437; place=Wetlands; xl=22.1]
+[A 306 In Search of the Excavation Team | at=38.9,52.3,1437; pre=305; place=Wetlands; xl=22.2]
 [A 294 Ormer's Revenge | at=38.2,50.9,1437; place=Wetlands; danger=23; xl=22.2]
 [A 277 Fire Taboo | at=56.4,40.4,1437; pre=276; place=Wetlands; danger=23; xl=22.2]
 [C 98282 Alchemical Hazards | at=55.3,63.7,1437; mob=Leech Stalker; ml=22; xl=22.2]
-[C 484 Young Crocolisk Skins | at=64.0,73.6,1437; mob=Young Wetlands Crocolisk; ml=22; item=3397:4; drop=28; xl=22.2]
+[C 484 Young Crocolisk Skins | at=64.0,73.6,1437; mob=Young Wetlands Crocolisk; ml=22; item=3397:6; drop=28; xl=22.2]
 [T 98282 Alchemical Hazards | at=11.9,58.8,1437; place=Menethil Harbor; xl=22.2]
 [T 484 Young Crocolisk Skins | at=8.6,55.7,1437; place=Menethil Harbor; xl=22.3]
-[T 306 In Search of The Excavation Team | at=11.5,52.2,1437; place=Wetlands; xl=22.5]
+[T 306 In Search of the Excavation Team | at=11.5,52.2,1437; place=Wetlands; xl=22.5]
 [C 277 Fire Taboo | at=35.0,29.9,1437; mob=Mosshide Brute; ml=25; item=2611:9; drop=47; danger=23; xl=22.5]
 [T 277 Fire Taboo | at=56.4,40.4,1437; place=Wetlands; xl=22.5]
-[A 275 Blisters on The Land | at=56.4,40.4,1437; pre=277; place=Wetlands; xl=22.7]
+[A 275 Blisters on the Land | at=56.4,40.4,1437; pre=277; place=Wetlands; xl=22.7]
 [F Lakeshire | xl=22.7]
 [A 128 Blackrock Bounty | at=26.4,57.9,1433; place=Lakeshire; danger=23; xl=22.7]
 [T 150 Murloc Poachers | at=22.6,47.4,1433; place=Redridge Mountains; xl=22.7]
@@ -136,7 +128,7 @@ Gobbler has only 2 spawn points. If others are waiting for it, group up to share
 [G 76.4,63.7 1453 Travel to Stormwind City | xl=22.9]
 [A 388 The Color of Blood | at=76.4,63.7,1453; place=Stormwind City; xl=22.9]
 [A 343 Speaking of Fortitude | at=55.0,54.2,1453; place=Stormwind City; xl=22.9]
-[A 387 Quell The Uprising | at=51.5,69.4,1453; place=Stormwind City; xl=22.9]
+[A 387 Quell the Uprising | at=51.5,69.4,1453; place=Stormwind City; xl=22.9]
 [T 1075 A Scroll from Mauren | at=53.0,86.6,1453; place=Stormwind City; opt; xl=22.9]
 [T 98190 A Friend of the Family | at=80.2,38.4,1453; place=Stormwind City; xl=22.9]
 [A 98191 A Friend of the Family | at=80.2,38.4,1453; pre=98190; place=Stormwind City; xl=23.0]
@@ -157,6 +149,9 @@ Time to train: head to Ursula Deline in Stormwind City for your new Warlock spel
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
 [R Druid - Stormwind City | at=35.84,67.38,1453; class=DRUID; xl=23.2]
 Time to train: head to Sheldras Moontree in Stormwind City for your new Druid spells. The arrow takes you back to the route afterwards.
+You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
+[R Hunter - Stormwind City | at=67.35,36.25,1453; class=HUNTER; xl=23.2]
+Time to train: head to Einris Brightspear in Stormwind City for your new Hunter spells. The arrow takes you back to the route afterwards.
 You have talent points from level 10 on: spend them (changing them later needs a trainer in a major city).
 [R Shaman - Ironforge | at=47.1,13.79,1455; class=SHAMAN; xl=23.2]
 Time to train: head to Eldrun Stormbreaker in Ironforge for your new Shaman spells. The arrow takes you back to the route afterwards.
